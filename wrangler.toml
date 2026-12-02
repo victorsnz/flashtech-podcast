@@ -1,0 +1,18 @@
+name = "flashtech"
+main = "worker/flashtech.js"
+compatibility_date = "2026-12-01"
+account_id = "7d4ea07f92e69b62e9a9cee3e7c84941"
+workers_dev = true
+
+# Dominio propio (Workers Custom Domain); Cloudflare crea el DNS y el certificado.
+routes = [
+  { pattern = "flashtech.victorsnz.dev", custom_domain = true },
+]
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
+# El audio pasa primero por el Worker para responder Range con 206.
+run_worker_first = ["/audio/*"]

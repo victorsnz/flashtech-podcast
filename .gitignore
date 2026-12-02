@@ -1,0 +1,20 @@
+# temporales del despliegue manual (JWT de Cloudflare, buckets, manifiestos)
+*.jwt
+.upload-jwt
+upload-*.js
+put-script.js
+redeploy-*.js
+*.b64
+*buckets*.json
+worker/manifest.json
+worker/asset-index.json
+# secretos y entorno
+.env
+.env.*
+*.env
+.dev.vars
+# herramientas
+node_modules/
+.wrangler/
+__pycache__/
+*.pyc

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Flash Tech</title>
+    <link>https://flashtech.victorsnz.dev</link>
+    <language>es</language>
+    <copyright>© 2026 Victor Sanchez</copyright>
+    <description>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</description>
+    <generator>actualizar_feed.py (Flash Tech)</generator>
+    <lastBuildDate>Tue, 01 Dec 2026 11:03:20 -0300</lastBuildDate>
+    <atom:link href="https://flashtech.victorsnz.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>Victor Sanchez</itunes:author>
+    <itunes:subtitle>Noticias diarias de tecnología, con Ada</itunes:subtitle>
+    <itunes:summary>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Victor Sanchez</itunes:name>
+      <itunes:email>victor_sanchez@outlook.com</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Technology"/>
+    <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+    <image>
+      <url>https://flashtech.victorsnz.dev/cover.jpg</url>
+      <title>Flash Tech</title>
+      <link>https://flashtech.victorsnz.dev</link>
+    </image>
+    <item>
+      <title>Flash Tech — martes 1 de diciembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/#2026-12-01</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-01:episodio</guid>
+      <pubDate>Tue, 01 Dec 2026 09:50:01 -0300</pubDate>
+      <description>Cursor pasa a llamarse Grok Build, tras la compra de SpaceX; en re:Invent, AWS presentó el nuevo Amplify y Kiro Crew for Teams; China anunció controles a la exportación de ciertos robots con patas; y hay una falla crítica en el plugin WP Rocket, ya explotada. Cierra con la ronda de USD 40 millones de Sunrise Robotics, el posible humanoide de Samsung en CES 2027, un post de George Hotz y el cumpleaños de Federico Faggin.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-12-01-producido.mp3" length="8713396" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — martes 1 de diciembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>Cursor pasa a llamarse Grok Build, tras la compra de SpaceX; en re:Invent, AWS presentó el nuevo Amplify y Kiro Crew for Teams; China anunció controles a la exportación de ciertos robots con patas; y hay una falla crítica en el plugin WP Rocket, ya explotada. Cierra con la ronda de USD 40 millones de Sunrise Robotics, el posible humanoide de Samsung en CES 2027, un post de George Hotz y el cumpleaños de Federico Faggin.</itunes:summary>
+      <itunes:duration>00:05:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+    </item>
+    <item>
+      <title>Flash Tech — lunes 30 de noviembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/#2026-11-30</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-11-30:episodio</guid>
+      <pubDate>Mon, 30 Nov 2026 09:02:09 -0300</pubDate>
+      <description>Veintiún criptógrafos armaron el Cryptography Incident Review Group; Erlang publicó una falla crítica en la librería TLS de Erlang/OTP; AWS presentó Quick Docs, Quick Sheets y Quick Slides; y la startup de vibe coding Rocket cierra el 31 de diciembre. También están el humanoide industrial Walker S3 de UBTech, la declaración de Jensen Huang en el Congreso de Estados Unidos, y los cuatro años del lanzamiento de ChatGPT.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-11-30-producido.mp3" length="10187329" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — lunes 30 de noviembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>Veintiún criptógrafos armaron el Cryptography Incident Review Group; Erlang publicó una falla crítica en la librería TLS de Erlang/OTP; AWS presentó Quick Docs, Quick Sheets y Quick Slides; y la startup de vibe coding Rocket cierra el 31 de diciembre. También están el humanoide industrial Walker S3 de UBTech, la declaración de Jensen Huang en el Congreso de Estados Unidos, y los cuatro años del lanzamiento de ChatGPT.</itunes:summary>
+      <itunes:duration>00:06:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+    </item>
+    <item>
+      <title>Flash Tech — domingo 29 de noviembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/#2026-11-29</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-11-29:episodio</guid>
+      <pubDate>Sun, 29 Nov 2026 08:58:46 -0300</pubDate>
+      <description>Samsung decidió mostrar su primer robot humanoide propio en CES 2027; el jefe de Google DeepMind habló del salto de Gemini; una investigación del Washington Post afirma que Irán usó Starlink en los primeros días de la guerra; OpenCode llegó a la App Store, y hay alertas de seguridad en Exim y WP Rocket. El chismecito es una acusación de sabotaje a Claude, y la efeméride es el lanzamiento de Pong en 1972.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-11-29-producido.mp3" length="10068838" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — domingo 29 de noviembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>Samsung decidió mostrar su primer robot humanoide propio en CES 2027; el jefe de Google DeepMind habló del salto de Gemini; una investigación del Washington Post afirma que Irán usó Starlink en los primeros días de la guerra; OpenCode llegó a la App Store, y hay alertas de seguridad en Exim y WP Rocket. El chismecito es una acusación de sabotaje a Claude, y la efeméride es el lanzamiento de Pong en 1972.</itunes:summary>
+      <itunes:duration>00:06:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+    </item>
+    <item>
+      <title>Flash Tech — sábado 28 de noviembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/#2026-11-28</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-11-28:episodio</guid>
+      <pubDate>Sat, 28 Nov 2026 09:02:43 -0300</pubDate>
+      <description>OpenAI contrademandó a Apple; XPENG mostró robots humanoides IRON en Auto Guangzhou y Unitree presentó su sistema de teleoperación Embodied Avatar 3.0 Guardian. También hay mejoras de Codex, el modelo de decisión d1.3 ultra de Liquid AI, y una falla altamente crítica en Drupal core, ya explotada. Elon Musk admitió que la búsqueda interna de X «todavía es malísima», y la efeméride es el lanzamiento de Mariner 4.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-11-28-producido.mp3" length="9569794" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — sábado 28 de noviembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>OpenAI contrademandó a Apple; XPENG mostró robots humanoides IRON en Auto Guangzhou y Unitree presentó su sistema de teleoperación Embodied Avatar 3.0 Guardian. También hay mejoras de Codex, el modelo de decisión d1.3 ultra de Liquid AI, y una falla altamente crítica en Drupal core, ya explotada. Elon Musk admitió que la búsqueda interna de X «todavía es malísima», y la efeméride es el lanzamiento de Mariner 4.</itunes:summary>
+      <itunes:duration>00:06:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+    </item>
+    <item>
+      <title>Flash Tech — viernes 27 de noviembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/#2026-11-27</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-11-27:episodio</guid>
+      <pubDate>Fri, 27 Nov 2026 08:54:15 -0300</pubDate>
+      <description>Ada recorre el hackeo a Cloud One, la plataforma de nube de la Fuerza Aérea de Estados Unidos; un error de facturación de OpenAI en el lanzamiento de GPT 6.2; la campaña PolinRider, que comprometió más de 7.600 repositorios de GitHub; modelos open source de Robbyant e inclusionAI (Ant Group); y una falla crítica en Cisco Expressway. Cierra con un chismecito sobre rumores criptográficos y la efeméride de Ada Lovelace.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-11-27-producido.mp3" length="9171061" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — viernes 27 de noviembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>Ada recorre el hackeo a Cloud One, la plataforma de nube de la Fuerza Aérea de Estados Unidos; un error de facturación de OpenAI en el lanzamiento de GPT 6.2; la campaña PolinRider, que comprometió más de 7.600 repositorios de GitHub; modelos open source de Robbyant e inclusionAI (Ant Group); y una falla crítica en Cisco Expressway. Cierra con un chismecito sobre rumores criptográficos y la efeméride de Ada Lovelace.</itunes:summary>
+      <itunes:duration>00:06:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+    </item>
+  </channel>
+</rss>

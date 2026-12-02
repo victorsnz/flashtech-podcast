@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flash Tech — noticias diarias de tecnología, con Ada</title>
+  <meta name="description" content="Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.">
+  <link rel="alternate" type="application/rss+xml" title="Flash Tech" href="feed.xml">
+  <link rel="icon" type="image/jpeg" href="cover.jpg">
+  <style>
+    :root {
+      --ink: #071428;
+      --navy: #0b1f4a;
+      --navy-2: #102a5c;
+      --paper: #f4f1ea;
+      --muted: #c9d4e8;
+      --cyan: #2aa3ff;
+      --gold: #e0a11a;
+      --white: #f7f4ee;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", "Helvetica Neue", system-ui, -apple-system, sans-serif;
+      background: var(--ink);
+      color: var(--white);
+      line-height: 1.55;
+    }
+    a { color: var(--cyan); }
+    a:hover { color: var(--gold); }
+    header.hero {
+      background:
+        radial-gradient(800px 400px at 80% -10%, rgba(42,163,255,.25), transparent 60%),
+        linear-gradient(180deg, var(--navy) 0%, var(--ink) 100%);
+      border-bottom: 1px solid rgba(42,163,255,.25);
+      padding: 3rem 1.25rem 2.5rem;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 1.75rem;
+      align-items: center;
+    }
+    @media (max-width: 640px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: center; }
+      .hero-grid img { margin: 0 auto; }
+      .subscribe { justify-content: center; }
+    }
+    .cover {
+      width: 180px; height: 180px;
+      border-radius: 18px;
+      box-shadow: 0 18px 40px rgba(0,0,0,.45);
+      display: block;
+    }
+    .eyebrow {
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      font-size: .72rem;
+      color: var(--gold);
+      margin: 0 0 .4rem;
+    }
+    h1 {
+      font-size: clamp(2.2rem, 6vw, 3.4rem);
+      line-height: .95;
+      margin: 0 0 .6rem;
+      letter-spacing: -0.03em;
+    }
+    h1 span.flash { color: var(--white); }
+    h1 span.tech { color: var(--cyan); }
+    .lead { margin: 0 0 1.1rem; color: var(--muted); max-width: 36em; }
+    .subscribe {
+      display: flex; flex-wrap: wrap; gap: .6rem; align-items: center;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--cyan);
+      color: var(--ink);
+      font-weight: 700;
+      text-decoration: none;
+      padding: .55rem 1rem;
+      border-radius: 999px;
+    }
+    .btn:hover { background: var(--gold); color: var(--ink); }
+    code, .feed-url {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: .85rem;
+      background: rgba(255,255,255,.06);
+      padding: .35rem .6rem;
+      border-radius: 8px;
+      word-break: break-all;
+    }
+    main { padding: 2.25rem 1.25rem 3.5rem; }
+    h2 {
+      font-size: 1.35rem;
+      margin: 0 0 1rem;
+      letter-spacing: -0.02em;
+    }
+    .episode {
+      background: var(--navy);
+      border: 1px solid rgba(42,163,255,.18);
+      border-radius: 16px;
+      padding: 1.2rem 1.25rem 1rem;
+      margin: 0 0 1rem;
+    }
+    .episode h3 { margin: 0 0 .2rem; font-size: 1.05rem; }
+    .meta { margin: 0 0 .75rem; color: var(--muted); font-size: .9rem; }
+    audio { width: 100%; margin: .4rem 0 .2rem; }
+    .download { margin: .2rem 0 0; font-size: .9rem; }
+    .how {
+      margin-top: 2.5rem;
+      background: var(--navy-2);
+      border-radius: 16px;
+      padding: 1.4rem 1.4rem 1.2rem;
+    }
+    .how ul { padding-left: 1.15rem; }
+    .how li { margin: .35rem 0; }
+    footer {
+      padding: 1.5rem 1.25rem 2.5rem;
+      color: var(--muted);
+      font-size: .9rem;
+      border-top: 1px solid rgba(42,163,255,.18);
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <img class="cover" src="cover.jpg" width="1024" height="1024" alt="Carátula de Flash Tech, noticias de tecnología con Ada">
+      <div>
+        <p class="eyebrow">Podcast diario</p>
+        <h1><span class="flash">Flash</span> <span class="tech">Tech</span></h1>
+        <p class="lead">Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</p>
+        <div class="subscribe">
+          <a class="btn" href="feed.xml">Feed RSS</a>
+          <span class="feed-url">https://flashtech.victorsnz.dev/feed.xml</span>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section aria-labelledby="episodios">
+      <h2 id="episodios">Episodios</h2>
+      
+        <article class="episode" id="2026-12-01">
+          <header>
+            <h3>Flash Tech — martes 1 de diciembre de 2026</h3>
+            <p class="meta"><time datetime="2026-12-01">martes 1 de diciembre de 2026</time>
+              · <span>05:55</span></p>
+          </header>
+          <p>Cursor pasa a llamarse Grok Build, tras la compra de SpaceX; en re:Invent, AWS presentó el nuevo Amplify y Kiro Crew for Teams; China anunció controles a la exportación de ciertos robots con patas; y hay una falla crítica en el plugin WP Rocket, ya explotada. Cierra con la ronda de USD 40 millones de Sunrise Robotics, el posible humanoide de Samsung en CES 2027, un post de George Hotz y el cumpleaños de Federico Faggin.</p>
+          <audio controls preload="none" src="audio/flash-tech-2026-12-01-producido.mp3">
+            Tu navegador no reproduce audio HTML5.
+            <a href="audio/flash-tech-2026-12-01-producido.mp3">Descargar el MP3</a>
+          </audio>
+          <p class="download"><a href="audio/flash-tech-2026-12-01-producido.mp3" download>Descargar MP3</a></p>
+        </article>
+        <article class="episode" id="2026-11-30">
+          <header>
+            <h3>Flash Tech — lunes 30 de noviembre de 2026</h3>
+            <p class="meta"><time datetime="2026-11-30">lunes 30 de noviembre de 2026</time>
+              · <span>06:57</span></p>
+          </header>
+          <p>Veintiún criptógrafos armaron el Cryptography Incident Review Group; Erlang publicó una falla crítica en la librería TLS de Erlang/OTP; AWS presentó Quick Docs, Quick Sheets y Quick Slides; y la startup de vibe coding Rocket cierra el 31 de diciembre. También están el humanoide industrial Walker S3 de UBTech, la declaración de Jensen Huang en el Congreso de Estados Unidos, y los cuatro años del lanzamiento de ChatGPT.</p>
+          <audio controls preload="none" src="audio/flash-tech-2026-11-30-producido.mp3">
+            Tu navegador no reproduce audio HTML5.
+            <a href="audio/flash-tech-2026-11-30-producido.mp3">Descargar el MP3</a>
+          </audio>
+          <p class="download"><a href="audio/flash-tech-2026-11-30-producido.mp3" download>Descargar MP3</a></p>
+        </article>
+        <article class="episode" id="2026-11-29">
+          <header>
+            <h3>Flash Tech — domingo 29 de noviembre de 2026</h3>
+            <p class="meta"><time datetime="2026-11-29">domingo 29 de noviembre de 2026</time>
+              · <span>06:52</span></p>
+          </header>
+          <p>Samsung decidió mostrar su primer robot humanoide propio en CES 2027; el jefe de Google DeepMind habló del salto de Gemini; una investigación del Washington Post afirma que Irán usó Starlink en los primeros días de la guerra; OpenCode llegó a la App Store, y hay alertas de seguridad en Exim y WP Rocket. El chismecito es una acusación de sabotaje a Claude, y la efeméride es el lanzamiento de Pong en 1972.</p>
+          <audio controls preload="none" src="audio/flash-tech-2026-11-29-producido.mp3">
+            Tu navegador no reproduce audio HTML5.
+            <a href="audio/flash-tech-2026-11-29-producido.mp3">Descargar el MP3</a>
+          </audio>
+          <p class="download"><a href="audio/flash-tech-2026-11-29-producido.mp3" download>Descargar MP3</a></p>
+        </article>
+        <article class="episode" id="2026-11-28">
+          <header>
+            <h3>Flash Tech — sábado 28 de noviembre de 2026</h3>
+            <p class="meta"><time datetime="2026-11-28">sábado 28 de noviembre de 2026</time>
+              · <span>06:31</span></p>
+          </header>
+          <p>OpenAI contrademandó a Apple; XPENG mostró robots humanoides IRON en Auto Guangzhou y Unitree presentó su sistema de teleoperación Embodied Avatar 3.0 Guardian. También hay mejoras de Codex, el modelo de decisión d1.3 ultra de Liquid AI, y una falla altamente crítica en Drupal core, ya explotada. Elon Musk admitió que la búsqueda interna de X «todavía es malísima», y la efeméride es el lanzamiento de Mariner 4.</p>
+          <audio controls preload="none" src="audio/flash-tech-2026-11-28-producido.mp3">
+            Tu navegador no reproduce audio HTML5.
+            <a href="audio/flash-tech-2026-11-28-producido.mp3">Descargar el MP3</a>
+          </audio>
+          <p class="download"><a href="audio/flash-tech-2026-11-28-producido.mp3" download>Descargar MP3</a></p>
+        </article>
+        <article class="episode" id="2026-11-27">
+          <header>
+            <h3>Flash Tech — viernes 27 de noviembre de 2026</h3>
+            <p class="meta"><time datetime="2026-11-27">viernes 27 de noviembre de 2026</time>
+              · <span>06:14</span></p>
+          </header>
+          <p>Ada recorre el hackeo a Cloud One, la plataforma de nube de la Fuerza Aérea de Estados Unidos; un error de facturación de OpenAI en el lanzamiento de GPT 6.2; la campaña PolinRider, que comprometió más de 7.600 repositorios de GitHub; modelos open source de Robbyant e inclusionAI (Ant Group); y una falla crítica en Cisco Expressway. Cierra con un chismecito sobre rumores criptográficos y la efeméride de Ada Lovelace.</p>
+          <audio controls preload="none" src="audio/flash-tech-2026-11-27-producido.mp3">
+            Tu navegador no reproduce audio HTML5.
+            <a href="audio/flash-tech-2026-11-27-producido.mp3">Descargar el MP3</a>
+          </audio>
+          <p class="download"><a href="audio/flash-tech-2026-11-27-producido.mp3" download>Descargar MP3</a></p>
+        </article>
+    </section>
+    <section class="how" aria-labelledby="como">
+      <h2 id="como">Cómo se hace</h2>
+      <p>Flash Tech se produce <strong>casi todo con Grok Bot</strong>. No hay una redacción humana detrás de cada bloque, ni una locutora de estudio: el programa lo arma un equipo de bots, con supervisión de Victor Sanchez.</p>
+      <ul>
+        <li><strong>Ada</strong> escribe el guion, verifica las noticias y produce el audio del episodio.</li>
+        <li>La voz de Ada es <strong>Gemini TTS</strong> (modelo de texto a voz de Google).</li>
+        <li><strong>Andy</strong>, también un bot, se ocupa del arte: carátula, identidad y gráficos.</li>
+        <li><strong>Walt</strong>, otro bot, arma el video cuando hay episodio en video.</li>
+        <li><strong>Victor Sanchez</strong> supervisa el proyecto, elige el rumbo y da el OK.</li>
+      </ul>
+      <p>Para suscribirte, pegá la dirección del feed en tu app de podcasts (Apple Podcasts, Pocket Casts, AntennaPod, Overcast y otras). El sitio y el feed están pensados para publicarse en https://flashtech.victorsnz.dev.</p>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>© 2026 Victor Sanchez · Flash Tech · Producido casi todo con Grok Bot.</p>
+    </div>
+  </footer>
+</body>
+</html>

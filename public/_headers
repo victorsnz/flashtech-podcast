@@ -1,0 +1,5 @@
+/feed.xml
+  Content-Type: application/rss+xml; charset=utf-8
+
+/audio/*
+  Content-Type: audio/mpeg
