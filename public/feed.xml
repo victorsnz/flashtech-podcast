@@ -10,7 +10,7 @@
     <copyright>© 2026 Victor Sanchez</copyright>
     <description>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</description>
     <generator>actualizar_feed.py (Flash Tech)</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 11:03:20 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:18:38 -0300</lastBuildDate>
     <atom:link href="https://flashtech.victorsnz.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Victor Sanchez</itunes:author>
     <itunes:subtitle>Noticias diarias de tecnología, con Ada</itunes:subtitle>
@@ -28,6 +28,21 @@
       <title>Flash Tech</title>
       <link>https://flashtech.victorsnz.dev</link>
     </image>
+    <item>
+      <title>Flash Tech — miércoles 2 de diciembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/#2026-12-02</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-02:episodio</guid>
+      <pubDate>Wed, 02 Dec 2026 09:02:28 -0300</pubDate>
+      <description>Ada repasa Amazon Ergo, Trainium tres SR y la alianza con OpenAI en re:Invent, una alerta de seguridad en Docker Sandboxes que podía filtrar API keys, la beta de Laravel Rust, CellGemma de Google DeepMind contra el cáncer y el robot Pro-1 de Proception. Cierra con el truco de Notch con Claude y los ochenta y cuatro años del primer reactor nuclear de Fermi.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-12-02-producido.mp3" length="8574842" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — miércoles 2 de diciembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>Ada repasa Amazon Ergo, Trainium tres SR y la alianza con OpenAI en re:Invent, una alerta de seguridad en Docker Sandboxes que podía filtrar API keys, la beta de Laravel Rust, CellGemma de Google DeepMind contra el cáncer y el robot Pro-1 de Proception. Cierra con el truco de Notch con Claude y los ochenta y cuatro años del primer reactor nuclear de Fermi.</itunes:summary>
+      <itunes:duration>00:05:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+    </item>
     <item>
       <title>Flash Tech — martes 1 de diciembre de 2026</title>
       <link>https://flashtech.victorsnz.dev/#2026-12-01</link>
