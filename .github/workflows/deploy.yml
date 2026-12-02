@@ -16,7 +16,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Validar el feed
-        run: python3 scripts/actualizar_feed.py --validar
+        run: |
+          python3 -m pip install --quiet tzdata
+          python3 scripts/actualizar_feed.py --validar
       - name: Desplegar con Wrangler
         uses: cloudflare/wrangler-action@v3
         with:
