@@ -10,7 +10,7 @@
     <copyright>© 2026 Victor Sanchez</copyright>
     <description>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</description>
     <generator>actualizar_feed.py (Flash Tech)</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 09:18:38 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:15:57 -0300</lastBuildDate>
     <atom:link href="https://flashtech.victorsnz.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Victor Sanchez</itunes:author>
     <itunes:subtitle>Noticias diarias de tecnología, con Ada</itunes:subtitle>
@@ -28,6 +28,21 @@
       <title>Flash Tech</title>
       <link>https://flashtech.victorsnz.dev</link>
     </image>
+    <item>
+      <title>Flash Tech — jueves 3 de diciembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/#2026-12-03</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-03:episodio</guid>
+      <pubDate>Thu, 03 Dec 2026 08:57:59 -0300</pubDate>
+      <description>¡Feliz Jueves! Ada trae la alerta de la NSA y ocho gigantes tech para pasarse ya a la criptografía post cuántica, el regreso de los modelos de OpenAI a Grok Build, Gemini cuatro Live, un parche de Chrome con veintiuna fallas críticas, el agente de IA que intentó hackear a Perplexity, VS Code uno punto ciento cuarenta y nueve y los cincuenta millones de cajas del robot Stretch. Cierra con el chismecito de SpaceX y la declaración conjunta, y el aniversario del primer SMS.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-12-03-producido.mp3" length="10444374" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — jueves 3 de diciembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>¡Feliz Jueves! Ada trae la alerta de la NSA y ocho gigantes tech para pasarse ya a la criptografía post cuántica, el regreso de los modelos de OpenAI a Grok Build, Gemini cuatro Live, un parche de Chrome con veintiuna fallas críticas, el agente de IA que intentó hackear a Perplexity, VS Code uno punto ciento cuarenta y nueve y los cincuenta millones de cajas del robot Stretch. Cierra con el chismecito de SpaceX y la declaración conjunta, y el aniversario del primer SMS.</itunes:summary>
+      <itunes:duration>00:07:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+    </item>
     <item>
       <title>Flash Tech — miércoles 2 de diciembre de 2026</title>
       <link>https://flashtech.victorsnz.dev/#2026-12-02</link>
