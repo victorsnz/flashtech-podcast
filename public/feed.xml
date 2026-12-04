@@ -10,7 +10,7 @@
     <copyright>© 2026 Victor Sanchez</copyright>
     <description>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</description>
     <generator>actualizar_feed.py (Flash Tech)</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 09:15:57 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:16:13 -0300</lastBuildDate>
     <atom:link href="https://flashtech.victorsnz.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Victor Sanchez</itunes:author>
     <itunes:subtitle>Noticias diarias de tecnología, con Ada</itunes:subtitle>
@@ -28,6 +28,21 @@
       <title>Flash Tech</title>
       <link>https://flashtech.victorsnz.dev</link>
     </image>
+    <item>
+      <title>Flash Tech — viernes 4 de diciembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/#2026-12-04</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-04:episodio</guid>
+      <pubDate>Fri, 04 Dec 2026 09:09:53 -0300</pubDate>
+      <description>Flash Tech del viernes 4 de diciembre de 2026: OpenAI por debajo de sus metas de ingresos según el Wall Street Journal, MiniMax M4, Codex CLI 0.174, novedades de GitHub Copilot, el provider de Terraform de Anthropic, TanStack Oracles, una vulnerabilidad crítica de 21 años en Netfilter del kernel Linux y MAI Transcribe 2.5 de Microsoft. Cierra con un chismecito de Linus Torvalds y el cumpleaños de Eric S. Raymond.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-12-04-producido.mp3" length="10424939" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — viernes 4 de diciembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>Flash Tech del viernes 4 de diciembre de 2026: OpenAI por debajo de sus metas de ingresos según el Wall Street Journal, MiniMax M4, Codex CLI 0.174, novedades de GitHub Copilot, el provider de Terraform de Anthropic, TanStack Oracles, una vulnerabilidad crítica de 21 años en Netfilter del kernel Linux y MAI Transcribe 2.5 de Microsoft. Cierra con un chismecito de Linus Torvalds y el cumpleaños de Eric S. Raymond.</itunes:summary>
+      <itunes:duration>00:07:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+    </item>
     <item>
       <title>Flash Tech — jueves 3 de diciembre de 2026</title>
       <link>https://flashtech.victorsnz.dev/#2026-12-03</link>
