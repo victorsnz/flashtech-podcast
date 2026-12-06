@@ -10,7 +10,7 @@
     <copyright>© 2026 Victor Sanchez</copyright>
     <description>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</description>
     <generator>actualizar_feed.py (Flash Tech)</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 09:21:41 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:31:16 -0300</lastBuildDate>
     <atom:link href="https://flashtech.victorsnz.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Victor Sanchez</itunes:author>
     <itunes:subtitle>Noticias diarias de tecnología, con Ada</itunes:subtitle>
@@ -28,6 +28,21 @@
       <title>Flash Tech</title>
       <link>https://flashtech.victorsnz.dev</link>
     </image>
+    <item>
+      <title>Flash Tech — domingo 6 de diciembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/#2026-12-06</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-06:episodio</guid>
+      <pubDate>Sun, 06 Dec 2026 09:09:50 -0300</pubDate>
+      <description>Flash Tech del domingo 6 de diciembre: OpenAI y Anthropic adelantan su migración a criptografía poscuántica tras hallar debilidades con modelos no lanzados, Google frena intentos de distillation sobre Gemini 4, DeepMind publica casi 28.000 papers formalizados en Lean y Musk busca cómputo para Grok. Además, la alerta del FBI sobre ataques automatizados con Artex, el chismecito con Jaan Tallinn y el Dot de Scott Kominers, y los tres años de Gemini.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-12-06-producido.mp3" length="9616188" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — domingo 6 de diciembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>Flash Tech del domingo 6 de diciembre: OpenAI y Anthropic adelantan su migración a criptografía poscuántica tras hallar debilidades con modelos no lanzados, Google frena intentos de distillation sobre Gemini 4, DeepMind publica casi 28.000 papers formalizados en Lean y Musk busca cómputo para Grok. Además, la alerta del FBI sobre ataques automatizados con Artex, el chismecito con Jaan Tallinn y el Dot de Scott Kominers, y los tres años de Gemini.</itunes:summary>
+      <itunes:duration>00:06:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+    </item>
     <item>
       <title>Flash Tech — sábado 5 de diciembre de 2026</title>
       <link>https://flashtech.victorsnz.dev/#2026-12-05</link>

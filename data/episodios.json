@@ -62,6 +62,13 @@
       "descripcion": "Flash Tech del sábado 5 de diciembre de 2026: Qwen4-35B-A3B de Alibaba, la respuesta de Anthropic a OpenAI con su curva de pérdida de preentrenamiento, TypeScript 7.1 RC, tokens que vencen y cobertura de código en GitHub, el conector de Apple Health de Grok Bot, una falla crítica explotada en Azure API Management, el caso Artex en Estados Unidos y la demora del informe trimestral de Nvidia. Cierra con los 125 años del nacimiento de Arthur Samuel, quien acuñó el término machine learning.",
       "archivo": "flash-tech-2026-12-05-producido.mp3",
       "pubDate": "Sat, 05 Dec 2026 09:01:37 -0300"
+    },
+    {
+      "fecha": "2026-12-06",
+      "titulo": "Flash Tech — domingo 6 de diciembre de 2026",
+      "descripcion": "Flash Tech del domingo 6 de diciembre: OpenAI y Anthropic adelantan su migración a criptografía poscuántica tras hallar debilidades con modelos no lanzados, Google frena intentos de distillation sobre Gemini 4, DeepMind publica casi 28.000 papers formalizados en Lean y Musk busca cómputo para Grok. Además, la alerta del FBI sobre ataques automatizados con Artex, el chismecito con Jaan Tallinn y el Dot de Scott Kominers, y los tres años de Gemini.",
+      "archivo": "flash-tech-2026-12-06-producido.mp3",
+      "pubDate": "Sun, 06 Dec 2026 09:09:50 -0300"
     }
   ]
 }
