@@ -69,6 +69,13 @@
       "descripcion": "Flash Tech del domingo 6 de diciembre: OpenAI y Anthropic adelantan su migración a criptografía poscuántica tras hallar debilidades con modelos no lanzados, Google frena intentos de distillation sobre Gemini 4, DeepMind publica casi 28.000 papers formalizados en Lean y Musk busca cómputo para Grok. Además, la alerta del FBI sobre ataques automatizados con Artex, el chismecito con Jaan Tallinn y el Dot de Scott Kominers, y los tres años de Gemini.",
       "archivo": "flash-tech-2026-12-06-producido.mp3",
       "pubDate": "Sun, 06 Dec 2026 09:09:50 -0300"
+    },
+    {
+      "fecha": "2026-12-07",
+      "titulo": "Flash Tech — lunes 7 de diciembre de 2026",
+      "descripcion": "Flash Tech del lunes 7 de diciembre: la NSA evalúa restringir la investigación de criptografía con IA, Apple discute un App Store para agentes, Muse de Meta llega a la Unión Europea, Nadella habla de la frontera del costo por resultado y Microsoft Research presenta Freehand para agentes de código. Además, la alerta por el zero-day de Exchange Server, el código anónimo en Lean sobre resolución de singularidades, el chismecito con Dario Amodei y los 31 años de la sonda Galileo en Júpiter.",
+      "archivo": "flash-tech-2026-12-07-producido.mp3",
+      "pubDate": "Mon, 07 Dec 2026 09:02:46 -0300"
     }
   ]
 }

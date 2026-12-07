@@ -10,7 +10,7 @@
     <copyright>© 2026 Victor Sanchez</copyright>
     <description>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</description>
     <generator>actualizar_feed.py (Flash Tech)</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 09:31:16 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:56:10 -0300</lastBuildDate>
     <atom:link href="https://flashtech.victorsnz.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Victor Sanchez</itunes:author>
     <itunes:subtitle>Noticias diarias de tecnología, con Ada</itunes:subtitle>
@@ -28,6 +28,21 @@
       <title>Flash Tech</title>
       <link>https://flashtech.victorsnz.dev</link>
     </image>
+    <item>
+      <title>Flash Tech — lunes 7 de diciembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/#2026-12-07</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-07:episodio</guid>
+      <pubDate>Mon, 07 Dec 2026 09:02:46 -0300</pubDate>
+      <description>Flash Tech del lunes 7 de diciembre: la NSA evalúa restringir la investigación de criptografía con IA, Apple discute un App Store para agentes, Muse de Meta llega a la Unión Europea, Nadella habla de la frontera del costo por resultado y Microsoft Research presenta Freehand para agentes de código. Además, la alerta por el zero-day de Exchange Server, el código anónimo en Lean sobre resolución de singularidades, el chismecito con Dario Amodei y los 31 años de la sonda Galileo en Júpiter.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-12-07-producido.mp3" length="10338421" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — lunes 7 de diciembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>Flash Tech del lunes 7 de diciembre: la NSA evalúa restringir la investigación de criptografía con IA, Apple discute un App Store para agentes, Muse de Meta llega a la Unión Europea, Nadella habla de la frontera del costo por resultado y Microsoft Research presenta Freehand para agentes de código. Además, la alerta por el zero-day de Exchange Server, el código anónimo en Lean sobre resolución de singularidades, el chismecito con Dario Amodei y los 31 años de la sonda Galileo en Júpiter.</itunes:summary>
+      <itunes:duration>00:07:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+    </item>
     <item>
       <title>Flash Tech — domingo 6 de diciembre de 2026</title>
       <link>https://flashtech.victorsnz.dev/#2026-12-06</link>
