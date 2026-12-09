@@ -83,6 +83,13 @@
       "descripcion": "Flash Tech del martes 8 de diciembre: Notion, OpenAI, Microsoft y Nvidia se unen por el contexto interoperable entre agentes, Codex suma el plugin Capture para grabar demos de pull requests, Cognition lanza Devin Red Teaming y Cohere presenta Transcribe 2, con español incluido. Además, el ataque al CI de HashiCorp, la falla crítica de TeamViewer, el chismecito de GPT-6.3 en Codex y los 162 años de la muerte de George Boole.",
       "archivo": "flash-tech-2026-12-08-producido.mp3",
       "pubDate": "Tue, 08 Dec 2026 09:05:48 -0300"
+    },
+    {
+      "fecha": "2026-12-09",
+      "titulo": "Flash Tech — miércoles 9 de diciembre de 2026",
+      "descripcion": "Flash Tech del miércoles 9 de diciembre de 2026: Meta lanza Muse Ember 1.1, salen VS Code 1.150 y Antigravity 2.39, Anthropic publica anti-patrones de harness de agentes y el estándar WAG, Google presenta Nano Banana 3, la vulnerabilidad crítica NemesIIS en IIS y ASP.NET, y Claude ayuda a encontrar un candidato a planeta enano. Efeméride: 120 años del nacimiento de Grace Hopper.",
+      "archivo": "flash-tech-2026-12-09-producido.mp3",
+      "pubDate": "Wed, 09 Dec 2026 09:00:05 -0300"
     }
   ]
 }

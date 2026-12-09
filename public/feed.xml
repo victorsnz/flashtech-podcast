@@ -10,7 +10,7 @@
     <copyright>© 2026 Victor Sanchez</copyright>
     <description>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</description>
     <generator>actualizar_feed.py (Flash Tech)</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 09:56:19 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:10:36 -0300</lastBuildDate>
     <atom:link href="https://flashtech.victorsnz.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Victor Sanchez</itunes:author>
     <itunes:subtitle>Noticias diarias de tecnología, con Ada</itunes:subtitle>
@@ -28,6 +28,21 @@
       <title>Flash Tech</title>
       <link>https://flashtech.victorsnz.dev</link>
     </image>
+    <item>
+      <title>Flash Tech — miércoles 9 de diciembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/#2026-12-09</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-09:episodio</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:05 -0300</pubDate>
+      <description>Flash Tech del miércoles 9 de diciembre de 2026: Meta lanza Muse Ember 1.1, salen VS Code 1.150 y Antigravity 2.39, Anthropic publica anti-patrones de harness de agentes y el estándar WAG, Google presenta Nano Banana 3, la vulnerabilidad crítica NemesIIS en IIS y ASP.NET, y Claude ayuda a encontrar un candidato a planeta enano. Efeméride: 120 años del nacimiento de Grace Hopper.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-12-09-producido.mp3" length="10305820" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — miércoles 9 de diciembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>Flash Tech del miércoles 9 de diciembre de 2026: Meta lanza Muse Ember 1.1, salen VS Code 1.150 y Antigravity 2.39, Anthropic publica anti-patrones de harness de agentes y el estándar WAG, Google presenta Nano Banana 3, la vulnerabilidad crítica NemesIIS en IIS y ASP.NET, y Claude ayuda a encontrar un candidato a planeta enano. Efeméride: 120 años del nacimiento de Grace Hopper.</itunes:summary>
+      <itunes:duration>00:07:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+    </item>
     <item>
       <title>Flash Tech — martes 8 de diciembre de 2026</title>
       <link>https://flashtech.victorsnz.dev/#2026-12-08</link>
