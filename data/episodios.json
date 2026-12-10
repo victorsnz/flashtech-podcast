@@ -90,6 +90,13 @@
       "descripcion": "Flash Tech del miércoles 9 de diciembre de 2026: Meta lanza Muse Ember 1.1, salen VS Code 1.150 y Antigravity 2.39, Anthropic publica anti-patrones de harness de agentes y el estándar WAG, Google presenta Nano Banana 3, la vulnerabilidad crítica NemesIIS en IIS y ASP.NET, y Claude ayuda a encontrar un candidato a planeta enano. Efeméride: 120 años del nacimiento de Grace Hopper.",
       "archivo": "flash-tech-2026-12-09-producido.mp3",
       "pubDate": "Wed, 09 Dec 2026 09:00:05 -0300"
+    },
+    {
+      "fecha": "2026-12-10",
+      "titulo": "Flash Tech — jueves 10 de diciembre de 2026",
+      "descripcion": "Feliz jueves: Google lleva el Gemini agent y los minis a Workspace, Anthropic lanza async tools y Explore para Claude, Midjourney estrena V9 y sale React Native 0.89. En seguridad, HashiCorp suspende HCP Terraform por un acceso no autorizado y Cisco parchea una falla explotada en su Secure Email Gateway. Y de efeméride, los 211 años de Ada Lovelace.",
+      "archivo": "flash-tech-2026-12-10-producido.mp3",
+      "pubDate": "Thu, 10 Dec 2026 09:08:24 -0300"
     }
   ]
 }
