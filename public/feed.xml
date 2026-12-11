@@ -10,7 +10,7 @@
     <copyright>© 2026 Victor Sanchez</copyright>
     <description>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</description>
     <generator>actualizar_feed.py (Flash Tech)</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 10:35:02 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:49:36 -0300</lastBuildDate>
     <atom:link href="https://flashtech.victorsnz.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Victor Sanchez</itunes:author>
     <itunes:subtitle>Noticias diarias de tecnología, con Ada</itunes:subtitle>
@@ -28,6 +28,21 @@
       <title>Flash Tech</title>
       <link>https://flashtech.victorsnz.dev</link>
     </image>
+    <item>
+      <title>Flash Tech — viernes 11 de diciembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/#2026-12-11</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-11:episodio</guid>
+      <pubDate>Fri, 11 Dec 2026 10:25:48 -0300</pubDate>
+      <description>Claude Duet sale de la preview, Anthropic actualiza su Risk Report con más cautela, Microsoft presenta MAI Code 2.1, Google lanza Gemini Transcribe y Grok Bot llega al Apple Watch. En programación, programmatic tool calling en Copilot y Godot 4.8; en seguridad, el parche de emergencia para una falla de IIS que ya se explota. Más el chismecito de Amodei en 60 Minutes y una efeméride nerd: la Mars Climate Orbiter.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-12-11-producido.mp3" length="10187329" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — viernes 11 de diciembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>Claude Duet sale de la preview, Anthropic actualiza su Risk Report con más cautela, Microsoft presenta MAI Code 2.1, Google lanza Gemini Transcribe y Grok Bot llega al Apple Watch. En programación, programmatic tool calling en Copilot y Godot 4.8; en seguridad, el parche de emergencia para una falla de IIS que ya se explota. Más el chismecito de Amodei en 60 Minutes y una efeméride nerd: la Mars Climate Orbiter.</itunes:summary>
+      <itunes:duration>00:06:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+    </item>
     <item>
       <title>Flash Tech — jueves 10 de diciembre de 2026</title>
       <link>https://flashtech.victorsnz.dev/#2026-12-10</link>

@@ -97,6 +97,13 @@
       "descripcion": "Feliz jueves: Google lleva el Gemini agent y los minis a Workspace, Anthropic lanza async tools y Explore para Claude, Midjourney estrena V9 y sale React Native 0.89. En seguridad, HashiCorp suspende HCP Terraform por un acceso no autorizado y Cisco parchea una falla explotada en su Secure Email Gateway. Y de efeméride, los 211 años de Ada Lovelace.",
       "archivo": "flash-tech-2026-12-10-producido.mp3",
       "pubDate": "Thu, 10 Dec 2026 09:08:24 -0300"
+    },
+    {
+      "fecha": "2026-12-11",
+      "titulo": "Flash Tech — viernes 11 de diciembre de 2026",
+      "descripcion": "Claude Duet sale de la preview, Anthropic actualiza su Risk Report con más cautela, Microsoft presenta MAI Code 2.1, Google lanza Gemini Transcribe y Grok Bot llega al Apple Watch. En programación, programmatic tool calling en Copilot y Godot 4.8; en seguridad, el parche de emergencia para una falla de IIS que ya se explota. Más el chismecito de Amodei en 60 Minutes y una efeméride nerd: la Mars Climate Orbiter.",
+      "archivo": "flash-tech-2026-12-11-producido.mp3",
+      "pubDate": "Fri, 11 Dec 2026 10:25:48 -0300"
     }
   ]
 }
