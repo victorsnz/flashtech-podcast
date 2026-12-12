@@ -104,6 +104,13 @@
       "descripcion": "Claude Duet sale de la preview, Anthropic actualiza su Risk Report con más cautela, Microsoft presenta MAI Code 2.1, Google lanza Gemini Transcribe y Grok Bot llega al Apple Watch. En programación, programmatic tool calling en Copilot y Godot 4.8; en seguridad, el parche de emergencia para una falla de IIS que ya se explota. Más el chismecito de Amodei en 60 Minutes y una efeméride nerd: la Mars Climate Orbiter.",
       "archivo": "flash-tech-2026-12-11-producido.mp3",
       "pubDate": "Fri, 11 Dec 2026 10:25:48 -0300"
+    },
+    {
+      "fecha": "2026-12-12",
+      "titulo": "Flash Tech — sábado 12 de diciembre de 2026",
+      "descripcion": "OpenAI lanza GPT-6.3 Astra con audio y video nativos y un modo persistente, Thinking Machines libera Inkling 2 Mini Base, novedades de Gemini para devs, ACE Music v1 Flash open source, HashiCorp con HCP Terraform suspendido y una falla crítica explotada en Vite. Cierra con Musk y los tokens de los agentes, y los 125 años de la primera señal de radio transatlántica de Marconi.",
+      "archivo": "flash-tech-2026-12-12-producido.mp3",
+      "pubDate": "Sat, 12 Dec 2026 08:53:55 -0300"
     }
   ]
 }
