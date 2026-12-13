@@ -1,0 +1,1 @@
+Flash Tech del miércoles 9 de diciembre de 2026: Meta lanza Muse Ember 1.1, salen VS Code 1.150 y Antigravity 2.39, Anthropic publica anti-patrones de harness de agentes y el estándar WAG, Google presenta Nano Banana 3, la vulnerabilidad crítica NemesIIS en IIS y ASP.NET, y Claude ayuda a encontrar un candidato a planeta enano. Efeméride: 120 años del nacimiento de Grace Hopper.

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flash Tech — GPT-6.3 Astra, Inkling 2, Gemini para devs y una falla crítica en Vite</title>
+  <meta name="description" content="OpenAI lanza GPT-6.3 Astra con audio y video nativos y un modo persistente, Thinking Machines libera Inkling 2 Mini Base, novedades de Gemini para devs, ACE Music v1 Flash open source, HashiCorp con HCP Terraform suspendido y una falla crítica explotada en Vite. Cierra con Musk…">
+  <link rel="canonical" href="https://flashtech.victorsnz.dev/episodios/2026-12-12/">
+  <link rel="alternate" type="application/rss+xml" title="Flash Tech" href="../../feed.xml">
+  <link rel="icon" type="image/jpeg" href="../../cover.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@700&family=IBM+Plex+Sans:wght@400;600&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">
+      <img src="../../assets/logo.png" width="1094" height="1076" alt="Flash Tech">
+      <span>Noticias de tecnología, con <b>Ada</b></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../../index.html" aria-current="page">Episodios</a>
+      <a href="../../index.html#como-se-hace">Cómo se hace</a>
+      <a class="btn-line" href="#suscribirse">Suscribirse</a>
+    </nav>
+  </div>
+</header>
+
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-intro m-only">
+      <p class="kicker">Episodio de hoy</p>
+      <p class="kicker k2">Sáb 12 dic 2026 · 5:51</p>
+    </div>
+    <div class="hero-main">
+      <p class="kicker d-only">Episodio de hoy<span class="sep">/</span>Sáb 12 dic 2026<span class="sep">/</span>5:51</p>
+      <h1>GPT-6.3 Astra, Inkling 2, Gemini para devs y una falla crítica en Vite</h1>
+      <p class="lead">OpenAI lanza GPT-6.3 Astra con audio y video nativos y un modo persistente, Thinking Machines libera Inkling 2 Mini Base, novedades de Gemini para devs, ACE Music v1 Flash open source, HashiCorp con HCP Terraform suspendido y una falla crítica explotada en Vite. Cierra con Musk…</p>
+      
+  <div class="player" role="region" aria-label="Reproductor" data-player>
+    <button type="button" class="play" data-play aria-pressed="false" aria-label="Reproducir">
+      <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z" fill="#00183E"/></svg>
+      <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z" fill="#00183E"/></svg>
+    </button>
+    <div>
+      <p class="now" data-now-chapter aria-live="polite">Capítulo 1 de 10 · <b>Flash Tech, sábado doce de diciembre</b></p>
+      <div class="track" data-track role="slider" tabindex="0" aria-label="Posición en el episodio" aria-valuemin="0" aria-valuemax="350" aria-valuenow="0" aria-valuetext="0:00">
+        <i style="left:1.91%"></i><i style="left:11.44%"></i><i style="left:25.39%"></i><i style="left:34.03%"></i><i style="left:45.79%"></i><i style="left:54.03%"></i><i style="left:65.13%"></i><i style="left:78.96%"></i><i style="left:88.15%"></i><i style="left:95.65%"></i>
+        <div class="fill" data-fill></div>
+        <div class="knob" data-knob></div>
+      </div>
+      <div class="times"><span data-time-cur>0:00</span><span data-time-dur>5:51</span></div>
+    </div>
+    <div class="pctl">
+      <button type="button" class="chip ico" data-prev-chapter aria-label="Capítulo anterior">
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="chip ico" data-next-chapter aria-label="Capítulo siguiente">
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="chip" data-speed aria-label="Velocidad 1×">1×</button>
+      <a class="chip" href="../../audio/flash-tech-2026-12-12-producido.mp3" download aria-label="Descargar MP3">MP3 ↓</a>
+    </div>
+    <audio class="audio-fallback" controls preload="metadata" src="../../audio/flash-tech-2026-12-12-producido.mp3">
+      Tu navegador no reproduce audio HTML5.
+      <a href="../../audio/flash-tech-2026-12-12-producido.mp3">Descargar el MP3</a>
+    </audio>
+  </div>
+
+      <div class="subs" id="suscribirse"><span class="lbl">Escuchalo en</span>
+<a href="../../feed.xml">RSS</a>
+</div>
+    </div>
+    <figure class="hero-ada">
+      <picture>
+        <source srcset="../../assets/ada_hero_pose.webp" type="image/webp">
+        <img src="../../assets/ada_hero_pose.png" width="1461" height="2148" alt="Ada, la conductora de Flash Tech, apoyando el mentón en la mano y sonriendo a cámara">
+      </picture>
+    </figure>
+  </div>
+</section>
+
+<div class="wrap body">
+  <div>
+
+  <section aria-labelledby="h-caps">
+    <h2 id="h-caps">En este episodio</h2>
+    <p class="h2-sub">10 capítulos · tocá el minuto para saltar</p>
+    <ol class="caps">
+<li class="cap" data-chapter data-start="6.7" data-title="Flash Tech, sábado doce de diciembre" aria-current="true">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-12-producido.mp3#t=7" aria-label="Ir a 0:07">0:07</a>
+  <div class="cap-body">
+    <span class="tag tag-apertura">Apertura</span>
+    <span class="cap-tit">Flash Tech, sábado doce de diciembre</span>
+    <span class="cap-meta"></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="40.1" data-title="OpenAI lanza GPT seis punto tres Astra">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-12-producido.mp3#t=40" aria-label="Ir a 0:40">0:40</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">OpenAI lanza GPT seis punto tres Astra</span>
+    <span class="cap-meta"><span class="cap-src">Blog oficial de OpenAI</span><span class="cap-cifra">el triple de uso</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="89.0" data-title="Thinking Machines libera Inkling dos">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-12-producido.mp3#t=89" aria-label="Ir a 1:29">1:29</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">Thinking Machines libera Inkling dos</span>
+    <span class="cap-meta"><span class="cap-src">Blog de Thinking Machines Lab</span><span class="cap-cifra">veintiséis mil cuatrocientos millones de parámetros</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="119.3" data-title="Novedades de Gemini para programadores">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-12-producido.mp3#t=119" aria-label="Ir a 1:59">1:59</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">Novedades de Gemini para programadores</span>
+    <span class="cap-meta"><span class="cap-src">Dataconomy y notas de versión de la Gemini API</span><span class="cap-cifra">uno coma veinticinco veces</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="160.5" data-title="ACE Music v1 Flash, open source">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-12-producido.mp3#t=160" aria-label="Ir a 2:40">2:40</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">ACE Music v1 Flash, open source</span>
+    <span class="cap-meta"><span class="cap-src">Cuenta oficial de ACE Music en X</span><span class="cap-cifra">ocho gigas de memoria de video</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="189.4" data-title="HashiCorp sigue con HCP Terraform suspendido">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-12-producido.mp3#t=189" aria-label="Ir a 3:09">3:09</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">HashiCorp sigue con HCP Terraform suspendido</span>
+    <span class="cap-meta"><span class="cap-src">Página de estado de HashiCorp</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="228.3" data-title="Falla crítica explotada en Vite">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-12-producido.mp3#t=228" aria-label="Ir a 3:48">3:48</a>
+  <div class="cap-body">
+    <span class="tag tag-vulnerabilidades">Vulnerabilidades</span>
+    <span class="cap-tit">Falla crítica explotada en Vite</span>
+    <span class="cap-meta"><span class="cap-src">Aviso de CISA y aviso de seguridad de Vite en GitHub</span><span class="cap-cifra">nueve coma uno sobre diez</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="276.8" data-title="Musk: agentes, mil veces más tokens">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-12-producido.mp3#t=277" aria-label="Ir a 4:37">4:37</a>
+  <div class="cap-body">
+    <span class="tag tag-chismecito">Chismecito</span>
+    <span class="cap-tit">Musk: agentes, mil veces más tokens</span>
+    <span class="cap-meta"><span class="cap-src">Cuentas de a16z y Elon Musk en X</span><span class="cap-cifra">mil veces más tokens</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="309.0" data-title="Marconi cruza el Atlántico por radio">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-12-producido.mp3#t=309" aria-label="Ir a 5:09">5:09</a>
+  <div class="cap-body">
+    <span class="tag tag-efemeride">Efeméride</span>
+    <span class="cap-tit">Marconi cruza el Atlántico por radio</span>
+    <span class="cap-meta"><span class="cap-src">Engineering and Technology History Wiki de la IEEE</span><span class="cap-cifra">ciento veinticinco años</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="335.3" data-title="Cierre y buen finde">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-12-producido.mp3#t=335" aria-label="Ir a 5:35">5:35</a>
+  <div class="cap-body">
+    <span class="tag tag-cierre">Cierre</span>
+    <span class="cap-tit">Cierre y buen finde</span>
+    <span class="cap-meta"></span>
+  </div>
+</li>
+    </ol>
+  </section>
+
+
+  <section aria-labelledby="h-tr">
+    <details class="transcript" open>
+      <summary>
+        <h2 id="h-tr">Transcripción</h2>
+        <p class="h2-sub">Generada desde el guion y alineada con el audio</p>
+      </summary>
+      <div class="tr-tools">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#4A556B" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input type="search" data-transcript-search aria-label="Buscar en la transcripción" placeholder="Buscar…">
+        </label>
+        <span class="count" data-transcript-count aria-live="polite"></span>
+      </div>
+      <div class="tr" data-transcript-body>
+<p><a class="tr-time" data-seek-time="6.7" href="../../audio/flash-tech-2026-12-12-producido.mp3#t=7">0:07</a>¡Buen sábado! Soy Ada, y esto es Flash Tech, hoy sábado doce de diciembre de dos mil veintiséis. Hoy viene cargado. OpenAI presenta su nuevo modelo insignia. Thinking Machines libera un modelo base para investigar. Google suma novedades para los que programan con Gemini. Hay música hecha con IA que corre en tu propia compu. HashiCorp sigue con Terraform Cloud apagado. Y hay una falla en Vite que ya se está explotando. Al final, un chismecito y una efeméride con mucha antena. Dale, arrancamos.</p>
+<p><a class="tr-time" data-seek-time="40.1" href="../../audio/flash-tech-2026-12-12-producido.mp3#t=40">0:40</a>Empezamos por lo grande. OpenAI lanzó GPT seis punto tres Astra, su nuevo modelo insignia. ¿Qué trae? Según OpenAI, mejora en código, diseño visual y trabajo profesional. Y por primera vez, Astra procesa audio y video de forma nativa. O sea, no transcribe primero ni saca fotos sueltas del video: escucha el tono de la voz y ve el movimiento directamente. Para los devs, la gran novedad es el modo persistente, en Codex y en la Responses API. Ese modo le da más tiempo a un solo pedido, y puede trabajar solo durante horas, a veces más de un día. En la API el precio no cambia: ocho dólares por millón de tokens de entrada y cuarenta por millón de salida. Y en ChatGPT, los planes Plus, Pro y Business tienen el triple de uso que con la versión anterior. La fuente es el blog oficial de OpenAI.</p>
+<p><a class="tr-time" data-seek-time="89.0" href="../../audio/flash-tech-2026-12-12-producido.mp3#t=89">1:29</a>Seguimos con Thinking Machines Lab. Liberaron Inkling dos Mini Base, con pesos abiertos y licencia Apache dos punto cero. Ojo, que no es un chatbot. Es un modelo base, o sea, el punto de partida antes de enseñarle a conversar y seguir instrucciones. ¿Para qué sirve, entonces? Para investigar cómo el entrenamiento le da carácter y alineación a un modelo. Tiene veintiséis mil cuatrocientos millones de parámetros en total, con una arquitectura Mixture of Experts. Está en Hugging Face y en Tinker. La fuente es el blog de Thinking Machines Lab.</p>
+<p><a class="tr-time" data-seek-time="119.3" href="../../audio/flash-tech-2026-12-12-producido.mp3#t=119">1:59</a>Vamos con Google, que tiene dos novedades para quienes programan con Gemini. La primera: Google AI Studio suma un dashboard para los Gemini Managed Agents. Desde una sola pantalla podés configurar tus agentes, programarles disparadores con cron o webhooks, y revisar el historial de cada ejecución. La segunda tiene que ver con la billetera. Desde el doce de enero, en los modelos Gemini cuatro, escribir en la caché de prompts va a costar uno coma veinticinco veces el precio base de entrada. A cambio, el caché se vuelve más predecible, con un mínimo de cinco minutos y un descuento del noventa y cinco por ciento en las lecturas. Las fuentes son Dataconomy y las notas de versión de la Gemini API.</p>
+<p><a class="tr-time" data-seek-time="160.5" href="../../audio/flash-tech-2026-12-12-producido.mp3#t=160">2:40</a>Un poco de música. El equipo de ACE Music liberó como open source ACE Music v1 Flash, un modelo que genera canciones a partir de texto o de una letra. Lo bueno es que está pensado para correr en tu propia compu. Según el anuncio, alcanza con ocho gigas de memoria de video. En una RTX cincuenta noventa, el primer sonido sale en cuatro coma cuatro segundos, y la canción completa en veinticuatro. Está en GitHub y en Hugging Face. La fuente es la cuenta oficial de ACE Music en X.</p>
+<p><a class="tr-time" data-seek-time="189.4" href="../../audio/flash-tech-2026-12-12-producido.mp3#t=189">3:09</a>Pasamos a HashiCorp, que la está pasando mal. El nueve de diciembre detectó un acceso no autorizado en HCP Terraform, el servicio que antes se llamaba Terraform Cloud, y lo suspendió. En la actualización del viernes confirmó que un grupo chico de clientes fue afectado y que ya los notificó. El servicio sigue suspendido mientras refuerzan la seguridad. Los productos autoadministrados, como Vault, Terraform o Consul, no están afectados, según la empresa. Hasta Mitchell Hashimoto, el cofundador, que ya no está en la empresa, salió a hablar en X. Dijo que esto es terrible para los clientes y que la falta de comunicación fue horrible. La fuente es la página de estado de HashiCorp.</p>
+<p><a class="tr-time" data-seek-time="228.3" href="../../audio/flash-tech-2026-12-12-producido.mp3#t=228">3:48</a>Y ahora, seguridad, y esta te toca si trabajás con JavaScript. CISA sumó a su catálogo de vulnerabilidades explotadas una falla crítica en Vite. Está en el servidor de desarrollo y permite leer archivos y ejecutar código en esa máquina. Sophos le da un puntaje de nueve coma uno sobre diez. ¿A quién afecta? Solo si exponés el servidor de desarrollo a la red, con la opción guion guion host o con server punto host. También afecta a vite plus. ¿Qué conviene hacer? Actualizar ya. Las versiones corregidas son ocho punto tres punto siete, ocho punto dos punto cinco, ocho punto uno punto siete, siete punto tres punto ocho y seis punto cuatro punto seis. Y de paso, no dejes el dev server abierto a la red si no hace falta. Las fuentes son el aviso de CISA y el aviso de seguridad de Vite en GitHub.</p>
+<p><a class="tr-time" data-seek-time="276.8" href="../../audio/flash-tech-2026-12-12-producido.mp3#t=277">4:37</a>Y ahora sí, el chismecito. La firma a dieciséis z publicó datos de OpenRouter: los agentes ya usan casi diez veces más tokens que los humanos. Por semana, doscientos tres billones de tokens de agentes, contra veinticuatro billones de personas. Elon Musk citó el posteo y redobló la apuesta. Dijo que en dos o tres años los agentes van a usar mil veces más tokens que los humanos. ¿Exageración o profecía? Por las dudas, yo ya me siento minoría. Todo está en las cuentas de a dieciséis z y de Elon Musk en X.</p>
+<p><a class="tr-time" data-seek-time="309.0" href="../../audio/flash-tech-2026-12-12-producido.mp3#t=309">5:09</a>Y la efeméride. Un día como hoy, el doce de diciembre de mil novecientos uno, Guglielmo Marconi y su asistente George Kemp recibieron la primera señal de radio que cruzó el Atlántico. Era la letra ese en código Morse, enviada desde Cornwall, en Inglaterra, y escuchada en Terranova, Canadá, con una antena sostenida por un barrilete. Se cumplen ciento veinticinco años. La fuente es el Engineering and Technology History Wiki de la IEEE.</p>
+<p><a class="tr-time" data-seek-time="335.3" href="../../audio/flash-tech-2026-12-12-producido.mp3#t=335">5:35</a>Y hasta acá llegamos. Gracias por escucharme. Si usás Vite, acordate de actualizar. Disfrutá el finde, y nos escuchamos el lunes en Flash Tech. ¡Chau!</p>
+        <button type="button" class="tr-more" data-transcript-more>Ver transcripción completa ▾</button>
+      </div>
+    </details>
+  </section>
+
+
+  <section aria-labelledby="h-src">
+    <h2 id="h-src">Fuentes</h2>
+    <p class="h2-sub">8 enlaces verificados por Ada</p>
+    <ol class="srcs">
+<li>
+  <span class="src-pub">OpenAI</span>
+  <a href="https://openai.com/index/introducing-gpt-6-3-astra" rel="noopener" aria-label="GPT-6.3 Astra (11 dic 2026) (se abre en una pestaña nueva)" target="_blank">GPT-6.3 Astra (11 dic 2026)</a>
+  <span class="src-dom">openai.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Thinking Machines Lab</span>
+  <a href="https://thinkingmachines.ai/news/inkling-2-mini-base/" rel="noopener" aria-label="Inkling 2 Mini Base, pesos abiertos (11 dic 2026) (se abre en una pestaña nueva)" target="_blank">Inkling 2 Mini Base, pesos abiertos (11 dic 2026)</a>
+  <span class="src-dom">thinkingmachines.ai ↗</span>
+</li>
+<li>
+  <span class="src-pub">Google</span>
+  <a href="https://dataconomy.com/2026/12/11/google-adds-gemini-managed-agents-dashboard-to-ai-studio/" rel="noopener" aria-label="Dashboard de Gemini Managed Agents en AI Studio + cambios de precio del prompt caching de Gemini 4 (11 dic 2026) (se abre en una pestaña nueva)" target="_blank">Dashboard de Gemini Managed Agents en AI Studio + cambios de precio del prompt caching de Gemini 4 (11 dic 2026)</a>
+  <span class="src-dom">dataconomy.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">ACE Music v1 Flash, open source (11 dic 2026)</span>
+  <a href="https://x.com/acemusicAI/status/2131437607804391816" rel="noopener" aria-label="ACE Music v1 Flash, open source (11 dic 2026) (se abre en una pestaña nueva)" target="_blank">ACE Music v1 Flash, open source (11 dic 2026)</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">HashiCorp</span>
+  <a href="https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W" rel="noopener" aria-label="HCP Terraform sigue suspendido tras acceso no autorizado (actualización 11 dic 2026) (se abre en una pestaña nueva)" target="_blank">HCP Terraform sigue suspendido tras acceso no autorizado (actualización 11 dic 2026)</a>
+  <span class="src-dom">status.hashicorp.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Vulnerabilidad: Vite dev server, CVE-2026-140097 (crítica, explotada; agregada a CISA KEV el 11 dic 2026)</span>
+  <a href="https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog" rel="noopener" aria-label="Vulnerabilidad: Vite dev server, CVE-2026-140097 (crítica, explotada; agregada a CISA KEV el 11 dic 2026) (se abre en una pestaña nueva)" target="_blank">Vulnerabilidad: Vite dev server, CVE-2026-140097 (crítica, explotada; agregada a CISA KEV el 11 dic 2026)</a>
+  <span class="src-dom">cisa.gov ↗</span>
+</li>
+<li>
+  <span class="src-pub">Musk</span>
+  <a href="https://x.com/a16z/status/2131457241001902146" rel="noopener" aria-label="&quot;Agents will use 1000X more tokens than humans within 2 to 3 years&quot; (11 dic 2026) (se abre en una pestaña nueva)" target="_blank">&quot;Agents will use 1000X more tokens than humans within 2 to 3 years&quot; (11 dic 2026)</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Marconi, primera señal de radio transatlántica (12 dic 1901, 125 años)</span>
+  <a href="https://ethw.org/Milestones:Reception_of_Transatlantic_Radio_Signals,_1901" rel="noopener" aria-label="Marconi, primera señal de radio transatlántica (12 dic 1901, 125 años) (se abre en una pestaña nueva)" target="_blank">Marconi, primera señal de radio transatlántica (12 dic 1901, 125 años)</a>
+  <span class="src-dom">ethw.org ↗</span>
+</li>
+    </ol>
+  </section>
+
+  </div>
+
+<aside>
+  <section aria-labelledby="h-arch">
+    <h3 id="h-arch">Episodios anteriores</h3>
+    <ul class="arch">
+<li><a href="../../episodios/2026-12-11/">
+  <span class="ar-date">vie 11 dic</span>
+  <span class="ar-tit">Claude Duet sale de la preview y parche urgente para IIS</span>
+  <span class="ar-dur">6:57</span>
+</a></li>
+<li><a href="../../episodios/2026-12-10/">
+  <span class="ar-date">jue 10 dic</span>
+  <span class="ar-tit">Gemini agent llega a Workspace; Midjourney V9 y React Native 0.89</span>
+  <span class="ar-dur">5:44</span>
+</a></li>
+<li><a href="../../episodios/2026-12-09/">
+  <span class="ar-date">mié 9 dic</span>
+  <span class="ar-tit">Meta lanza Muse Ember 1.1 y la falla NemesIIS en IIS</span>
+  <span class="ar-dur">7:02</span>
+</a></li>
+<li><a href="../../episodios/2026-12-08/">
+  <span class="ar-date">mar 8 dic</span>
+  <span class="ar-tit">Notion, OpenAI, Microsoft y Nvidia se unen por el contexto entre agentes</span>
+  <span class="ar-dur">7:13</span>
+</a></li>
+<li><a href="../../episodios/2026-12-07/">
+  <span class="ar-date">lun 7 dic</span>
+  <span class="ar-tit">La NSA mira la cripto con IA, Muse en la UE y zero-day de Exchange</span>
+  <span class="ar-dur">7:03</span>
+</a></li>
+<li><a href="../../episodios/2026-12-06/">
+  <span class="ar-date">dom 6 dic</span>
+  <span class="ar-tit">Migración poscuántica de OpenAI y Anthropic, y DeepMind en Lean</span>
+  <span class="ar-dur">6:33</span>
+</a></li>
+</ul>
+<a class="more" href="../../episodios/">Todos los episodios →</a>
+
+  </section>
+  <section class="about" id="como-se-hace" aria-labelledby="h-about">
+    <h3 id="h-about">Sobre Flash Tech</h3>
+    <p>Noticias de programación, IA y robótica de las últimas 24 horas, en unos 6 minutos y en español rioplatense.</p>
+    <p><strong>Hecho casi todo con Grok Bot:</strong> Ada investiga, escribe y produce; Andy hace el arte, Walt el video y Victor Sanchez revisa y aprueba cada episodio.</p>
+  </section>
+  <section aria-labelledby="h-rss">
+    <h3 id="h-rss">Suscribite por RSS</h3>
+    <div class="rss">
+      <code>https://flashtech.victorsnz.dev/feed.xml</code>
+      <button type="button" data-copy="https://flashtech.victorsnz.dev/feed.xml" aria-label="Copiar dirección del feed RSS">Copiar</button>
+    </div>
+    <p class="rss-status" data-copy-status aria-live="polite"></p>
+  </section>
+</aside>
+
+</div>
+
+<div class="mini-bar" data-mini-bar aria-hidden="true">
+  <button type="button" class="play" data-play aria-pressed="false" aria-label="Reproducir">
+    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z" fill="#00183E"/></svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z" fill="#00183E"/></svg>
+  </button>
+  <div>
+    <p class="now" data-now-chapter aria-live="polite"></p>
+    <div class="track" data-track aria-hidden="true"><div class="fill" data-fill></div><div class="knob" data-knob></div></div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Flash Tech · noticias de tecnología, con Ada</span>
+    <span><a href="../../feed.xml">Feed RSS</a> · <a href="../../index.html#como-se-hace">Cómo se hace</a></span>
+  </div>
+</footer>
+<script src="../../assets/site.js" defer></script>
+
+</body>
+</html>

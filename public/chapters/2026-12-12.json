@@ -1,0 +1,55 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.7,
+      "title": "Flash Tech, sábado doce de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 40.1,
+      "title": "OpenAI lanza GPT seis punto tres Astra",
+      "toc": true
+    },
+    {
+      "startTime": 89.0,
+      "title": "Thinking Machines libera Inkling dos",
+      "toc": true
+    },
+    {
+      "startTime": 119.3,
+      "title": "Novedades de Gemini para programadores",
+      "toc": true
+    },
+    {
+      "startTime": 160.5,
+      "title": "ACE Music v1 Flash, open source",
+      "toc": true
+    },
+    {
+      "startTime": 189.4,
+      "title": "HashiCorp sigue con HCP Terraform suspendido",
+      "toc": true
+    },
+    {
+      "startTime": 228.3,
+      "title": "Falla crítica explotada en Vite",
+      "toc": true
+    },
+    {
+      "startTime": 276.8,
+      "title": "Musk: agentes, mil veces más tokens",
+      "toc": true
+    },
+    {
+      "startTime": 309.0,
+      "title": "Marconi cruza el Atlántico por radio",
+      "toc": true
+    },
+    {
+      "startTime": 335.3,
+      "title": "Cierre y buen finde",
+      "toc": true
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+OpenAI lanza GPT-6.3 Astra con audio y video nativos y un modo persistente, Thinking Machines libera Inkling 2 Mini Base, novedades de Gemini para devs, ACE Music v1 Flash open source, HashiCorp con HCP Terraform suspendido y una falla crítica explotada en Vite. Cierra con Musk y los tokens de los agentes, y los 125 años de la primera señal de radio transatlántica de Marconi.

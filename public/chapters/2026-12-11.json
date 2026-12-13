@@ -1,0 +1,65 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.8,
+      "title": "Flash Tech, viernes once de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 41.1,
+      "title": "Claude Duet sale de la preview",
+      "toc": true
+    },
+    {
+      "startTime": 82.3,
+      "title": "Anthropic actualiza su Risk Report",
+      "toc": true
+    },
+    {
+      "startTime": 115.6,
+      "title": "MAI Code dos punto uno",
+      "toc": true
+    },
+    {
+      "startTime": 153.2,
+      "title": "Google lanza Gemini Transcribe",
+      "toc": true
+    },
+    {
+      "startTime": 182.3,
+      "title": "Grok Bot llegó al Apple Watch",
+      "toc": true
+    },
+    {
+      "startTime": 200.1,
+      "title": "Programmatic tool calling en Copilot",
+      "toc": true
+    },
+    {
+      "startTime": 237.5,
+      "title": "Salió Godot cuatro punto ocho",
+      "toc": true
+    },
+    {
+      "startTime": 268.0,
+      "title": "Falla crítica explotada en IIS",
+      "toc": true
+    },
+    {
+      "startTime": 326.3,
+      "title": "Amodei apunta a Huang y Zuckerberg",
+      "toc": true
+    },
+    {
+      "startTime": 369.4,
+      "title": "Mars Climate Orbiter, veintiocho años",
+      "toc": true
+    },
+    {
+      "startTime": 399.6,
+      "title": "Hasta mañana, soy Ada",
+      "toc": true
+    }
+  ]
+}

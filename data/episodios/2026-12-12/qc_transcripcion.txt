@@ -1,0 +1,57 @@
+0.0	13.7	Buen sábado, soy Ada y esto es Flash Tech. Hoy, sábado 12 de diciembre de 2026. Hoy viene
+13.7	19.4	cargado. OpenAI presenta su nuevo modelo insignia. Thinking Machines libera un modelo
+19.4	24.7	base para investigar. Google suma novedades para los que programan con Gemini. Hay música
+24.7	30.5	hecha con IA que corren tu propia compu. HashiCorp sigue con terraformcloud apagado y hay una
+30.5	36.2	facha en byte que ya se está explotando. Al final, un chismecito y una efeméride con mucha antena.
+36.2	46.0	Dale, arrancamos. Empezamos por lo grande. OpenAI lanzó GPT 6.3 Astra, su nuevo modelo insignia.
+46.0	52.3	¿Qué trae? Según OpenAI, mejora en código, diseño visual y trabajo profesional. Y por primera
+52.3	58.2	vez, Astra procesa audio y video de forma nativa. O sea, no transcribe primero ni saca fotos sueltas
+58.2	63.1	del video. Escucha el tono de la voz y ve el movimiento directamente. Para los devs, la gran
+63.1	68.8	novedad es el modo persistente, en Codex y en la Responses API. Ese modo le da más tiempo a un
+68.8	74.4	solo pedido, y puede trabajar solo durante horas, a veces más de un día. En la API el precio no
+74.4	79.5	cambia. 8 dólares por millón de tokens de entrada y 40 por millón de salida. Y en chat
+79.6	85.0	GPT, los planes Plus, Pro y Business tienen el triple de uso que con la versión anterior. La fuente
+85.0	92.2	es el blog oficial de OpenAI. Seguimos con Thinking Machines Lab. Liberaron Inkling 2
+92.2	98.1	mini-base, con pesos abiertos y licencia Apache 2.0. Ojo que no es un chatbot, es un modelo base,
+98.1	102.6	o sea, el punto de partida antes de enseñarle a conversar y seguir instrucciones. ¿Para
+102.6	106.9	qué sirve entonces? Para investigar cómo el entrenamiento le da carácter y alineación a un
+106.9	113.1	modelo. Tiene 26.400 millones de parámetros en total, con una arquitectura Mixture of Experts,
+113.1	117.2	está en Hineface y en Tinker. La fuente es el blog de Thinking Machines Lab.
+119.3	124.0	Vamos con Google, que tiene dos novedades para quienes programan con Gemini. La primera,
+124.0	130.0	Google AI Studio suma un dashboard para los Gemini Managed Agents. Desde una sola pantalla
+130.0	135.5	puedes configurar tus agentes, programarles disparadores con cron o webhooks, y revisar
+135.5	140.4	el historial de cada ejecución. La segunda tiene que ver con la billetera. Desde el 12 de enero,
+140.4	146.4	en los modelos Gemini 4, escribir en la caché de Prompts va a costar 1,25 veces el precio
+146.4	151.9	base de entrada. A cambio, el caché se vuelve más predecible, con un mínimo de 5 minutos y un
+151.9	158.3	descuento del 95% en las lecturas. La fuente son DataConomy y las notas de versión de la Gemini API.
+159.3	165.8	Un poco de música. El equipo de Ace Music liberó como open source Ace Music B1 Flash,
+165.8	171.1	un modelo que genera canciones a partir de texto o de una letra. Lo bueno es que está pensado para
+171.1	176.4	correr en tu propia compu. Según el anuncio, alcanza con 8 GB de memoria de video. En una
+176.4	183.2	RTX 5090, el primer sonido sale en 4,4 segundos, y la canción completa en 24. Está en
+183.2	187.0	GitHub y en Huggingface. La fuente es la cuenta oficial de Ace Music en X.
+189.2	195.0	Pasamos a HashiCord, que la está pasando mal. El 9 de diciembre detectó un acceso no autorizado en
+195.0	200.5	HCP Terraform. El servicio que antes se llamaba Terraform Cloud, y lo suspendió. En la actualización
+200.5	204.6	del viernes, confirmó que un grupo chico de cliente fue afectado y que ya lo notificó.
+204.6	210.0	El servicio sigue suspendido mientras refuerzan la seguridad. Los productos autoadministrados,
+210.0	215.7	como Vault, Terraform o Consul, no están afectados según la empresa. Hasta Michelle HashiMoto,
+215.7	220.7	el cofundador, que ya no está en la empresa, salió a hablar en X. Dijo que esto es terrible para
+220.7	225.6	los clientes y que la falta de comunicación fue horrible. La fuente es la página de estado de
+225.6	231.6	HashiCorp. Y ahora, seguridad, y ésta te toca si trabajas con JavaScript.
+231.6	237.7	Si se asumó a su catálogo de vulnerabilidades explotadas, una falla crítica embite. Está
+237.7	241.9	en el Servidor de Desarrollo y permite leer archivos y ejecutar código en esa máquina.
+241.9	247.9	Sofos le da un puntaje de 9,1 sobre 10. Aquí en Afecta, solos y expones el
+247.9	254.0	Servidor de Desarrollo a la red con la opción Guion-Gion Host o Conserver.host. También afecta
+254.0	260.6	la VitePlus. ¿Qué conviene hacer? Actualizar ya. Las versiones corregidas son 8.3.7,
+260.6	270.4	8.2.5, 8.1.7, 7.3.8 y 6.4.6. Y de paso no dejes el DevServer abierto a la red si no hace falta.
+270.4	274.6	La fuente son el aviso de CISA y el aviso de seguridad de Vite en GitHub.
+276.8	283.7	Y ahora sí, el chismecito. La firma A16Z publicó datos de OpenRouter. Los agentes
+283.7	288.9	ya usan casi 10 veces más tokens que los humanos. Por semana, 203 billones de tokens
+288.9	295.1	de agentes contra 24 billones de personas. Elon Musk citó el posteo y redobló la apuesta. Dijo
+295.1	300.4	que en dos o tres años los agentes van a usar mil veces más tokens que los humanos. Exageración
+300.4	306.2	o profecía. Por las dudas, yo ya me siento minoría. Todo está en las cuentas de A16Z y de Elon
+306.2	313.6	Musk en X. Y la efmeride. Un día como hoy, el 12 de diciembre de 1901,
+313.6	318.9	Kubell Momarconi y su asistente George Kemp recibieron la primera señal de radio que cruzó el Atlántico.
+318.9	324.4	Era la letra S en código morse, enviada desde Cornwall en Inglaterra y escuchada en Terranoba,
+324.4	331.0	Canadá, con una antena sostenida por un barrilete. Se cumplen 125 años. La fuente es el Engineering
+331.0	338.4	and Technology History Wiki de la IEEE. Y hasta acá llegamos. Gracias por escucharme. Si usas
+338.4	343.4	vite y acordate de actualizar. Disfruta el finde y nos escuchamos el lunes en Flashtech. Chau.

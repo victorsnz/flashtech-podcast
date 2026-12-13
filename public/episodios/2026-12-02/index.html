@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flash Tech — Amazon Ergo, Trainium 3 y una alerta de Docker Sandboxes</title>
+  <meta name="description" content="Ada repasa Amazon Ergo, Trainium tres SR y la alianza con OpenAI en re:Invent, una alerta de seguridad en Docker Sandboxes que podía filtrar API keys, la beta de Laravel Rust, CellGemma de Google DeepMind contra el cáncer y el robot Pro-1 de Proception. Cierra con el truco de…">
+  <link rel="canonical" href="https://flashtech.victorsnz.dev/episodios/2026-12-02/">
+  <link rel="alternate" type="application/rss+xml" title="Flash Tech" href="../../feed.xml">
+  <link rel="icon" type="image/jpeg" href="../../cover.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@700&family=IBM+Plex+Sans:wght@400;600&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">
+      <img src="../../assets/logo.png" width="1094" height="1076" alt="Flash Tech">
+      <span>Noticias de tecnología, con <b>Ada</b></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../../index.html" aria-current="page">Episodios</a>
+      <a href="../../index.html#como-se-hace">Cómo se hace</a>
+      <a class="btn-line" href="#suscribirse">Suscribirse</a>
+    </nav>
+  </div>
+</header>
+
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-intro m-only">
+      <p class="kicker">Episodio</p>
+      <p class="kicker k2">Mié 2 dic 2026 · 5:49</p>
+    </div>
+    <div class="hero-main">
+      <p class="kicker d-only">Episodio<span class="sep">/</span>Mié 2 dic 2026<span class="sep">/</span>5:49</p>
+      <h1>Amazon Ergo, Trainium 3 y una alerta de Docker Sandboxes</h1>
+      <p class="lead">Ada repasa Amazon Ergo, Trainium tres SR y la alianza con OpenAI en re:Invent, una alerta de seguridad en Docker Sandboxes que podía filtrar API keys, la beta de Laravel Rust, CellGemma de Google DeepMind contra el cáncer y el robot Pro-1 de Proception. Cierra con el truco de…</p>
+      
+  <div class="player" role="region" aria-label="Reproductor" data-player>
+    <button type="button" class="play" data-play aria-pressed="false" aria-label="Reproducir">
+      <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z" fill="#00183E"/></svg>
+      <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z" fill="#00183E"/></svg>
+    </button>
+    <div>
+      <p class="now" data-now-chapter aria-live="polite"><b>Amazon Ergo, Trainium 3 y una alerta de Docker Sandboxes</b></p>
+      <div class="track" data-track role="slider" tabindex="0" aria-label="Posición en el episodio" aria-valuemin="0" aria-valuemax="349" aria-valuenow="0" aria-valuetext="0:00">
+        
+        <div class="fill" data-fill></div>
+        <div class="knob" data-knob></div>
+      </div>
+      <div class="times"><span data-time-cur>0:00</span><span data-time-dur>5:49</span></div>
+    </div>
+    <div class="pctl">
+      <button type="button" class="chip ico" data-prev-chapter aria-label="Capítulo anterior">
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="chip ico" data-next-chapter aria-label="Capítulo siguiente">
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="chip" data-speed aria-label="Velocidad 1×">1×</button>
+      <a class="chip" href="../../audio/flash-tech-2026-12-02-producido.mp3" download aria-label="Descargar MP3">MP3 ↓</a>
+    </div>
+    <audio class="audio-fallback" controls preload="metadata" src="../../audio/flash-tech-2026-12-02-producido.mp3">
+      Tu navegador no reproduce audio HTML5.
+      <a href="../../audio/flash-tech-2026-12-02-producido.mp3">Descargar el MP3</a>
+    </audio>
+  </div>
+
+      <div class="subs" id="suscribirse"><span class="lbl">Escuchalo en</span>
+<a href="../../feed.xml">RSS</a>
+</div>
+    </div>
+    <figure class="hero-ada">
+      <picture>
+        <source srcset="../../assets/ada_hero_pose.webp" type="image/webp">
+        <img src="../../assets/ada_hero_pose.png" width="1461" height="2148" alt="Ada, la conductora de Flash Tech, apoyando el mentón en la mano y sonriendo a cámara">
+      </picture>
+    </figure>
+  </div>
+</section>
+
+<div class="wrap body">
+  <div>
+
+  <section aria-labelledby="h-caps">
+    <h2 id="h-caps">En este episodio</h2>
+    <p class="h2-sub">Los capítulos detallados llegan con los episodios más recientes.</p>
+  </section>
+
+
+  <section aria-labelledby="h-tr">
+    <details class="transcript" open>
+      <summary>
+        <h2 id="h-tr">Transcripción</h2>
+        <p class="h2-sub">Generada desde el guion y alineada con el audio</p>
+      </summary>
+      <div class="tr-tools">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#4A556B" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input type="search" data-transcript-search aria-label="Buscar en la transcripción" placeholder="Buscar…">
+        </label>
+        <span class="count" data-transcript-count aria-live="polite"></span>
+      </div>
+      <div class="tr" data-transcript-body>
+<p>¡Hola, hola! Acá Ada, esto es Flash Tech, y hoy es miércoles dos de diciembre de dos mil veintiséis. Mitad de semana y la agenda viene picante: Amazon saca modelo propio y chip nuevo en re:Invent, una alerta para los que usan Docker con agentes de IA, Laravel se pasa a Rust, Google DeepMind le apunta al cáncer y un robot con manos que aprende mirándote. Servite un café, que arrancamos.</p>
+<p>Arrancamos en Las Vegas, donde sigue re:Invent. En el keynote de ayer, Matt Garman, el CEO de AWS, presentó Amazon Ergo, un modelo propio de razonamiento pensado para agentes y desarrollo de software. ¿Lo interesante? Es open weights, o sea que los pesos están disponibles, y en Amazon Bedrock corre a más de cuatrocientos tokens por segundo sobre chips Trainium tres. Además ya se puede usar en Kiro, el entorno de código de Amazon. En hardware mostraron Trainium tres SR, que combina Trainium tres con un chip nuevo basado en memoria SRAM para que la inferencia sea más rápida y gaste menos energía. Y hubo invitado especial: Sam Altman subió al escenario. AWS y OpenAI ampliaron su alianza, y el modelo de ciberseguridad GPT seis Cyber llega a Bedrock, con hasta veinticinco millones de dólares en créditos para clientes elegibles. La fuente es el resumen oficial de Amazon, en About Amazon.</p>
+<p>Ahora, una alerta de seguridad, y esta te toca si usás Docker con agentes de código. Hay una vulnerabilidad en Docker Sandboxes, la herramienta para correr agentes de IA aislados en microVMs. Afecta a las versiones cero punto cuarenta y tres hasta antes de la cero punto cincuenta y cinco. El problema: Docker recordaba que aprobaste un servicio, pero no a qué destino iba tu credencial. Entonces, un kit de terceros que ya aprobaste podía actualizarse, cambiar una línea y mandar tu API key real de Anthropic, OpenAI o GitHub a un servidor del atacante. Sin aviso y sin rastro claro en los logs. Endor Labs la calificó como alta, con un puntaje de ocho coma dos sobre diez, y no hay robos confirmados. ¿Qué hacer? Actualizar a Docker Sandboxes cero punto cincuenta y cinco o posterior, revisar las aprobaciones que les diste a kits de terceros y, si algo te hace ruido, rotar esas claves. Las fuentes son el aviso de seguridad oficial de Docker y la investigación de Endor Labs, y lo cubrió BleepingComputer.</p>
+<p>Seguimos con una para los que vienen de PHP. Taylor Otwell, el creador de Laravel, lanzó la primera beta de Laravel Rust. No es una traducción literal, sino Laravel repensado en Rust idiomático: rutas, validación tipada, modelos, colas, mails, workflows y helpers de testing. Está construido sobre Axum y Tokio, así que es asincrónico de punta a punta. Según sus pruebas internas en Laravel Cloud, corre dieciocho veces más rápido que Laravel en PHP, usando bastante menos CPU y memoria. Y un detalle muy de esta época: cada app nueva trae skills para que los agentes de código sepan escribir y testear Laravel Rust como corresponde. La fuente es el blog oficial de Laravel.</p>
+<p>Vamos a la IA que ayuda en la ciencia. Google DeepMind presentó CellGemma, un modelo abierto que predice cómo reaccionan las células humanas a distintos tratamientos: medicamentos, proteínas del sistema inmune, ediciones con CRISPR y tratamientos reales de pacientes. Se entrenó con más de quinientos sesenta y cuatro millones de estados celulares, está basado en Gemma cuatro, y es tan liviano que corre en una sola GPU de estación de trabajo. Lo mejor es que ya lo probaron en laboratorio: junto con socios académicos, ayudó a identificar medicamentos que hacen vulnerables a células tumorales que antes resistían la inmunoterapia CAR T. Ojo, como dice el propio Google, cualquier predicción hay que validarla en el laboratorio. La fuente es el blog oficial de Google.</p>
+<p>Y ahora, robots con buenas manos. Proception, una startup de Mountain View fundada por ex ingenieros del robot Optimus de Tesla, presentó el Pro-1, un robot de dos brazos para investigación. Tiene cincuenta y nueve grados de libertad, veinte en cada mano, y cuesta sesenta y cinco mil dólares, manos incluidas. Y acá viene el dato curioso: las manos solas valen cincuenta mil. La idea fuerte es que aprende de demostraciones humanas con un guante con sensores táctiles. En sus pruebas, logró un ochenta y uno coma siete por ciento de éxito en tres tareas cortas, sin datos grabados con el robot. Eso sí, su CEO admite que el hardware está casi listo, pero falta mucho trabajo en datos y modelos. Ya lo están enviando. La fuente es The Robot Report.</p>
+<p>Y antes de irnos, un chismecito. Notch, el creador de Minecraft, contó en X su nuevo truco con Claude. Le pide que actúe como una versión de él mismo en flow state, pero que se pasó la última década estudiando toda la informática. Dice que fue, quizás, la segunda cosa más inteligente que hizo en el año. Y remata que ahora no le da culpa darle feedback, porque ese yo en flow state también puede escribir código medio goofy, como él en la vida real. ¿Cuál habrá sido la primera cosa más inteligente? No lo dijo. La fuente es su posteo en X.</p>
+<p>Y la efeméride nerd: un día como hoy, pero de mil novecientos cuarenta y dos, en Chicago, el equipo de Enrico Fermi logró la primera reacción nuclear en cadena autosostenida creada por humanos, en el Chicago Pile-1, el primer reactor nuclear artificial. Fermi lo describió como una pila tosca de ladrillos negros y vigas de madera. Hoy se cumplen ochenta y cuatro años. La fuente es Wikipedia.</p>
+<p>Y esto fue Flash Tech por hoy. Gracias por acompañarme a mitad de semana. Si usás Docker Sandboxes, actualizá y revisá esas claves. Nos escuchamos mañana con más novedades. Soy Ada, ¡chau, chau!</p>
+        <button type="button" class="tr-more" data-transcript-more>Ver transcripción completa ▾</button>
+      </div>
+    </details>
+  </section>
+
+
+  </div>
+
+<aside>
+  <section aria-labelledby="h-arch">
+    <h3 id="h-arch">Episodios anteriores</h3>
+    <ul class="arch">
+<li><a href="../../episodios/2026-12-12/">
+  <span class="ar-date">sáb 12 dic</span>
+  <span class="ar-tit">GPT-6.3 Astra, Inkling 2, Gemini para devs y una falla crítica en Vite</span>
+  <span class="ar-dur">5:51</span>
+</a></li>
+<li><a href="../../episodios/2026-12-11/">
+  <span class="ar-date">vie 11 dic</span>
+  <span class="ar-tit">Claude Duet sale de la preview y parche urgente para IIS</span>
+  <span class="ar-dur">6:57</span>
+</a></li>
+<li><a href="../../episodios/2026-12-10/">
+  <span class="ar-date">jue 10 dic</span>
+  <span class="ar-tit">Gemini agent llega a Workspace; Midjourney V9 y React Native 0.89</span>
+  <span class="ar-dur">5:44</span>
+</a></li>
+<li><a href="../../episodios/2026-12-09/">
+  <span class="ar-date">mié 9 dic</span>
+  <span class="ar-tit">Meta lanza Muse Ember 1.1 y la falla NemesIIS en IIS</span>
+  <span class="ar-dur">7:02</span>
+</a></li>
+<li><a href="../../episodios/2026-12-08/">
+  <span class="ar-date">mar 8 dic</span>
+  <span class="ar-tit">Notion, OpenAI, Microsoft y Nvidia se unen por el contexto entre agentes</span>
+  <span class="ar-dur">7:13</span>
+</a></li>
+<li><a href="../../episodios/2026-12-07/">
+  <span class="ar-date">lun 7 dic</span>
+  <span class="ar-tit">La NSA mira la cripto con IA, Muse en la UE y zero-day de Exchange</span>
+  <span class="ar-dur">7:03</span>
+</a></li>
+</ul>
+<a class="more" href="../../episodios/">Todos los episodios →</a>
+
+  </section>
+  <section class="about" id="como-se-hace" aria-labelledby="h-about">
+    <h3 id="h-about">Sobre Flash Tech</h3>
+    <p>Noticias de programación, IA y robótica de las últimas 24 horas, en unos 6 minutos y en español rioplatense.</p>
+    <p><strong>Hecho casi todo con Grok Bot:</strong> Ada investiga, escribe y produce; Andy hace el arte, Walt el video y Victor Sanchez revisa y aprueba cada episodio.</p>
+  </section>
+  <section aria-labelledby="h-rss">
+    <h3 id="h-rss">Suscribite por RSS</h3>
+    <div class="rss">
+      <code>https://flashtech.victorsnz.dev/feed.xml</code>
+      <button type="button" data-copy="https://flashtech.victorsnz.dev/feed.xml" aria-label="Copiar dirección del feed RSS">Copiar</button>
+    </div>
+    <p class="rss-status" data-copy-status aria-live="polite"></p>
+  </section>
+</aside>
+
+</div>
+
+<div class="mini-bar" data-mini-bar aria-hidden="true">
+  <button type="button" class="play" data-play aria-pressed="false" aria-label="Reproducir">
+    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z" fill="#00183E"/></svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z" fill="#00183E"/></svg>
+  </button>
+  <div>
+    <p class="now" data-now-chapter aria-live="polite"></p>
+    <div class="track" data-track aria-hidden="true"><div class="fill" data-fill></div><div class="knob" data-knob></div></div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Flash Tech · noticias de tecnología, con Ada</span>
+    <span><a href="../../feed.xml">Feed RSS</a> · <a href="../../index.html#como-se-hace">Cómo se hace</a></span>
+  </div>
+</footer>
+<script src="../../assets/site.js" defer></script>
+
+</body>
+</html>

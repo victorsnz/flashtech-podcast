@@ -1,0 +1,1 @@
+Feliz jueves: Google lleva el Gemini agent y los minis a Workspace, Anthropic lanza async tools y Explore para Claude, Midjourney estrena V9 y sale React Native 0.89. En seguridad, HashiCorp suspende HCP Terraform por un acceso no autorizado y Cisco parchea una falla explotada en su Secure Email Gateway. Y de efeméride, los 211 años de Ada Lovelace.
