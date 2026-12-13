@@ -6,26 +6,33 @@
  * honor HTTP Range requests: the assets pipeline alone answers Range with a
  * 200 and the whole file, which breaks some players.
  * See https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/
+ *
+ * Important: with `html_handling = "auto-trailing-slash"`, ASSETS.fetch of
+ * `.../index.html` returns 307 → `.../`. Do not rewrite clean HTML routes to
+ * `index.html` or the Worker + assets redirect will loop forever.
  */
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const path = url.pathname;
 
-    // Rutas limpias de episodio: /episodios/AAAA-MM-DD → .../index.html
-    const episodeMatch = path.match(/^\/episodios\/(\d{4}-\d{2}-\d{2})\/?$/);
+    // /episodios/AAAA-MM-DD → once to .../; /episodios/AAAA-MM-DD/ → 200 HTML
+    const episodeMatch = path.match(/^\/episodios\/(\d{4}-\d{2}-\d{2})(\/)?$/);
     if (episodeMatch) {
-      const target = new URL(request.url);
-      target.pathname = `/episodios/${episodeMatch[1]}/index.html`;
-      const assetResponse = await env.ASSETS.fetch(new Request(target, request));
+      const date = episodeMatch[1];
+      if (!episodeMatch[2]) {
+        return redirectTo(`/episodios/${date}/`);
+      }
+      const assetResponse = await env.ASSETS.fetch(request);
       return withHtmlType(assetResponse);
     }
 
-    // /como-se-hace y /como-se-hace/ → .../index.html
-    if (path === "/como-se-hace" || path === "/como-se-hace/") {
-      const target = new URL(request.url);
-      target.pathname = "/como-se-hace/index.html";
-      const assetResponse = await env.ASSETS.fetch(new Request(target, request));
+    // /como-se-hace → once to .../; /como-se-hace/ → 200 HTML
+    if (path === "/como-se-hace") {
+      return redirectTo("/como-se-hace/");
+    }
+    if (path === "/como-se-hace/") {
+      const assetResponse = await env.ASSETS.fetch(request);
       return withHtmlType(assetResponse);
     }
 
@@ -105,6 +112,13 @@ export default {
     });
   },
 };
+
+function redirectTo(location) {
+  return new Response(null, {
+    status: 307,
+    headers: { Location: location },
+  });
+}
 
 function withHtmlType(assetResponse) {
   const headers = new Headers(assetResponse.headers);

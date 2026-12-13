@@ -12,7 +12,9 @@ routes = [
 [assets]
 directory = "./public"
 binding = "ASSETS"
+# auto-trailing-slash: /dir → 307 /dir/; /dir/index.html → 307 /dir/; /dir/ → 200.
+# El Worker NO debe reescribir a .../index.html (eso provoca un loop 307).
 html_handling = "auto-trailing-slash"
 not_found_handling = "404-page"
-# Audio (Range 206), feed/MIME de capítulos y rutas limpias de episodios.
-run_worker_first = ["/audio/*", "/feed.xml", "/chapters/*", "/transcripts/*", "/episodios/*"]
+# Audio (Range 206), feed/MIME de capítulos y rutas limpias (Worker redirige bare → /).
+run_worker_first = ["/audio/*", "/feed.xml", "/chapters/*", "/transcripts/*", "/episodios/*", "/como-se-hace", "/como-se-hace/"]
