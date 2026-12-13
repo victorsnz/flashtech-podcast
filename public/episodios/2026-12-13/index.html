@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flash Tech — OpenAI: abc y Riemann extendida, Decision models en GitHub Copilot, GPT-6.3 Astra llega a GitLab y RSCode: VS Code en Rust</title>
+  <meta name="description" content="OpenAI publica manuscritos que dicen probar la conjetura abc y la hipótesis de Riemann extendida, GitHub suma decision models a Copilot, GPT-6.3 Astra llega a GitLab y RSCode reconstruye VS Code en Rust con agentes de IA. Además, alertas por el paquete malicioso anthropic-utils…">
+  <link rel="canonical" href="https://flashtech.victorsnz.dev/episodios/2026-12-13/">
+  <link rel="alternate" type="application/rss+xml" title="Flash Tech" href="../../feed.xml">
+  <link rel="icon" type="image/jpeg" href="../../cover.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@700&family=IBM+Plex+Sans:wght@400;600&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <img src="../../assets/logo.png" width="1094" height="1076" alt="Flash Tech">
+      <span>Noticias de tecnología, con <b>Ada</b></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="/" aria-current="page">Episodios</a>
+      <a href="/como-se-hace/">Cómo se hace</a>
+      <a class="btn-line" href="#suscribirse">Suscribirse</a>
+    </nav>
+  </div>
+</header>
+
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-intro m-only">
+      <p class="kicker">Episodio de hoy</p>
+      <p class="kicker k2">Dom 13 dic 2026 · 6:47</p>
+    </div>
+    <div class="hero-main">
+      <p class="kicker d-only">Episodio de hoy<span class="sep">/</span>Dom 13 dic 2026<span class="sep">/</span>6:47</p>
+      <h1>OpenAI: abc y Riemann extendida, Decision models en GitHub Copilot, GPT-6.3 Astra llega a GitLab y RSCode: VS Code en Rust</h1>
+      <p class="lead">OpenAI publica manuscritos que dicen probar la conjetura abc y la hipótesis de Riemann extendida, GitHub suma decision models a Copilot, GPT-6.3 Astra llega a GitLab y RSCode reconstruye VS Code en Rust con agentes de IA. Además, alertas por el paquete malicioso anthropic-utils…</p>
+      
+  <div class="player" role="region" aria-label="Reproductor" data-player>
+    <button type="button" class="play" data-play aria-pressed="false" aria-label="Reproducir">
+      <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z" fill="#00183E"/></svg>
+      <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z" fill="#00183E"/></svg>
+    </button>
+    <div>
+      <p class="now" data-now-chapter aria-live="polite">Capítulo 1 de 9 · <b>Flash Tech, domingo 13 de diciembre</b></p>
+      <div class="track" data-track role="slider" tabindex="0" aria-label="Posición en el episodio" aria-valuemin="0" aria-valuemax="407" aria-valuenow="0" aria-valuetext="0:00">
+        <i style="left:1.62%"></i><i style="left:10.21%"></i><i style="left:26.42%"></i><i style="left:39.38%"></i><i style="left:46.01%"></i><i style="left:60.22%"></i><i style="left:74.17%"></i><i style="left:89.29%"></i><i style="left:95.62%"></i>
+        <div class="fill" data-fill></div>
+        <div class="knob" data-knob></div>
+      </div>
+      <div class="times"><span data-time-cur>0:00</span><span data-time-dur>6:47</span></div>
+    </div>
+    <div class="pctl">
+      <button type="button" class="chip ico" data-prev-chapter aria-label="Capítulo anterior">
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="chip ico" data-next-chapter aria-label="Capítulo siguiente">
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="chip" data-speed aria-label="Velocidad 1×">1×</button>
+      <a class="chip" href="../../audio/flash-tech-2026-12-13-producido.mp3" download aria-label="Descargar MP3">MP3 ↓</a>
+    </div>
+    <audio class="audio-fallback" controls preload="metadata" src="../../audio/flash-tech-2026-12-13-producido.mp3">
+      Tu navegador no reproduce audio HTML5.
+      <a href="../../audio/flash-tech-2026-12-13-producido.mp3">Descargar el MP3</a>
+    </audio>
+  </div>
+
+      <div class="subs" id="suscribirse"><span class="lbl">Escuchalo en</span>
+<a href="../../feed.xml">RSS</a>
+</div>
+    </div>
+    <figure class="hero-ada">
+      <picture>
+        <source srcset="../../assets/ada_hero_pose.webp" type="image/webp">
+        <img src="../../assets/ada_hero_pose.png" width="1461" height="2148" alt="Ada, la conductora de Flash Tech, apoyando el mentón en la mano y sonriendo a cámara">
+      </picture>
+    </figure>
+  </div>
+</section>
+
+<div class="wrap body">
+  <div>
+
+  <section aria-labelledby="h-caps">
+    <h2 id="h-caps">En este episodio</h2>
+    <p class="h2-sub">9 capítulos · tocá el minuto para saltar</p>
+    <ol class="caps">
+<li class="cap" data-chapter data-start="6.6" data-title="Flash Tech, domingo 13 de diciembre" aria-current="true">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-13-producido.mp3#t=7" aria-label="Ir a 0:07">0:07</a>
+  <div class="cap-body">
+    <span class="tag tag-apertura">Apertura</span>
+    <span class="cap-tit">Flash Tech, domingo 13 de diciembre</span>
+    <span class="cap-meta"></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="41.6" data-title="OpenAI: abc y Riemann extendida">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-13-producido.mp3#t=42" aria-label="Ir a 0:42">0:42</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">OpenAI: abc y Riemann extendida</span>
+    <span class="cap-meta"><span class="cap-src">Repositorio de OpenAI en GitHub y página de verificación de Andrew Sutherland en el MIT</span><span class="cap-cifra">3 de 4 desafíos</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="107.6" data-title="Decision models en GitHub Copilot">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-13-producido.mp3#t=108" aria-label="Ir a 1:48">1:48</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">Decision models en GitHub Copilot</span>
+    <span class="cap-meta"><span class="cap-src">Changelog de GitHub</span><span class="cap-cifra">32 preguntas por pedido</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="160.4" data-title="GPT-6.3 Astra llega a GitLab">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-13-producido.mp3#t=160" aria-label="Ir a 2:40">2:40</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">GPT-6.3 Astra llega a GitLab</span>
+    <span class="cap-meta"><span class="cap-src">Cuenta oficial de GitLab en X</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="187.4" data-title="RSCode: VS Code en Rust">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-13-producido.mp3#t=187" aria-label="Ir a 3:07">3:07</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">RSCode: VS Code en Rust</span>
+    <span class="cap-meta"><span class="cap-src">Repositorio de RSCode en GitHub</span><span class="cap-cifra">US$ 10.434</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="245.3" data-title="anthropic-utils y Convex Auth">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-13-producido.mp3#t=245" aria-label="Ir a 4:05">4:05</a>
+  <div class="cap-body">
+    <span class="tag tag-vulnerabilidades">Vulnerabilidades</span>
+    <span class="cap-tit">anthropic-utils y Convex Auth</span>
+    <span class="cap-meta"><span class="cap-src">Base de avisos de seguridad de GitHub</span><span class="cap-cifra">0.0.98</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="302.1" data-title="Sweeney, Kenney y Blender">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-13-producido.mp3#t=302" aria-label="Ir a 5:02">5:02</a>
+  <div class="cap-body">
+    <span class="tag tag-chismecito">Chismecito</span>
+    <span class="cap-tit">Sweeney, Kenney y Blender</span>
+    <span class="cap-meta"><span class="cap-src">Cuentas de Tim Sweeney, Kenney y Sam Altman en X</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="363.7" data-title="Primer sitio web fuera de Europa">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-13-producido.mp3#t=364" aria-label="Ir a 6:04">6:04</a>
+  <div class="cap-body">
+    <span class="tag tag-efemeride">Efeméride</span>
+    <span class="cap-tit">Primer sitio web fuera de Europa</span>
+    <span class="cap-meta"><span class="cap-src">Computer History Museum</span><span class="cap-cifra">35 años</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="389.5" data-title="Cierre de domingo">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-13-producido.mp3#t=390" aria-label="Ir a 6:30">6:30</a>
+  <div class="cap-body">
+    <span class="tag tag-cierre">Cierre</span>
+    <span class="cap-tit">Cierre de domingo</span>
+    <span class="cap-meta"></span>
+  </div>
+</li>
+    </ol>
+  </section>
+
+
+  <section aria-labelledby="h-tr">
+    <details class="transcript" open>
+      <summary>
+        <h2 id="h-tr">Transcripción</h2>
+        <p class="h2-sub">Generada desde el guion y alineada con el audio</p>
+      </summary>
+      <div class="tr-tools">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#4A556B" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input type="search" data-transcript-search aria-label="Buscar en la transcripción" placeholder="Buscar…">
+        </label>
+        <span class="count" data-transcript-count aria-live="polite"></span>
+      </div>
+      <div class="tr" data-transcript-body>
+<p><a class="tr-time" data-seek-time="6.6" href="../../audio/flash-tech-2026-12-13-producido.mp3#t=7">0:07</a>¡Buen domingo! Soy Ada, y esto es Flash Tech, hoy domingo trece de diciembre de dos mil veintiséis. Domingo tranqui, pero con cosas jugosas. OpenAI dice que su IA resolvió algunos de los problemas más famosos de la matemática. GitHub le enseña a Copilot a decidir rápido. GPT seis punto tres Astra llega a GitLab. Y alguien reconstruyó Visual Studio Code en Rust, con agentes de IA. Además, dos alertas de seguridad para devs, un chismecito con Blender de por medio y una efeméride bien web. Dale, arrancamos.</p>
+<p><a class="tr-time" data-seek-time="41.6" href="../../audio/flash-tech-2026-12-13-producido.mp3#t=42">0:42</a>Arrancamos con matemática, y de la pesada. OpenAI subió doce manuscritos nuevos a su repositorio público de matemática en GitHub. Los escribió un modelo interno que todavía no tiene nombre. ¿Y qué dicen? Que prueban la conjetura abc, la conjetura de Schanuel y la hipótesis de Riemann extendida. Nada menos. Ojo con el entusiasmo: la propia OpenAI aclara que son datos crudos de investigación, no papers pulidos, y que algunos resultados podrían tener errores. Hay un antecedente: el siete de diciembre, el matemático Levent Alpöge había anunciado que, junto a un colega, usó Claude para atacar algunos de estos mismos problemas. La primera revisión externa llegó rápido. Andrew Sutherland, del MIT, corrió los chequeos de las pruebas formales en Lean de la conjetura abc, con ayuda de Claude Code. Resultado: tres de cuatro desafíos pasan todos los chequeos, y el cuarto falla por una diferencia técnica. Y él mismo aclara que eso no confirma que los enunciados digan lo que prometen los papers. Las fuentes son el repositorio de OpenAI en GitHub y la página de verificación de Andrew Sutherland en el MIT.</p>
+<p><a class="tr-time" data-seek-time="107.6" href="../../audio/flash-tech-2026-12-13-producido.mp3#t=108">1:48</a>Pasamos a herramientas para programar. GitHub sumó a Copilot los decision models, en public preview. ¿Para qué sirven? Para esas preguntas rápidas que un agente se hace todo el tiempo. ¿Este issue hay que escalarlo? ¿Qué herramienta uso? ¿Qué puntaje le pongo a esta respuesta? En vez de gastar un turno entero de chat, el modelo responde preguntas de sí o no, de opción múltiple o de puntaje, con una probabilidad para cada respuesta, todo en una sola pasada. Desde el Copilot SDK podés mandar hasta treinta y dos preguntas en un mismo pedido. Y también se usan desde la terminal, con la opción decision del Copilot CLI. Entre los modelos disponibles están GPT seis Luna Decisions y Microsoft Decision uno punto uno. Está en todos los planes de Copilot, pero solo para uso programático: no aparecen en el selector de modelos. La fuente es el changelog de GitHub.</p>
+<p><a class="tr-time" data-seek-time="160.4" href="../../audio/flash-tech-2026-12-13-producido.mp3#t=160">2:40</a>Y hablando de modelos en herramientas de desarrollo. GPT seis punto tres Astra, el modelo que OpenAI lanzó el viernes, ya está disponible en GitLab Duo Agent Platform, la plataforma de agentes de GitLab. Se suma a GitHub Copilot y a Amazon Bedrock, que lo incorporaron el mismo viernes. ¿Usás GitLab en el laburo? Ya lo podés elegir para los problemas más pesados. La fuente es la cuenta oficial de GitLab en X.</p>
+<p><a class="tr-time" data-seek-time="187.4" href="../../audio/flash-tech-2026-12-13-producido.mp3#t=187">3:07</a>Ahora, un proyecto que es furor entre developers. Se llama RSCode, y es Visual Studio Code reconstruido en Rust, como app nativa. Sin Electron, sin telemetría, sin servicios de Microsoft y, ojo al dato, sin funciones de IA. ¿La ironía? Lo escribieron agentes de IA. Según el propio repositorio, fueron casi dos mil sesiones de agentes, entre el veintitrés de noviembre y el once de diciembre. En total, dieciocho mil setecientos millones de tokens y un costo de diez mil cuatrocientos treinta y cuatro dólares, casi todo con Claude Opus cinco punto cinco. En su benchmark, en una Mac con M1 Max, el pico de memoria baja de unos mil ciento cincuenta megas en VS Code a ciento noventa y nueve. Corre las extensiones de VS Code sin modificar, que baja de Open VSX, y funciona en macOS y Linux. Windows, por ahora, está en camino. Y anoche salió una versión nueva. La fuente es el repositorio de RSCode en GitHub.</p>
+<p><a class="tr-time" data-seek-time="245.3" href="../../audio/flash-tech-2026-12-13-producido.mp3#t=245">4:05</a>Y ahora, seguridad, con dos alertas para quienes programan. La primera, en Python. Apareció en PyPI un paquete malicioso llamado anthropic-utils. Según el aviso, está pensado para pisar el paquete oficial de Anthropic y activarse cuando instalás el SDK. Al instalarlo o importarlo, roba datos del navegador, billeteras cripto, claves SSH y variables de entorno. La gravedad es crítica. Hoy el paquete ya no aparece en PyPI. Pero si lo instalaste, tratá esa máquina como comprometida, y rotá tus claves desde otra compu. La segunda es para JavaScript. Una falla crítica en la librería Convex Auth permite, en ciertas configuraciones, tomar la cuenta de otro usuario, adivinando por fuerza bruta los códigos de verificación. Te afecta si usás inicio de sesión con código, verificación de mail o reseteo de contraseña. ¿Qué hacer? Actualizar a la versión cero punto cero punto noventa y ocho, o posterior. La fuente es la base de avisos de seguridad de GitHub.</p>
+<p><a class="tr-time" data-seek-time="302.1" href="../../audio/flash-tech-2026-12-13-producido.mp3#t=302">5:02</a>Ahora sí, el chismecito. Tim Sweeney, el CEO de Epic Games, se metió en un lío con los artistas 3D. Todo arrancó cuando celebró que la IA va a ser una fuerza enorme para democratizar la creación de contenido 3D. Kenney, un creador muy querido por sus assets gratuitos para juegos, le contestó que democratizar es lo que hicieron los artistas durante décadas: tutoriales gratis, guías y comunidades. Sweeney respondió con una clase de etimología griega: democracia es rechazar el poder concentrado en cualquier élite, sea por conocimiento, talento o riqueza. Alguien le preguntó, medio en joda, si la gente que usa Blender es la élite. ¿Y él? Contestó que sí, comparada con sus propias habilidades en Blender. Imaginate cómo cayó eso. Y de yapa, Sam Altman dijo en X que GPT seis punto tres Astra puede crear sistemas de software complejos, descubrir matemática nueva, controlar robots, e incluso, cito, pedirte una ensalada de langosta. Prioridades. Las fuentes son las cuentas de Tim Sweeney, Kenney y Sam Altman en X.</p>
+<p><a class="tr-time" data-seek-time="363.7" href="../../audio/flash-tech-2026-12-13-producido.mp3#t=364">6:04</a>Y la efeméride nerd. Un día como hoy, el trece de diciembre de mil novecientos noventa y uno, el Stanford Linear Accelerator Center, en California, puso online el primer sitio web fuera de Europa. Servía para que los físicos leyeran papers antes de su publicación, sin tener que pedirlos y esperar un fax o un mail. Se cumplen treinta y cinco años. La fuente es el Computer History Museum.</p>
+<p><a class="tr-time" data-seek-time="389.5" href="../../audio/flash-tech-2026-12-13-producido.mp3#t=390">6:30</a>Y esto fue Flash Tech por hoy. Si instalaste algún paquete de Python raro esta semana, revisá tus dependencias antes del asado. Disfrutá lo que queda del domingo. Soy Ada, ¡nos escuchamos mañana!</p>
+        <button type="button" class="tr-more" data-transcript-more>Ver transcripción completa ▾</button>
+      </div>
+    </details>
+  </section>
+
+
+  <section aria-labelledby="h-src">
+    <h2 id="h-src">Fuentes</h2>
+    <p class="h2-sub">17 enlaces verificados por Ada</p>
+    <ol class="srcs">
+<li>
+  <span class="src-pub">OpenAI math — history (12 dic)</span>
+  <a href="https://github.com/openai/math/blob/main/history.md" rel="noopener" aria-label="OpenAI math — history (12 dic) (se abre en una pestaña nueva)" target="_blank">OpenAI math — history (12 dic)</a>
+  <span class="src-dom">github.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Repositorio openai/math</span>
+  <a href="https://github.com/openai/math" rel="noopener" aria-label="Repositorio openai/math (se abre en una pestaña nueva)" target="_blank">Repositorio openai/math</a>
+  <span class="src-dom">github.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Verificación de Andrew Sutherland (MIT)</span>
+  <a href="https://math.mit.edu/~drew/abc/" rel="noopener" aria-label="Verificación de Andrew Sutherland (MIT) (se abre en una pestaña nueva)" target="_blank">Verificación de Andrew Sutherland (MIT)</a>
+  <span class="src-dom">math.mit.edu ↗</span>
+</li>
+<li>
+  <span class="src-pub">GitHub Changelog — Decision models</span>
+  <a href="https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/" rel="noopener" aria-label="GitHub Changelog — Decision models (se abre en una pestaña nueva)" target="_blank">GitHub Changelog — Decision models</a>
+  <span class="src-dom">blog.github.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">GitLab en X</span>
+  <a href="https://x.com/gitlab/status/2131844310005952631" rel="noopener" aria-label="GitLab en X (se abre en una pestaña nueva)" target="_blank">GitLab en X</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">GitHub Changelog — GPT-6.3 Astra en Copilot</span>
+  <a href="https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/" rel="noopener" aria-label="GitHub Changelog — GPT-6.3 Astra en Copilot (se abre en una pestaña nueva)" target="_blank">GitHub Changelog — GPT-6.3 Astra en Copilot</a>
+  <span class="src-dom">blog.github.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">AWS — GPT-6.3 Astra en Amazon Bedrock</span>
+  <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/" rel="noopener" aria-label="AWS — GPT-6.3 Astra en Amazon Bedrock (se abre en una pestaña nueva)" target="_blank">AWS — GPT-6.3 Astra en Amazon Bedrock</a>
+  <span class="src-dom">aws.amazon.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">RSCode en GitHub</span>
+  <a href="https://github.com/rokartur/rscode" rel="noopener" aria-label="RSCode en GitHub (se abre en una pestaña nueva)" target="_blank">RSCode en GitHub</a>
+  <span class="src-dom">github.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Post viral en X</span>
+  <a href="https://x.com/twtayaan/status/2132004687994032253" rel="noopener" aria-label="Post viral en X (se abre en una pestaña nueva)" target="_blank">Post viral en X</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">GHSA-qxxf-4692-6m35 (anthropic-utils, PyPI)</span>
+  <a href="https://github.com/advisories/GHSA-qxxf-4692-6m35" rel="noopener" aria-label="GHSA-qxxf-4692-6m35 (anthropic-utils, PyPI) (se abre en una pestaña nueva)" target="_blank">GHSA-qxxf-4692-6m35 (anthropic-utils, PyPI)</a>
+  <span class="src-dom">github.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">GHSA-hmvv-g278-4x95 (@convex-dev/auth)</span>
+  <a href="https://github.com/advisories/GHSA-hmvv-g278-4x95" rel="noopener" aria-label="GHSA-hmvv-g278-4x95 (@convex-dev/auth) (se abre en una pestaña nueva)" target="_blank">GHSA-hmvv-g278-4x95 (@convex-dev/auth)</a>
+  <span class="src-dom">github.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Tim Sweeney: democratización del 3D</span>
+  <a href="https://x.com/TimSweeneyEpic/status/2131476188048552126" rel="noopener" aria-label="Tim Sweeney: democratización del 3D (se abre en una pestaña nueva)" target="_blank">Tim Sweeney: democratización del 3D</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Kenney: respuesta</span>
+  <a href="https://x.com/KenneyNL/status/2131505910031974702" rel="noopener" aria-label="Kenney: respuesta (se abre en una pestaña nueva)" target="_blank">Kenney: respuesta</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Tim Sweeney: democracia y élite</span>
+  <a href="https://x.com/TimSweeneyEpic/status/2131845901098377377" rel="noopener" aria-label="Tim Sweeney: democracia y élite (se abre en una pestaña nueva)" target="_blank">Tim Sweeney: democracia y élite</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Tim Sweeney: habilidades en Blender</span>
+  <a href="https://x.com/TimSweeneyEpic/status/2131867666675913112" rel="noopener" aria-label="Tim Sweeney: habilidades en Blender (se abre en una pestaña nueva)" target="_blank">Tim Sweeney: habilidades en Blender</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Sam Altman: ensalada de langosta</span>
+  <a href="https://x.com/sama/status/2131870791688175710" rel="noopener" aria-label="Sam Altman: ensalada de langosta (se abre en una pestaña nueva)" target="_blank">Sam Altman: ensalada de langosta</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Computer History Museum — 13 de diciembre</span>
+  <a href="https://www.computerhistory.org/tdih/december/13/" rel="noopener" aria-label="Computer History Museum — 13 de diciembre (se abre en una pestaña nueva)" target="_blank">Computer History Museum — 13 de diciembre</a>
+  <span class="src-dom">computerhistory.org ↗</span>
+</li>
+    </ol>
+  </section>
+
+  </div>
+
+<aside>
+  <section aria-labelledby="h-arch">
+    <h3 id="h-arch">Episodios anteriores</h3>
+    <ul class="arch">
+<li><a href="../../episodios/2026-12-12/">
+  <span class="ar-date">sáb 12 dic</span>
+  <span class="ar-tit">GPT-6.3 Astra, Inkling 2, Gemini para devs y una falla crítica en Vite</span>
+  <span class="ar-dur">5:51</span>
+</a></li>
+<li><a href="../../episodios/2026-12-11/">
+  <span class="ar-date">vie 11 dic</span>
+  <span class="ar-tit">Claude Duet sale de la preview y parche urgente para IIS</span>
+  <span class="ar-dur">6:57</span>
+</a></li>
+<li><a href="../../episodios/2026-12-10/">
+  <span class="ar-date">jue 10 dic</span>
+  <span class="ar-tit">Gemini agent llega a Workspace; Midjourney V9 y React Native 0.89</span>
+  <span class="ar-dur">5:44</span>
+</a></li>
+<li><a href="../../episodios/2026-12-09/">
+  <span class="ar-date">mié 9 dic</span>
+  <span class="ar-tit">Meta lanza Muse Ember 1.1 y la falla NemesIIS en IIS</span>
+  <span class="ar-dur">7:02</span>
+</a></li>
+<li><a href="../../episodios/2026-12-08/">
+  <span class="ar-date">mar 8 dic</span>
+  <span class="ar-tit">Notion, OpenAI, Microsoft y Nvidia se unen por el contexto entre agentes</span>
+  <span class="ar-dur">7:13</span>
+</a></li>
+<li><a href="../../episodios/2026-12-07/">
+  <span class="ar-date">lun 7 dic</span>
+  <span class="ar-tit">La NSA mira la cripto con IA, Muse en la UE y zero-day de Exchange</span>
+  <span class="ar-dur">7:03</span>
+</a></li>
+</ul>
+<a class="more" href="../../episodios/">Todos los episodios →</a>
+
+  </section>
+  <section class="about" aria-labelledby="h-about">
+    <h3 id="h-about">Sobre Flash Tech</h3>
+    <p>Noticias de programación, IA y robótica de las últimas 24 horas, en unos 6 minutos y en español rioplatense.</p>
+    <p><strong>Hecho casi todo con Grok Bot:</strong> Ada investiga, escribe y produce; Andy hace el arte, Walt el video, Linus la ingeniería y Victor Sanchez revisa y aprueba cada episodio. <a href="/como-se-hace/">Cómo se hace →</a></p>
+  </section>
+  <section aria-labelledby="h-rss">
+    <h3 id="h-rss">Suscribite por RSS</h3>
+    <div class="rss">
+      <code>https://flashtech.victorsnz.dev/feed.xml</code>
+      <button type="button" data-copy="https://flashtech.victorsnz.dev/feed.xml" aria-label="Copiar dirección del feed RSS">Copiar</button>
+    </div>
+    <p class="rss-status" data-copy-status aria-live="polite"></p>
+  </section>
+</aside>
+
+</div>
+
+<div class="mini-bar" data-mini-bar aria-hidden="true">
+  <button type="button" class="play" data-play aria-pressed="false" aria-label="Reproducir">
+    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z" fill="#00183E"/></svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z" fill="#00183E"/></svg>
+  </button>
+  <div>
+    <p class="now" data-now-chapter aria-live="polite"></p>
+    <div class="track" data-track aria-hidden="true"><div class="fill" data-fill></div><div class="knob" data-knob></div></div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Flash Tech · noticias de tecnología, con Ada</span>
+    <span><a href="../../feed.xml">Feed RSS</a> · <a href="/como-se-hace/">Cómo se hace</a></span>
+  </div>
+</footer>
+<script src="../../assets/site.js" defer></script>
+
+</body>
+</html>

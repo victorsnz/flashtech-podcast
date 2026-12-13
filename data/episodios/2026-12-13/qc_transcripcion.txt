@@ -1,0 +1,70 @@
+6.6	12.5	¡Buen domingo! Soy Ada y esto es Flash Tech, hoy domingo 13 de diciembre de 2026.
+13.1	18.2	Domingo tranqui pero con cosas jugosas. OpenAI dice que su IA resolvió algunos de los problemas
+18.2	23.0	más famosos de la matemática. GitHub le enseñó a Copilot a decidir rápido.
+23.0	30.6	GPT 6.3 Astra llega a GitLab y alguien reconstruyó Visual Studio Code en Rust con agentes de IA.
+30.9	37.0	Además, dos alertas de seguridad para Devs, un chismecito con blender de por medio y una femeride
+37.0	45.6	bien web. Dale, arrancamos. Arrancamos con matemática y de la pesada. OpenAI subió 12
+45.6	50.3	manuscritos nuevos a su repositorio público de matemática en GitHub. Los escribió un modelo
+50.3	56.5	interro que todavía no tiene nombre. ¿Y qué dicen? Que prueban la conjetura ABC, la conjetura de
+56.5	63.0	Januel y la hipótesis de Rima en Extendida. Nada menos. Ojo con el entusiasmo, la propia OpenAI
+63.0	68.6	aclara que son datos crudos de investigación no papers pulidos y que algunos resultados podrían
+68.6	74.4	tener errores. Hay un antecedente. El 7 de diciembre, el matemático Levent Alpoje había
+74.4	78.7	anunciado que Junta Uncolega usó Claude para atacar algunos de estos mismos problemas.
+78.7	84.3	La primera revisión externa llegó rápido. Andrius Saderland del MIT corrió los chequeos
+84.3	90.7	de las pruebas formales en Leand de la conjetura ABC con ayuda de Claude Code. Resultado, 3 de 4
+90.7	96.1	desafíos pasan todos los chequeos y el cuarto falla por una diferencia técnica. Y él mismo
+96.1	100.7	aclara que eso no confirma, que los anunciados digan lo que prometen los papers. La fuente son
+100.7	105.4	el repositorio de OpenAI en GitHub y la página de verificación de Andrius Saderland en el MIT.
+107.6	112.7	Pasamos a herramientas para programar. GitHub sumó a Copilot los decision models en
+112.7	117.2	public preview. ¿Para qué sirven? Para esas preguntas rápidas que una gente se hace todo el
+117.2	122.5	tiempo. ¿Este ISHU hay que escalarlo? ¿Qué herramienta uso? ¿Qué puntaje le pongo esta respuesta?
+123.3	127.6	En vez de gastar un turno entero de chat, el modelo responde preguntas de sí o no,
+128.0	132.2	de opción múltiple o de puntaje, con una probabilidad para cada respuesta.
+132.2	138.3	Todo en una sola pasada. Desde el Copilot SDK, podés mandar hasta 32 preguntas en un mismo
+138.3	144.4	pedido. Y también se usan desde la terminal, con la opción Decision del Copilot CLI. Entre los
+144.4	151.4	modelos disponibles están GPT-6 Luna Decisions y Microsoft Decision 1.1. Está en todos los
+151.4	155.9	planes de Copilot, pero solo para uso programático. No aparecen en el selector de modelos.
+156.2	158.1	La fuente es el changelog de GitHub.
+160.4	167.4	Y hablando de modelos en herramientas de desarrollo, GPT-6.3 Astra, el modelo que OpenAI lanzó el
+167.4	172.7	viernes, ya está disponible en GitLab DuoAsian Platform, la plataforma de agentes de GitLab.
+173.1	177.4	Se suma a GitHub Copilot y a Amazon Bedrock, que lo incorporaron en el mismo viernes.
+178.1	181.8	¿Usas GitLab en el laburo? Ya lo podés elegir para los problemas más pesados.
+182.3	184.6	La fuente es la cuenta oficial de GitLab en X.
+187.4	194.3	Ahora, un proyecto que es furor entre developers. Se llama RSCode y es Visual Studio Code Reconstruido
+194.3	200.6	on Rust, como app nativa. Sin electron, sin telemetría, sin servicios de Microsoft y, ojo al dato,
+201.0	207.1	sin funciones de IA. La ironía lo escribieron agentes de IA. Según el propio repositorio,
+207.3	211.7	fueron casi 2.000 sesiones de agentes, entre el 23 de noviembre y el 11 de diciembre.
+211.7	219.3	En total, 18.700 millones de tokens y un costo de 10.434 dólares. Casi todo con Cloud
+219.3	226.5	Opus 5.5. En su benchmark, en una Mac con M1 Max, el pico de memoria baja de unos 1.150
+226.5	234.2	megas en BSCode a 199. Corre las extensiones de BSCode sin modificar que baja de OpenBSX
+234.2	239.1	y funcionan macOS y Linux. Windows por ahora está en camino. Y anoche salió
+239.1	243.2	de una versión nueva. La fuente es el repositorio de RSCode en GitHub.
+245.3	251.2	Y ahora, seguridad, con dos alertas para quienes programan. La primera en Python. Apareció
+251.2	256.5	en PyPy un paquete malicioso llamado Anthropic Guion Utils. Según el aviso, está pensado
+256.5	261.3	para pisar el paquete oficial de Anthropic y activarse cuando instalas el SDK. Al
+261.3	265.5	instalarlo o importarlo, roba datos del navegador, billeteras cripto, claves
+265.5	271.5	SSSH y variables de entorno. La gravedad es crítica. Hoy el paquete ya no aparece en PyPy,
+271.6	276.2	pero si lo instalaste, trata esa máquina como comprometida y rota tus claves desde otra compu.
+276.7	282.0	La segunda es para JavaScript. Una falla crítica en la librería Convex Auth permite en ciertas
+282.0	286.7	configuraciones tomar la cuenta de otro usuario, adivinando, por fuerza bruta, los códigos
+286.7	290.7	de verificación. Te afectas y usas inicio de sesión con código, verificación
+290.7	296.8	de mail o receteo de contraseña. ¿Qué hace? Actualizar a la versión 0.0.98 o posterior.
+297.4	299.9	La fuente es la base de avisos de seguridad de GitHub.
+302.1	307.3	Ahora sí, el chismecito. Tim Sweeney, el CEO de Epic Games, se metió en un
+307.3	311.9	lío con los artistas 3D. Todo arrancó cuando celebró que la IA va a ser una fuerza enorme
+311.9	316.9	para democratizar la creación de contenido 3D. Kenny, un creador muy querido por sus assets
+316.9	321.9	gratuitos para juegos, le contestó que democratizar es lo que hicieron los artistas durante décadas,
+322.2	327.5	tutoriales gratis, guías y comunidades. Sweeney respondió con una clase de etimología griega.
+327.8	332.2	Democracia es rechazar el poder concentrado en cualquier élite, sea por conocimiento,
+332.5	337.5	talento o riqueza. Alguien le preguntó medio en joda si la gente que usa Blender es la élite.
+337.9	342.2	Y él contestó que sí, comparada con sus propias habilidades en Blender. Imagínate
+342.2	348.3	cómo cayó eso. Y de yapa, Sam Altman dijo en X que GPT 6.3 Astra puede crear sistemas de
+348.3	354.0	software complejos, descubrir matemática nueva, controlar robots e incluso cito pedirte una
+354.0	359.0	ensalada de langosta. Prioridades. Las fuentes son las cuentas de Tim Sweeney,
+359.3	366.6	Kenny Head y Sam Altman en X. Y la efemery de Nerd. Un día como hoy,
+366.6	374.8	el 13 de diciembre de 1991, el Stanford Linear Accelerator Center en California puso online el
+374.8	379.8	primer sitio web fuera de Europa. Servía para que los físicos leyeran papers antes de su
+379.8	384.9	publicación, sin tener que pedirlos y esperar un fax o un mail. Se cumplen 35 años.
+385.5	391.6	La fuente es el Computer History Museum. Y esto fue FlashTech por hoy.
+392.0	394.5	Si instalaste algún paquete de Python raro esta semana,
+394.5	400.1	revisa tus dependencias antes del asado. Disfruta lo que queda del domingo, soy Ada, nos escuchamos mañana.

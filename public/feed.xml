@@ -11,7 +11,7 @@
     <copyright>© 2026 Victor Sanchez</copyright>
     <description>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</description>
     <generator>actualizar_feed.py (Flash Tech)</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 22:46:39 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 16:25:13 -0300</lastBuildDate>
     <atom:link href="https://flashtech.victorsnz.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Victor Sanchez</itunes:author>
     <itunes:subtitle>Noticias diarias de tecnología, con Ada</itunes:subtitle>
@@ -29,6 +29,23 @@
       <title>Flash Tech</title>
       <link>https://flashtech.victorsnz.dev</link>
     </image>
+    <item>
+      <title>Flash Tech — domingo 13 de diciembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-13/</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-13:episodio</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:32 -0300</pubDate>
+      <description>OpenAI publica manuscritos que dicen probar la conjetura abc y la hipótesis de Riemann extendida, GitHub suma decision models a Copilot, GPT-6.3 Astra llega a GitLab y RSCode reconstruye VS Code en Rust con agentes de IA. Además, alertas por el paquete malicioso anthropic-utils y una falla crítica en Convex Auth, el cruce de Tim Sweeney con Kenney por Blender y los 35 años del primer sitio web fuera de Europa.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-12-13-producido.mp3" length="9963512" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — domingo 13 de diciembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>OpenAI publica manuscritos que dicen probar la conjetura abc y la hipótesis de Riemann extendida, GitHub suma decision models a Copilot, GPT-6.3 Astra llega a GitLab y RSCode reconstruye VS Code en Rust con agentes de IA. Además, alertas por el paquete malicioso anthropic-utils y una falla crítica en Convex Auth, el cruce de Tim Sweeney con Kenney por Blender y los 35 años del primer sitio web fuera de Europa.</itunes:summary>
+      <itunes:duration>00:06:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-13.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-13.vtt" type="text/vtt" language="es"/>
+    </item>
     <item>
       <title>Flash Tech — sábado 12 de diciembre de 2026</title>
       <link>https://flashtech.victorsnz.dev/episodios/2026-12-12/</link>

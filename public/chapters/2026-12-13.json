@@ -1,0 +1,57 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.6,
+      "title": "Flash Tech, domingo 13 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 41.6,
+      "title": "OpenAI: abc y Riemann extendida",
+      "toc": true,
+      "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+      "startTime": 107.6,
+      "title": "Decision models en GitHub Copilot",
+      "toc": true,
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+    },
+    {
+      "startTime": 160.4,
+      "title": "GPT-6.3 Astra llega a GitLab",
+      "toc": true,
+      "url": "https://x.com/gitlab/status/2131844310005952631"
+    },
+    {
+      "startTime": 187.4,
+      "title": "RSCode: VS Code en Rust",
+      "toc": true,
+      "url": "https://github.com/rokartur/rscode"
+    },
+    {
+      "startTime": 245.3,
+      "title": "anthropic-utils y Convex Auth",
+      "toc": true,
+      "url": "https://github.com/advisories/GHSA-qxxf-4692-6m35"
+    },
+    {
+      "startTime": 302.1,
+      "title": "Sweeney, Kenney y Blender",
+      "toc": true,
+      "url": "https://x.com/TimSweeneyEpic/status/2131476188048552126"
+    },
+    {
+      "startTime": 363.7,
+      "title": "Primer sitio web fuera de Europa",
+      "toc": true,
+      "url": "https://www.computerhistory.org/tdih/december/13/"
+    },
+    {
+      "startTime": 389.5,
+      "title": "Cierre de domingo",
+      "toc": true
+    }
+  ]
+}

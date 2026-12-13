@@ -127,6 +127,13 @@
       "archivo": "flash-tech-2026-12-12-producido.mp3",
       "pubDate": "Sat, 12 Dec 2026 08:53:55 -0300",
       "titulo_web": "GPT-6.3 Astra, Inkling 2, Gemini para devs y una falla crítica en Vite"
+    },
+    {
+      "fecha": "2026-12-13",
+      "titulo": "Flash Tech — domingo 13 de diciembre de 2026",
+      "descripcion": "OpenAI publica manuscritos que dicen probar la conjetura abc y la hipótesis de Riemann extendida, GitHub suma decision models a Copilot, GPT-6.3 Astra llega a GitLab y RSCode reconstruye VS Code en Rust con agentes de IA. Además, alertas por el paquete malicioso anthropic-utils y una falla crítica en Convex Auth, el cruce de Tim Sweeney con Kenney por Blender y los 35 años del primer sitio web fuera de Europa.",
+      "archivo": "flash-tech-2026-12-13-producido.mp3",
+      "pubDate": "Sun, 13 Dec 2026 15:00:32 -0300"
     }
   ]
 }

@@ -1,0 +1,145 @@
+[
+  {
+    "inicio": 6.6,
+    "tipo": "apertura",
+    "titular": "Flash Tech, domingo 13 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 41.6,
+    "tipo": "noticia",
+    "titular": "OpenAI: abc y Riemann extendida",
+    "fuente": "Repositorio de OpenAI en GitHub y página de verificación de Andrew Sutherland en el MIT",
+    "urls": [
+      {
+        "label": "OpenAI math — history (12 dic)",
+        "url": "https://github.com/openai/math/blob/main/history.md"
+      },
+      {
+        "label": "Repositorio openai/math",
+        "url": "https://github.com/openai/math"
+      },
+      {
+        "label": "Verificación de Andrew Sutherland (MIT)",
+        "url": "https://math.mit.edu/~drew/abc/"
+      }
+    ],
+    "cifra": "3 de 4 desafíos"
+  },
+  {
+    "inicio": 107.6,
+    "tipo": "noticia",
+    "titular": "Decision models en GitHub Copilot",
+    "fuente": "Changelog de GitHub",
+    "urls": [
+      {
+        "label": "GitHub Changelog — Decision models",
+        "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+      }
+    ],
+    "cifra": "32 preguntas por pedido"
+  },
+  {
+    "inicio": 160.4,
+    "tipo": "noticia",
+    "titular": "GPT-6.3 Astra llega a GitLab",
+    "fuente": "Cuenta oficial de GitLab en X",
+    "urls": [
+      {
+        "label": "GitLab en X",
+        "url": "https://x.com/gitlab/status/2131844310005952631"
+      },
+      {
+        "label": "GitHub Changelog — GPT-6.3 Astra en Copilot",
+        "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+      },
+      {
+        "label": "AWS — GPT-6.3 Astra en Amazon Bedrock",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/"
+      }
+    ]
+  },
+  {
+    "inicio": 187.4,
+    "tipo": "noticia",
+    "titular": "RSCode: VS Code en Rust",
+    "fuente": "Repositorio de RSCode en GitHub",
+    "urls": [
+      {
+        "label": "RSCode en GitHub",
+        "url": "https://github.com/rokartur/rscode"
+      },
+      {
+        "label": "Post viral en X",
+        "url": "https://x.com/twtayaan/status/2132004687994032253"
+      }
+    ],
+    "cifra": "US$ 10.434"
+  },
+  {
+    "inicio": 245.3,
+    "tipo": "vulnerabilidades",
+    "titular": "anthropic-utils y Convex Auth",
+    "fuente": "Base de avisos de seguridad de GitHub",
+    "urls": [
+      {
+        "label": "GHSA-qxxf-4692-6m35 (anthropic-utils, PyPI)",
+        "url": "https://github.com/advisories/GHSA-qxxf-4692-6m35"
+      },
+      {
+        "label": "GHSA-hmvv-g278-4x95 (@convex-dev/auth)",
+        "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95"
+      }
+    ],
+    "cifra": "0.0.98"
+  },
+  {
+    "inicio": 302.1,
+    "tipo": "chismecito",
+    "titular": "Sweeney, Kenney y Blender",
+    "fuente": "Cuentas de Tim Sweeney, Kenney y Sam Altman en X",
+    "urls": [
+      {
+        "label": "Tim Sweeney: democratización del 3D",
+        "url": "https://x.com/TimSweeneyEpic/status/2131476188048552126"
+      },
+      {
+        "label": "Kenney: respuesta",
+        "url": "https://x.com/KenneyNL/status/2131505910031974702"
+      },
+      {
+        "label": "Tim Sweeney: democracia y élite",
+        "url": "https://x.com/TimSweeneyEpic/status/2131845901098377377"
+      },
+      {
+        "label": "Tim Sweeney: habilidades en Blender",
+        "url": "https://x.com/TimSweeneyEpic/status/2131867666675913112"
+      },
+      {
+        "label": "Sam Altman: ensalada de langosta",
+        "url": "https://x.com/sama/status/2131870791688175710"
+      }
+    ]
+  },
+  {
+    "inicio": 363.7,
+    "tipo": "efemeride",
+    "titular": "Primer sitio web fuera de Europa",
+    "fuente": "Computer History Museum",
+    "urls": [
+      {
+        "label": "Computer History Museum — 13 de diciembre",
+        "url": "https://www.computerhistory.org/tdih/december/13/"
+      }
+    ],
+    "cifra": "35 años"
+  },
+  {
+    "inicio": 389.5,
+    "tipo": "cierre",
+    "titular": "Cierre de domingo",
+    "fuente": "",
+    "urls": []
+  }
+]
