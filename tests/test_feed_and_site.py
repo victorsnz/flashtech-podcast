@@ -162,14 +162,20 @@ class FeedIntegrationTests(unittest.TestCase):
                     vtt = (site / "transcripts" / f"{fecha}.vtt").read_text(encoding="utf-8")
                     self.assertTrue(vtt.startswith("WEBVTT"))
 
-                # Episodio sin secciones pero con guion: VTT degradado, sin chapters
-                fecha_old = "2026-11-27"
-                guid_old = f"tag:flashtech.victorsnz.dev,{fecha_old}:episodio"
-                item_old = items[guid_old]
-                self.assertIsNone(item_old.find("podcast:chapters", NS))
-                if em.load_guion_paragraphs(fecha_old):
-                    self.assertIsNotNone(item_old.find("podcast:transcript", NS))
-                    self.assertTrue((site / "transcripts" / f"{fecha_old}.vtt").is_file())
+                # Chapters solo donde hay secciones.json; sin secciones pero con
+                # guion: VTT degradado y sin chapters (se decide por los datos reales).
+                for ep in self.data["episodios"]:
+                    fecha = ep["fecha"]
+                    item = items[f"tag:flashtech.victorsnz.dev,{fecha}:episodio"]
+                    tiene_secciones = (REPO / "data" / "episodios" / fecha / "secciones.json").is_file()
+                    if tiene_secciones:
+                        self.assertIsNotNone(item.find("podcast:chapters", NS), f"faltan chapters en {fecha}")
+                        self.assertTrue((site / "chapters" / f"{fecha}.json").is_file())
+                    else:
+                        self.assertIsNone(item.find("podcast:chapters", NS), f"chapters inesperados en {fecha}")
+                        if em.load_guion_paragraphs(fecha):
+                            self.assertIsNotNone(item.find("podcast:transcript", NS))
+                            self.assertTrue((site / "transcripts" / f"{fecha}.vtt").is_file())
 
                 # HTML generado
                 index = (site / "index.html").read_text(encoding="utf-8")
