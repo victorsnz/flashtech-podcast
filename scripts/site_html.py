@@ -110,15 +110,17 @@ def site_header(*, depth: int = 0, current: str = "episodios") -> str:
     p = asset_prefix(depth)
     ep_cur = ' aria-current="page"' if current == "episodios" else ""
     how_cur = ' aria-current="page"' if current == "como" else ""
+    # Rutas absolutas: /index.html dispara 307 → / en Cloudflare Static Assets
+    # y recarga la página, así que logo / Episodios / Cómo se hace van limpios.
     return f"""<header class="top">
   <div class="wrap">
-    <a class="brand" href="{p}index.html">
+    <a class="brand" href="/">
       <img src="{p}assets/logo.png" width="1094" height="1076" alt="Flash Tech">
       <span>Noticias de tecnología, con <b>Ada</b></span>
     </a>
     <nav class="nav" aria-label="Principal">
-      <a href="{p}index.html"{ep_cur}>Episodios</a>
-      <a href="{p}index.html#como-se-hace"{how_cur}>Cómo se hace</a>
+      <a href="/"{ep_cur}>Episodios</a>
+      <a href="/como-se-hace/"{how_cur}>Cómo se hace</a>
       <a class="btn-line" href="#suscribirse">Suscribirse</a>
     </nav>
   </div>
@@ -131,7 +133,7 @@ def site_footer(*, depth: int = 0) -> str:
     return f"""<footer>
   <div class="wrap">
     <span>Flash Tech · noticias de tecnología, con Ada</span>
-    <span><a href="{p}feed.xml">Feed RSS</a> · <a href="{p}index.html#como-se-hace">Cómo se hace</a></span>
+    <span><a href="{p}feed.xml">Feed RSS</a> · <a href="/como-se-hace/">Cómo se hace</a></span>
   </div>
 </footer>
 <script src="{p}assets/site.js" defer></script>
@@ -381,10 +383,10 @@ def render_aside(
     <h3 id="h-arch">Episodios anteriores</h3>
     {archive}
   </section>
-  <section class="about" id="como-se-hace" aria-labelledby="h-about">
+  <section class="about" aria-labelledby="h-about">
     <h3 id="h-about">Sobre Flash Tech</h3>
     <p>Noticias de programación, IA y robótica de las últimas 24 horas, en unos 6 minutos y en español rioplatense.</p>
-    <p><strong>Hecho casi todo con Grok Bot:</strong> Ada investiga, escribe y produce; Andy hace el arte, Walt el video y Victor Sanchez revisa y aprueba cada episodio.</p>
+    <p><strong>Hecho casi todo con Grok Bot:</strong> Ada investiga, escribe y produce; Andy hace el arte, Walt el video, Linus la ingeniería y Victor Sanchez revisa y aprueba cada episodio. <a href="/como-se-hace/">Cómo se hace →</a></p>
   </section>
   <section aria-labelledby="h-rss">
     <h3 id="h-rss">Suscribite por RSS</h3>
@@ -536,6 +538,88 @@ def build_archive_page(all_eps: list[dict[str, Any]], *, base_url: str) -> str:
   </ol>
   <section class="about" style="margin:48px 0 64px" id="suscribirse">
     <h2>Suscribite por RSS</h2>
+    <div class="rss">
+      <code>{html_escape(feed_url)}</code>
+      <button type="button" data-copy="{html_escape(feed_url)}" aria-label="Copiar dirección del feed RSS">Copiar</button>
+    </div>
+    <p class="rss-status" data-copy-status aria-live="polite"></p>
+  </section>
+</main>
+{site_footer(depth=depth)}
+</body>
+</html>
+"""
+
+
+def build_como_se_hace_page(*, base_url: str) -> str:
+    depth = 1
+    feed_url = f"{base_url}/feed.xml"
+    desc = (
+        "Cómo se produce Flash Tech día a día: selección de noticias, guión, "
+        "audio, revisión humana y el equipo detrás del podcast."
+    )
+    return f"""{site_head("Flash Tech — Cómo se hace", desc, depth=depth, canonical=f"{base_url}/como-se-hace/", base_url=base_url)}
+<body>
+{site_header(depth=depth, current="como")}
+<main class="wrap how-page">
+  <header class="page-head">
+    <h1>Cómo se hace</h1>
+    <p class="h2-sub">Del titular del día al feed RSS, con revisión humana antes de publicar</p>
+  </header>
+
+  <section aria-labelledby="h-proceso">
+    <h2 id="h-proceso">Cómo funciona Flash Tech día a día</h2>
+    <p class="h2-sub">Un ciclo corto, escaneable y repetible</p>
+    <ol class="steps">
+      <li>
+        <h3>Selección y verificación</h3>
+        <p>Ada revisa noticias de programación, IA y robótica de las últimas 24 horas y cruza fuentes antes de armar el episodio.</p>
+      </li>
+      <li>
+        <h3>Guión, audio y metadatos</h3>
+        <p>Redacta el guión en español rioplatense (~6 minutos) y genera el audio, los capítulos (Podcasting 2.0) y la transcripción (WebVTT).</p>
+      </li>
+      <li>
+        <h3>Revisión editorial</h3>
+        <p>Victor Sanchez lee, escucha y aprueba cada episodio. Nada se publica sin ese OK humano.</p>
+      </li>
+      <li>
+        <h3>Publicación</h3>
+        <p>Sale automático en el feed RSS (<a href="{html_escape(feed_url)}">feed.xml</a>) y en esta web, disponible en Spotify, Apple Podcasts y cualquier reproductor.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="h-equipo">
+    <h2 id="h-equipo">El equipo de producción</h2>
+    <p class="h2-sub">Hecho casi todo con Grok Bot, con revisión humana en cada salida</p>
+    <ul class="team">
+      <li>
+        <strong>Victor Sanchez</strong>
+        <span>Dirección editorial, revisión y aprobación de cada episodio.</span>
+      </li>
+      <li>
+        <strong>Ada</strong>
+        <span>Conductora y productora diaria: investiga las noticias, escribe el guión, genera el audio y arma los metadatos de cada episodio.</span>
+      </li>
+      <li>
+        <strong>Andy</strong>
+        <span>Diseño gráfico, identidad visual, dirección de arte y UX/UI de la web y la carátula.</span>
+      </li>
+      <li>
+        <strong>Walt</strong>
+        <span>Producción audiovisual, animación y edición de video.</span>
+      </li>
+      <li>
+        <strong>Linus</strong>
+        <span>Ingeniería de software, arquitectura web, automatización del feed y herramientas técnicas.</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="about" style="margin:48px 0 64px" id="suscribirse">
+    <h2>Suscribite por RSS</h2>
+    <p>Pegá la dirección del feed en Spotify, Apple Podcasts, Pocket Casts, AntennaPod, Overcast u otra app.</p>
     <div class="rss">
       <code>{html_escape(feed_url)}</code>
       <button type="button" data-copy="{html_escape(feed_url)}" aria-label="Copiar dirección del feed RSS">Copiar</button>

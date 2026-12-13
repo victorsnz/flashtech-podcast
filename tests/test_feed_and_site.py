@@ -125,6 +125,7 @@ class FeedIntegrationTests(unittest.TestCase):
                 "CHAPTERS_DIR": site / "chapters",
                 "TRANSCRIPTS_DIR": site / "transcripts",
                 "EPISODIOS_SITE_DIR": site / "episodios",
+                "COMO_SE_HACE_DIR": site / "como-se-hace",
             }
             shutil.copy2(REPO / "public" / "cover.jpg", site / "cover.jpg")
             assets = site / "assets"
@@ -177,12 +178,41 @@ class FeedIntegrationTests(unittest.TestCase):
                 self.assertIn('id="suscribirse"', index)
                 self.assertNotIn("Spotify", index)  # URL pendiente
                 self.assertNotIn("Apple Podcasts", index)
+                self.assertIn("Linus", index)
+                self.assertIn('href="/como-se-hace/"', index)
+                self.assertNotIn("index.html#como-se-hace", index)
+                self.assertNotIn('href="index.html"', index)
+                self.assertIn('href="/"', index)
+
                 page = site / "episodios" / "2026-12-12" / "index.html"
                 self.assertTrue(page.is_file())
                 html = page.read_text(encoding="utf-8")
                 self.assertIn("En este episodio", html)
                 self.assertIn("Transcripción", html)
                 self.assertIn("Fuentes", html)
+                self.assertIn("Linus", html)
+                self.assertIn('href="/como-se-hace/"', html)
+                self.assertNotIn("index.html#como-se-hace", html)
+                self.assertNotIn('href="../../index.html"', html)
+
+                como = site / "como-se-hace" / "index.html"
+                self.assertTrue(como.is_file())
+                como_html = como.read_text(encoding="utf-8")
+                self.assertIn('id="suscribirse"', como_html)
+                self.assertIn('aria-current="page"', como_html)
+                self.assertIn('href="/como-se-hace/"', como_html)
+                for name in ("Victor Sanchez", "Ada", "Andy", "Walt", "Linus"):
+                    self.assertIn(name, como_html)
+                self.assertNotIn("index.html#como-se-hace", como_html)
+                self.assertNotIn('href="index.html"', como_html)
+                self.assertNotIn('href="../index.html"', como_html)
+
+                archive = site / "episodios" / "index.html"
+                if archive.is_file():
+                    arch_html = archive.read_text(encoding="utf-8")
+                    self.assertNotIn("index.html#como-se-hace", arch_html)
+                    self.assertNotIn('href="../index.html"', arch_html)
+                    self.assertIn('href="/como-se-hace/"', arch_html)
 
                 # GUIDs y enclosures intactos respecto al JSON
                 for ep in self.data["episodios"]:
