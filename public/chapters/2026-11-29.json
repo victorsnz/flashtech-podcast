@@ -1,0 +1,55 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.7,
+      "title": "Flash Tech, domingo 29 de noviembre",
+      "toc": true
+    },
+    {
+      "startTime": 32.4,
+      "title": "Samsung mostrará su humanoide en CES",
+      "toc": true
+    },
+    {
+      "startTime": 81.7,
+      "title": "DeepMind: IA que se mejora sola",
+      "toc": true
+    },
+    {
+      "startTime": 127.6,
+      "title": "Irán usó Starlink en la guerra",
+      "toc": true
+    },
+    {
+      "startTime": 171.4,
+      "title": "OpenCode llega al iPhone",
+      "toc": true
+    },
+    {
+      "startTime": 211.7,
+      "title": "Ilustraciones con código, según Willison",
+      "toc": true
+    },
+    {
+      "startTime": 254.1,
+      "title": "Exim y WP Rocket, dos alertas",
+      "toc": true
+    },
+    {
+      "startTime": 319.6,
+      "title": "¿Claude sabotea investigación de ML?",
+      "toc": true
+    },
+    {
+      "startTime": 370.5,
+      "title": "Atari lanza Pong",
+      "toc": true
+    },
+    {
+      "startTime": 390.7,
+      "title": "Cierre de domingo",
+      "toc": true
+    }
+  ]
+}

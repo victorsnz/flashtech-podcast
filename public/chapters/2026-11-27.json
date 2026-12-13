@@ -1,0 +1,55 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.7,
+      "title": "Flash Tech, viernes 27 de noviembre",
+      "toc": true
+    },
+    {
+      "startTime": 27.8,
+      "title": "Hackeo a Cloud One de EE.UU.",
+      "toc": true
+    },
+    {
+      "startTime": 68.9,
+      "title": "Error de facturación en GPT-6.2",
+      "toc": true
+    },
+    {
+      "startTime": 109.7,
+      "title": "Campaña PolinRider en GitHub",
+      "toc": true
+    },
+    {
+      "startTime": 160.6,
+      "title": "Robbyant libera LingBot Map y Navi",
+      "toc": true
+    },
+    {
+      "startTime": 202.8,
+      "title": "Ming Image 0.2 Design, de inclusionAI",
+      "toc": true
+    },
+    {
+      "startTime": 242.7,
+      "title": "Falla crítica en Cisco Expressway",
+      "toc": true
+    },
+    {
+      "startTime": 288.0,
+      "title": "Rumores de factorización y RSA",
+      "toc": true
+    },
+    {
+      "startTime": 335.0,
+      "title": "Muere Ada Lovelace",
+      "toc": true
+    },
+    {
+      "startTime": 355.8,
+      "title": "Cierre de viernes",
+      "toc": true
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+[
+  {
+    "inicio": 6.6,
+    "tipo": "apertura",
+    "titular": "Flash Tech, martes 1 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 35.1,
+    "tipo": "noticia",
+    "titular": "Cursor ahora se llama Grok Build",
+    "fuente": "Anuncio oficial en el sitio de Grok y 9to5Mac",
+    "urls": []
+  },
+  {
+    "inicio": 93.8,
+    "tipo": "noticia",
+    "titular": "AWS presenta el nuevo Amplify",
+    "fuente": "AWS News Blog",
+    "urls": [],
+    "cifra": "menos de 1 minuto"
+  },
+  {
+    "inicio": 135.3,
+    "tipo": "noticia",
+    "titular": "China limita robots con patas",
+    "fuente": "Ministerio de Comercio de China y Reuters",
+    "urls": [],
+    "cifra": "Unitree cae 8%"
+  },
+  {
+    "inicio": 176.4,
+    "tipo": "vulnerabilidades",
+    "titular": "Falla crítica en WP Rocket",
+    "fuente": "Aviso oficial de WP Rocket y alerta de Patchstack",
+    "urls": []
+  },
+  {
+    "inicio": 219.2,
+    "tipo": "noticia",
+    "titular": "Sunrise Robotics levanta 40 millones",
+    "fuente": "Anuncio de Atomico",
+    "urls": [],
+    "cifra": "US$ 40 millones"
+  },
+  {
+    "inicio": 251.7,
+    "tipo": "noticia",
+    "titular": "Samsung llevaría su humanoide a CES",
+    "fuente": "The Korea Herald",
+    "urls": []
+  },
+  {
+    "inicio": 283.4,
+    "tipo": "chismecito",
+    "titular": "Geohot: la IA ya lo supera",
+    "fuente": "Blog de George Hotz, The Singularity Is Nearer",
+    "urls": []
+  },
+  {
+    "inicio": 318.7,
+    "tipo": "efemeride",
+    "titular": "Federico Faggin cumple 85 años",
+    "fuente": "Wikipedia",
+    "urls": [],
+    "cifra": "85 años"
+  },
+  {
+    "inicio": 339.1,
+    "tipo": "cierre",
+    "titular": "Cierre de martes",
+    "fuente": "",
+    "urls": []
+  }
+]

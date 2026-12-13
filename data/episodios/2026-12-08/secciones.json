@@ -1,0 +1,164 @@
+[
+  {
+    "inicio": 6.4,
+    "tipo": "apertura",
+    "titular": "Flash Tech, martes 8 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 38.6,
+    "tipo": "noticia",
+    "titular": "Interoperable Context working group",
+    "fuente": "Carta oficial del grupo, post de Ivan Zhao en X y SiliconANGLE",
+    "urls": [
+      {
+        "label": "Carta del Interoperable Context working group",
+        "url": "https://interoperable-context.org/en/letter"
+      },
+      {
+        "label": "Ivan Zhao en X",
+        "url": "https://x.com/ivanhzhao/status/2129992661776175355"
+      },
+      {
+        "label": "SiliconANGLE — consorcio de interoperabilidad de datos de IA",
+        "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/"
+      }
+    ]
+  },
+  {
+    "inicio": 106.2,
+    "tipo": "noticia",
+    "titular": "OpenAI Capture para Codex",
+    "fuente": "Cuenta OpenAI Developers en X y centro de ayuda de OpenAI",
+    "urls": [
+      {
+        "label": "OpenAI Developers en X",
+        "url": "https://x.com/OpenAIDevs/status/2130036423755780118"
+      },
+      {
+        "label": "Centro de ayuda de OpenAI — Capture",
+        "url": "https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex"
+      }
+    ]
+  },
+  {
+    "inicio": 156.5,
+    "tipo": "noticia",
+    "titular": "Cognition lanza Devin Red Teaming",
+    "fuente": "Blog oficial de Cognition y Axios",
+    "urls": [
+      {
+        "label": "Blog de Cognition — Devin Red Teaming",
+        "url": "https://devin.ai/blog/red-teaming"
+      },
+      {
+        "label": "Cognition en X",
+        "url": "https://x.com/cognition/status/2129981625538576856"
+      },
+      {
+        "label": "Axios — Cognition",
+        "url": "https://www.axios.com/2026/12/07/cognition-ai-hacking-business"
+      }
+    ],
+    "cifra": "más de US$ 100 millones"
+  },
+  {
+    "inicio": 208.0,
+    "tipo": "noticia",
+    "titular": "Cohere Transcribe 2 y Nano",
+    "fuente": "Notas oficiales de Cohere y cuenta Cohere Labs en X",
+    "urls": [
+      {
+        "label": "Cohere — changelog Transcribe 2",
+        "url": "https://docs.cohere.com/changelog/transcribe-2"
+      },
+      {
+        "label": "Cohere Transcribe 2.0 en Hugging Face",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+      },
+      {
+        "label": "Cohere Labs en X",
+        "url": "https://x.com/Cohere_Labs/status/2129995593850466657"
+      }
+    ],
+    "cifra": "8.700 veces tiempo real"
+  },
+  {
+    "inicio": 257.0,
+    "tipo": "vulnerabilidades",
+    "titular": "Ataque a la CI de HashiCorp",
+    "fuente": "Boletín oficial de HashiCorp y BleepingComputer",
+    "urls": [
+      {
+        "label": "HashiCorp — HCSEC-2026-64",
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
+      },
+      {
+        "label": "BleepingComputer — HashiCorp",
+        "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+      },
+      {
+        "label": "The Hacker News — HashiCorp",
+        "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+      }
+    ]
+  },
+  {
+    "inicio": 306.4,
+    "tipo": "vulnerabilidades",
+    "titular": "TeamViewer: falla con CVSS 10",
+    "fuente": "Boletín de seguridad oficial de TeamViewer y Help Net Security",
+    "urls": [
+      {
+        "label": "TeamViewer — TV-2026-1017",
+        "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+      },
+      {
+        "label": "Help Net Security — TeamViewer",
+        "url": "https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/"
+      }
+    ],
+    "cifra": "CVSS 10"
+  },
+  {
+    "inicio": 353.6,
+    "tipo": "chismecito",
+    "titular": "GPT-6.3 en Codex, sin comentarios",
+    "fuente": "Posts originales de Tibo Sottiaux en X",
+    "urls": [
+      {
+        "label": "Post en X (rezoundous)",
+        "url": "https://x.com/rezoundous/status/2130191394883219829"
+      },
+      {
+        "label": "Tibo Sottiaux en X (1)",
+        "url": "https://x.com/thsottiaux/status/2130208982250008624"
+      },
+      {
+        "label": "Tibo Sottiaux en X (2)",
+        "url": "https://x.com/thsottiaux/status/2130209164953841732"
+      }
+    ]
+  },
+  {
+    "inicio": 394.6,
+    "tipo": "efemeride",
+    "titular": "Muere George Boole",
+    "fuente": "Wikipedia",
+    "urls": [
+      {
+        "label": "George Boole — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/George_Boole"
+      }
+    ],
+    "cifra": "162 años"
+  },
+  {
+    "inicio": 416.9,
+    "tipo": "cierre",
+    "titular": "Cierre de martes",
+    "fuente": "",
+    "urls": []
+  }
+]

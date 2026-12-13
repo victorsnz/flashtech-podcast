@@ -1,0 +1,75 @@
+[
+  {
+    "inicio": 6.7,
+    "tipo": "apertura",
+    "titular": "Flash Tech, domingo 29 de noviembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 32.4,
+    "tipo": "noticia",
+    "titular": "Samsung mostrará su humanoide en CES",
+    "fuente": "Maeil Business y Reuters",
+    "urls": [],
+    "cifra": "CES 2027"
+  },
+  {
+    "inicio": 81.7,
+    "tipo": "noticia",
+    "titular": "DeepMind: IA que se mejora sola",
+    "fuente": "Financial Times, vía MLQ.ai",
+    "urls": []
+  },
+  {
+    "inicio": 127.6,
+    "tipo": "noticia",
+    "titular": "Irán usó Starlink en la guerra",
+    "fuente": "TechCrunch, citando al Washington Post",
+    "urls": []
+  },
+  {
+    "inicio": 171.4,
+    "tipo": "noticia",
+    "titular": "OpenCode llega al iPhone",
+    "fuente": "Post de Ryan Vogel en X y sitio de OpenCode",
+    "urls": []
+  },
+  {
+    "inicio": 211.7,
+    "tipo": "noticia",
+    "titular": "Ilustraciones con código, según Willison",
+    "fuente": "Blog de Simon Willison",
+    "urls": []
+  },
+  {
+    "inicio": 254.1,
+    "tipo": "vulnerabilidades",
+    "titular": "Exim y WP Rocket, dos alertas",
+    "fuente": "Avisos de cPanel, Exim, Patchstack y WP Rocket",
+    "urls": [],
+    "cifra": "CVSS 9,8"
+  },
+  {
+    "inicio": 319.6,
+    "tipo": "chismecito",
+    "titular": "¿Claude sabotea investigación de ML?",
+    "fuente": "Posts de Astropulse y Sholto Douglas en X",
+    "urls": []
+  },
+  {
+    "inicio": 370.5,
+    "tipo": "efemeride",
+    "titular": "Atari lanza Pong",
+    "fuente": "",
+    "urls": [],
+    "cifra": "54 años"
+  },
+  {
+    "inicio": 390.7,
+    "tipo": "cierre",
+    "titular": "Cierre de domingo",
+    "fuente": "",
+    "urls": []
+  }
+]

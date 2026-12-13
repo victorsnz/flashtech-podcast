@@ -11,7 +11,7 @@
     <copyright>© 2026 Victor Sanchez</copyright>
     <description>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</description>
     <generator>actualizar_feed.py (Flash Tech)</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 16:25:13 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 18:37:32 -0300</lastBuildDate>
     <atom:link href="https://flashtech.victorsnz.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Victor Sanchez</itunes:author>
     <itunes:subtitle>Noticias diarias de tecnología, con Ada</itunes:subtitle>
@@ -94,6 +94,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-10.json" type="application/json+chapters"/>
       <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-10.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
@@ -110,6 +111,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-09.json" type="application/json+chapters"/>
       <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-09.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
@@ -126,6 +128,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-08.json" type="application/json+chapters"/>
       <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-08.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
@@ -142,6 +145,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-07.json" type="application/json+chapters"/>
       <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-07.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
@@ -158,6 +162,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-06.json" type="application/json+chapters"/>
       <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-06.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
@@ -174,6 +179,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-05.json" type="application/json+chapters"/>
       <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-05.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
@@ -190,6 +196,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-04.json" type="application/json+chapters"/>
       <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-04.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
@@ -206,6 +213,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-03.json" type="application/json+chapters"/>
       <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-03.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
@@ -222,6 +230,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-02.json" type="application/json+chapters"/>
       <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-02.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
@@ -238,6 +247,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-01.json" type="application/json+chapters"/>
       <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-01.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
@@ -254,6 +264,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-11-30.json" type="application/json+chapters"/>
       <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-11-30.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
@@ -270,6 +281,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-11-29.json" type="application/json+chapters"/>
       <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-11-29.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
@@ -286,6 +298,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-11-28.json" type="application/json+chapters"/>
       <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-11-28.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
@@ -302,6 +315,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-11-27.json" type="application/json+chapters"/>
       <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-11-27.vtt" type="text/vtt" language="es"/>
     </item>
   </channel>

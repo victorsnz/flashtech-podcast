@@ -1,0 +1,50 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.5,
+      "title": "Flash Tech, domingo 6 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 35.3,
+      "title": "OpenAI y Anthropic sobre criptografía",
+      "toc": true
+    },
+    {
+      "startTime": 97.7,
+      "title": "Copias de Gemini desde China",
+      "toc": true
+    },
+    {
+      "startTime": 143.7,
+      "title": "DeepMind publica Formal Papers",
+      "toc": true
+    },
+    {
+      "startTime": 191.9,
+      "title": "Musk busca alquilar cómputo",
+      "toc": true
+    },
+    {
+      "startTime": 235.1,
+      "title": "El FBI alerta sobre Artex",
+      "toc": true
+    },
+    {
+      "startTime": 293.1,
+      "title": "Jaan Tallinn y los gobiernos",
+      "toc": true
+    },
+    {
+      "startTime": 352.8,
+      "title": "Google presenta Gemini 1.0",
+      "toc": true
+    },
+    {
+      "startTime": 374.9,
+      "title": "Cierre de domingo",
+      "toc": true
+    }
+  ]
+}

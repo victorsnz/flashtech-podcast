@@ -1,0 +1,82 @@
+[
+  {
+    "inicio": 6.6,
+    "tipo": "apertura",
+    "titular": "Flash Tech, lunes 7 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 33.8,
+    "tipo": "noticia",
+    "titular": "NSA evalúa limitar cripto con IA",
+    "fuente": "Reuters, publicada por CNBC, y Axios",
+    "urls": []
+  },
+  {
+    "inicio": 85.5,
+    "tipo": "noticia",
+    "titular": "Apple: App Store para agentes",
+    "fuente": "Bloomberg, The Verge y MacRumors",
+    "urls": []
+  },
+  {
+    "inicio": 120.7,
+    "tipo": "noticia",
+    "titular": "Meta Muse llega a Europa",
+    "fuente": "MacRumors, con datos de TestingCatalog",
+    "urls": [],
+    "cifra": "US$ 299"
+  },
+  {
+    "inicio": 145.6,
+    "tipo": "noticia",
+    "titular": "Nadella y las dos fronteras",
+    "fuente": "Blog personal de Satya Nadella",
+    "urls": []
+  },
+  {
+    "inicio": 187.7,
+    "tipo": "noticia",
+    "titular": "Freehand, de Microsoft Research",
+    "fuente": "Repositorio oficial de Microsoft en GitHub",
+    "urls": []
+  },
+  {
+    "inicio": 241.0,
+    "tipo": "vulnerabilidades",
+    "titular": "Falla de Exchange ya explotada",
+    "fuente": "Guía de seguridad de Microsoft y blog del equipo de Exchange",
+    "urls": [],
+    "cifra": "CVSS 9,3"
+  },
+  {
+    "inicio": 289.1,
+    "tipo": "noticia",
+    "titular": "Prueba matemática anónima en Lean",
+    "fuente": "Página de Bhargav Bhatt en el Instituto de Estudios Avanzados",
+    "urls": []
+  },
+  {
+    "inicio": 333.2,
+    "tipo": "chismecito",
+    "titular": "Dario Amodei y la pausa global",
+    "fuente": "Posts originales de Dario Amodei en X",
+    "urls": []
+  },
+  {
+    "inicio": 382.0,
+    "tipo": "efemeride",
+    "titular": "Galileo entra en Júpiter",
+    "fuente": "NASA Science",
+    "urls": [],
+    "cifra": "31 años"
+  },
+  {
+    "inicio": 406.1,
+    "tipo": "cierre",
+    "titular": "Cierre de lunes",
+    "fuente": "",
+    "urls": []
+  }
+]

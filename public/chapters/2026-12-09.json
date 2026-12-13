@@ -1,0 +1,69 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.8,
+      "title": "Flash Tech, miércoles 9 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 34.6,
+      "title": "Meta lanza Muse Ember 1.1",
+      "toc": true,
+      "url": "https://research.meta.ai/blog/muse-ember-1-1"
+    },
+    {
+      "startTime": 80.9,
+      "title": "Visual Studio Code 1.150",
+      "toc": true,
+      "url": "https://code.visualstudio.com/updates/v1_150"
+    },
+    {
+      "startTime": 118.9,
+      "title": "Antigravity 2.39 y fork de chats",
+      "toc": true,
+      "url": "https://antigravity.google/docs/changelog/"
+    },
+    {
+      "startTime": 158.9,
+      "title": "Anti-patrones en harness de agentes",
+      "toc": true,
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
+    },
+    {
+      "startTime": 203.6,
+      "title": "Workload Authorization Grant (WAG)",
+      "toc": true,
+      "url": "https://claude.com/resources/articles/workload-authorization-grant"
+    },
+    {
+      "startTime": 257.0,
+      "title": "Google lanza Nano Banana 3",
+      "toc": true,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "startTime": 293.5,
+      "title": "NemesIIS: falla crítica en IIS",
+      "toc": true,
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+    },
+    {
+      "startTime": 342.0,
+      "title": "Claude halla un planeta enano",
+      "toc": true,
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    },
+    {
+      "startTime": 379.9,
+      "title": "Nace Grace Hopper",
+      "toc": true,
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hopper/"
+    },
+    {
+      "startTime": 405.6,
+      "title": "Cierre de miércoles",
+      "toc": true
+    }
+  ]
+}

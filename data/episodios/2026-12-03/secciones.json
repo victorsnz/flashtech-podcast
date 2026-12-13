@@ -1,0 +1,83 @@
+[
+  {
+    "inicio": 7.1,
+    "tipo": "apertura",
+    "titular": "Flash Tech, jueves 3 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 35.8,
+    "tipo": "noticia",
+    "titular": "NSA: acelerar criptografía poscuántica",
+    "fuente": "Comunicado de la NSA, declaración conjunta de Anthropic y Axios",
+    "urls": []
+  },
+  {
+    "inicio": 103.6,
+    "tipo": "noticia",
+    "titular": "OpenAI sigue en Grok Build",
+    "fuente": "Anuncio oficial de OpenAI y Reuters",
+    "urls": []
+  },
+  {
+    "inicio": 154.6,
+    "tipo": "noticia",
+    "titular": "Gemini 4 Live y Live Translate",
+    "fuente": "Blog oficial de Google",
+    "urls": [],
+    "cifra": "más de 2.000 voces"
+  },
+  {
+    "inicio": 193.8,
+    "tipo": "vulnerabilidades",
+    "titular": "Chrome 158 corrige 229 fallas",
+    "fuente": "Blog oficial de lanzamientos de Chrome y Malwarebytes",
+    "urls": [],
+    "cifra": "229 correcciones"
+  },
+  {
+    "inicio": 235.8,
+    "tipo": "noticia",
+    "titular": "Perplexity frena a un agente atacante",
+    "fuente": "Blog oficial de Perplexity y TechCrunch",
+    "urls": []
+  },
+  {
+    "inicio": 282.5,
+    "tipo": "noticia",
+    "titular": "Visual Studio Code 1.149",
+    "fuente": "Notas oficiales de la versión",
+    "urls": []
+  },
+  {
+    "inicio": 319.1,
+    "tipo": "noticia",
+    "titular": "Stretch supera 50 millones de cajas",
+    "fuente": "Comunicado oficial de Boston Dynamics",
+    "urls": [],
+    "cifra": "50 millones de cajas"
+  },
+  {
+    "inicio": 349.4,
+    "tipo": "chismecito",
+    "titular": "SpaceX y la declaración sobre cifrado",
+    "fuente": "Posteos originales en X",
+    "urls": []
+  },
+  {
+    "inicio": 383.4,
+    "tipo": "efemeride",
+    "titular": "Se envía el primer SMS",
+    "fuente": "Wikipedia",
+    "urls": [],
+    "cifra": "34 años"
+  },
+  {
+    "inicio": 407.7,
+    "tipo": "cierre",
+    "titular": "Cierre de jueves",
+    "fuente": "",
+    "urls": []
+  }
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "inicio": 6.8,
+    "tipo": "apertura",
+    "titular": "Flash Tech, miércoles 9 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 34.6,
+    "tipo": "noticia",
+    "titular": "Meta lanza Muse Ember 1.1",
+    "fuente": "Blog de investigación de Meta y cuenta AI at Meta en X",
+    "urls": [
+      {
+        "label": "Meta — Muse Ember 1.1",
+        "url": "https://research.meta.ai/blog/muse-ember-1-1"
+      },
+      {
+        "label": "AI at Meta en X",
+        "url": "https://x.com/AIatMeta/status/2130332900449001661"
+      }
+    ]
+  },
+  {
+    "inicio": 80.9,
+    "tipo": "noticia",
+    "titular": "Visual Studio Code 1.150",
+    "fuente": "Notas oficiales de la versión, en el sitio de VS Code",
+    "urls": [
+      {
+        "label": "VS Code 1.150 — novedades",
+        "url": "https://code.visualstudio.com/updates/v1_150"
+      }
+    ]
+  },
+  {
+    "inicio": 118.9,
+    "tipo": "noticia",
+    "titular": "Antigravity 2.39 y fork de chats",
+    "fuente": "Changelog oficial de Antigravity",
+    "urls": [
+      {
+        "label": "Antigravity — changelog",
+        "url": "https://antigravity.google/docs/changelog/"
+      }
+    ]
+  },
+  {
+    "inicio": 158.9,
+    "tipo": "noticia",
+    "titular": "Anti-patrones en harness de agentes",
+    "fuente": "Blog claude.dev y cuenta ClaudeDevs en X",
+    "urls": [
+      {
+        "label": "claude.dev — Unhobbling agent harnesses",
+        "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
+      },
+      {
+        "label": "ClaudeDevs en X",
+        "url": "https://x.com/ClaudeDevs/status/2130377920824877172"
+      }
+    ]
+  },
+  {
+    "inicio": 203.6,
+    "tipo": "noticia",
+    "titular": "Workload Authorization Grant (WAG)",
+    "fuente": "Anuncio oficial de Claude y cuenta de Claude en X",
+    "urls": [
+      {
+        "label": "Claude — Workload Authorization Grant",
+        "url": "https://claude.com/resources/articles/workload-authorization-grant"
+      },
+      {
+        "label": "ClaudeDevs en X",
+        "url": "https://x.com/ClaudeDevs/status/2130359349377986909"
+      }
+    ]
+  },
+  {
+    "inicio": 257.0,
+    "tipo": "noticia",
+    "titular": "Google lanza Nano Banana 3",
+    "fuente": "Blog oficial de Google",
+    "urls": [
+      {
+        "label": "Google — Nano Banana 3",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      }
+    ]
+  },
+  {
+    "inicio": 293.5,
+    "tipo": "vulnerabilidades",
+    "titular": "NemesIIS: falla crítica en IIS",
+    "fuente": "Guía de seguridad de Microsoft, reporte de Searchlight Cyber y BleepingComputer",
+    "urls": [
+      {
+        "label": "Microsoft — CVE-2026-142748",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+      },
+      {
+        "label": "Microsoft — actualización acumulativa de diciembre de .NET Framework",
+        "url": "https://learn.microsoft.com/en-us/dotnet/framework/release-notes/2026/12-08-december-cumulative-update"
+      },
+      {
+        "label": "Searchlight Cyber — NemesIIS",
+        "url": "https://www.slcyber.io/research/nemesiis"
+      },
+      {
+        "label": "BleepingComputer — NemesIIS",
+        "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+      }
+    ],
+    "cifra": "CVSS 9,8"
+  },
+  {
+    "inicio": 342.0,
+    "tipo": "noticia",
+    "titular": "Claude halla un planeta enano",
+    "fuente": "Blog de Anthropic y su cuenta en X",
+    "urls": [
+      {
+        "label": "Anthropic — nuevo planeta enano en datos públicos",
+        "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+      },
+      {
+        "label": "Anthropic en X",
+        "url": "https://x.com/AnthropicAI/status/2130380794904317956"
+      }
+    ]
+  },
+  {
+    "inicio": 379.9,
+    "tipo": "efemeride",
+    "titular": "Nace Grace Hopper",
+    "fuente": "Archivo MacTutor de historia de la matemática",
+    "urls": [
+      {
+        "label": "Grace Hopper — MacTutor",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hopper/"
+      }
+    ],
+    "cifra": "120 años"
+  },
+  {
+    "inicio": 405.6,
+    "tipo": "cierre",
+    "titular": "Cierre de miércoles",
+    "fuente": "",
+    "urls": []
+  }
+]

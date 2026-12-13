@@ -1,0 +1,83 @@
+[
+  {
+    "inicio": 6.7,
+    "tipo": "apertura",
+    "titular": "Flash Tech, lunes 30 de noviembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 29.6,
+    "tipo": "noticia",
+    "titular": "Nace el grupo CIRG de criptógrafos",
+    "fuente": "CyberScoop, CoinDesk y sitio oficial del grupo",
+    "urls": [],
+    "cifra": "21 criptógrafos"
+  },
+  {
+    "inicio": 76.8,
+    "tipo": "vulnerabilidades",
+    "titular": "Falla crítica en TLS de Erlang/OTP",
+    "fuente": "Aviso oficial de Erlang en GitHub y The Hacker News",
+    "urls": [],
+    "cifra": "CVSS 9,1"
+  },
+  {
+    "inicio": 129.8,
+    "tipo": "noticia",
+    "titular": "AWS Quick Docs, Sheets y Slides",
+    "fuente": "Blog de Amazon y GeekWire",
+    "urls": []
+  },
+  {
+    "inicio": 181.8,
+    "tipo": "noticia",
+    "titular": "Google aclara la suspensión de cuentas",
+    "fuente": "9to5Google y The Verge",
+    "urls": []
+  },
+  {
+    "inicio": 228.2,
+    "tipo": "noticia",
+    "titular": "Rocket cierra el 31 de diciembre",
+    "fuente": "TechCrunch",
+    "urls": []
+  },
+  {
+    "inicio": 267.0,
+    "tipo": "noticia",
+    "titular": "UBTech presenta el humanoide Walker S3",
+    "fuente": "TechNode y Tech Times",
+    "urls": [],
+    "cifra": "8 horas de batería"
+  },
+  {
+    "inicio": 305.4,
+    "tipo": "noticia",
+    "titular": "Jensen Huang declara en el Congreso",
+    "fuente": "CNBC y sitio oficial del Senado",
+    "urls": []
+  },
+  {
+    "inicio": 341.4,
+    "tipo": "chismecito",
+    "titular": "Musk y el rumor sobre RSA",
+    "fuente": "Posts originales de Elon Musk y de Weis en X",
+    "urls": []
+  },
+  {
+    "inicio": 380.9,
+    "tipo": "efemeride",
+    "titular": "ChatGPT cumple cuatro años",
+    "fuente": "Wikipedia",
+    "urls": [],
+    "cifra": "4 años"
+  },
+  {
+    "inicio": 399.9,
+    "tipo": "cierre",
+    "titular": "Cierre de lunes",
+    "fuente": "",
+    "urls": []
+  }
+]

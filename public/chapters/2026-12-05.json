@@ -1,0 +1,60 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.7,
+      "title": "Flash Tech, sábado 5 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 32.7,
+      "title": "Qwen4 35B-A3B, de Alibaba",
+      "toc": true
+    },
+    {
+      "startTime": 78.6,
+      "title": "Anthropic responde a OpenAI",
+      "toc": true
+    },
+    {
+      "startTime": 129.3,
+      "title": "TypeScript 7.1 Release Candidate",
+      "toc": true
+    },
+    {
+      "startTime": 163.9,
+      "title": "GitHub: tokens que vencen y cobertura",
+      "toc": true
+    },
+    {
+      "startTime": 199.8,
+      "title": "Grok Bot suma Apple Health",
+      "toc": true
+    },
+    {
+      "startTime": 226.5,
+      "title": "Falla en Azure API Management",
+      "toc": true
+    },
+    {
+      "startTime": 273.5,
+      "title": "Intrusiones atribuidas a China",
+      "toc": true
+    },
+    {
+      "startTime": 306.2,
+      "title": "Nvidia retrasa informe a la SEC",
+      "toc": true
+    },
+    {
+      "startTime": 333.2,
+      "title": "Nace Arthur Samuel",
+      "toc": true
+    },
+    {
+      "startTime": 353.9,
+      "title": "Cierre de sábado",
+      "toc": true
+    }
+  ]
+}

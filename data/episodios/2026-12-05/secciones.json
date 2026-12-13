@@ -1,0 +1,83 @@
+[
+  {
+    "inicio": 6.7,
+    "tipo": "apertura",
+    "titular": "Flash Tech, sábado 5 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 32.7,
+    "tipo": "noticia",
+    "titular": "Qwen4 35B-A3B, de Alibaba",
+    "fuente": "Blog oficial de Hugging Face",
+    "urls": []
+  },
+  {
+    "inicio": 78.6,
+    "tipo": "noticia",
+    "titular": "Anthropic responde a OpenAI",
+    "fuente": "Blog de investigación de Anthropic",
+    "urls": []
+  },
+  {
+    "inicio": 129.3,
+    "tipo": "noticia",
+    "titular": "TypeScript 7.1 Release Candidate",
+    "fuente": "Blog oficial de TypeScript",
+    "urls": []
+  },
+  {
+    "inicio": 163.9,
+    "tipo": "noticia",
+    "titular": "GitHub: tokens que vencen y cobertura",
+    "fuente": "Changelog oficial de GitHub",
+    "urls": [],
+    "cifra": "tokens de 8 horas"
+  },
+  {
+    "inicio": 199.8,
+    "tipo": "noticia",
+    "titular": "Grok Bot suma Apple Health",
+    "fuente": "Lee Robinson en X y 9to5Mac",
+    "urls": []
+  },
+  {
+    "inicio": 226.5,
+    "tipo": "vulnerabilidades",
+    "titular": "Falla en Azure API Management",
+    "fuente": "CISA y guía de seguridad de Microsoft",
+    "urls": [],
+    "cifra": "CVSS 9,8"
+  },
+  {
+    "inicio": 273.5,
+    "tipo": "noticia",
+    "titular": "Intrusiones atribuidas a China",
+    "fuente": "The New York Times, vía The Verge",
+    "urls": []
+  },
+  {
+    "inicio": 306.2,
+    "tipo": "noticia",
+    "titular": "Nvidia retrasa informe a la SEC",
+    "fuente": "CNBC",
+    "urls": [],
+    "cifra": "acciones -8%"
+  },
+  {
+    "inicio": 333.2,
+    "tipo": "efemeride",
+    "titular": "Nace Arthur Samuel",
+    "fuente": "Wikipedia",
+    "urls": [],
+    "cifra": "125 años"
+  },
+  {
+    "inicio": 353.9,
+    "tipo": "cierre",
+    "titular": "Cierre de sábado",
+    "fuente": "",
+    "urls": []
+  }
+]

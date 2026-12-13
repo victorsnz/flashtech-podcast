@@ -1,0 +1,79 @@
+[
+  {
+    "inicio": 6.7,
+    "tipo": "apertura",
+    "titular": "Flash Tech, viernes 27 de noviembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 27.8,
+    "tipo": "noticia",
+    "titular": "Hackeo a Cloud One de EE.UU.",
+    "fuente": "Reuters",
+    "urls": [],
+    "cifra": "más de 200 bases"
+  },
+  {
+    "inicio": 68.9,
+    "tipo": "noticia",
+    "titular": "Error de facturación en GPT-6.2",
+    "fuente": "BleepingComputer, con el post original de Tibo Sottiaux en X",
+    "urls": [],
+    "cifra": "40% más rápido con Astra"
+  },
+  {
+    "inicio": 109.7,
+    "tipo": "noticia",
+    "titular": "Campaña PolinRider en GitHub",
+    "fuente": "The Hacker News",
+    "urls": [],
+    "cifra": "más de 7.600 repositorios"
+  },
+  {
+    "inicio": 160.6,
+    "tipo": "noticia",
+    "titular": "Robbyant libera LingBot Map y Navi",
+    "fuente": "Comunicado oficial de Robbyant en Business Wire",
+    "urls": [],
+    "cifra": "85% menos desvío"
+  },
+  {
+    "inicio": 202.8,
+    "tipo": "noticia",
+    "titular": "Ming Image 0.2 Design, de inclusionAI",
+    "fuente": "GPUJournal, con el repositorio oficial en Hugging Face",
+    "urls": [],
+    "cifra": "GPU de 80 GB"
+  },
+  {
+    "inicio": 242.7,
+    "tipo": "vulnerabilidades",
+    "titular": "Falla crítica en Cisco Expressway",
+    "fuente": "Aviso oficial de Cisco y alerta de la agencia de ciberseguridad de Singapur",
+    "urls": [],
+    "cifra": "CVSS 9,8"
+  },
+  {
+    "inicio": 288.0,
+    "tipo": "chismecito",
+    "titular": "Rumores de factorización y RSA",
+    "fuente": "Comentarios del blog de Scott Aaronson",
+    "urls": []
+  },
+  {
+    "inicio": 335.0,
+    "tipo": "efemeride",
+    "titular": "Muere Ada Lovelace",
+    "fuente": "",
+    "urls": [],
+    "cifra": "174 años"
+  },
+  {
+    "inicio": 355.8,
+    "tipo": "cierre",
+    "titular": "Cierre de viernes",
+    "fuente": "",
+    "urls": []
+  }
+]

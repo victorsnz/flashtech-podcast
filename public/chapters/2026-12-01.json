@@ -1,0 +1,55 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.6,
+      "title": "Flash Tech, martes 1 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 35.1,
+      "title": "Cursor ahora se llama Grok Build",
+      "toc": true
+    },
+    {
+      "startTime": 93.8,
+      "title": "AWS presenta el nuevo Amplify",
+      "toc": true
+    },
+    {
+      "startTime": 135.3,
+      "title": "China limita robots con patas",
+      "toc": true
+    },
+    {
+      "startTime": 176.4,
+      "title": "Falla crítica en WP Rocket",
+      "toc": true
+    },
+    {
+      "startTime": 219.2,
+      "title": "Sunrise Robotics levanta 40 millones",
+      "toc": true
+    },
+    {
+      "startTime": 251.7,
+      "title": "Samsung llevaría su humanoide a CES",
+      "toc": true
+    },
+    {
+      "startTime": 283.4,
+      "title": "Geohot: la IA ya lo supera",
+      "toc": true
+    },
+    {
+      "startTime": 318.7,
+      "title": "Federico Faggin cumple 85 años",
+      "toc": true
+    },
+    {
+      "startTime": 339.1,
+      "title": "Cierre de martes",
+      "toc": true
+    }
+  ]
+}

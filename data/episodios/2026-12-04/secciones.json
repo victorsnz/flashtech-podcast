@@ -1,0 +1,91 @@
+[
+  {
+    "inicio": 6.9,
+    "tipo": "apertura",
+    "titular": "Flash Tech, viernes 4 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 32.6,
+    "tipo": "noticia",
+    "titular": "Ingresos de OpenAI quedan cortos",
+    "fuente": "CNBC, citando al Wall Street Journal",
+    "urls": [],
+    "cifra": "US$ 50.000 millones anualizados"
+  },
+  {
+    "inicio": 82.3,
+    "tipo": "noticia",
+    "titular": "MiniMax presenta M4",
+    "fuente": "Blog oficial de MiniMax y VentureBeat",
+    "urls": [],
+    "cifra": "2,74 billones de parámetros"
+  },
+  {
+    "inicio": 132.0,
+    "tipo": "noticia",
+    "titular": "Codex CLI 0.174",
+    "fuente": "Notas oficiales de la versión en GitHub",
+    "urls": []
+  },
+  {
+    "inicio": 169.3,
+    "tipo": "noticia",
+    "titular": "Dos novedades de GitHub Copilot",
+    "fuente": "Changelog oficial de GitHub",
+    "urls": []
+  },
+  {
+    "inicio": 207.3,
+    "tipo": "noticia",
+    "titular": "Provider de Terraform para Claude",
+    "fuente": "Notas de lanzamiento oficiales de Claude Platform",
+    "urls": []
+  },
+  {
+    "inicio": 238.1,
+    "tipo": "noticia",
+    "titular": "TanStack Oracles, testing por leyes",
+    "fuente": "Blog oficial de TanStack",
+    "urls": []
+  },
+  {
+    "inicio": 274.1,
+    "tipo": "vulnerabilidades",
+    "titular": "Falla crítica en Netfilter",
+    "fuente": "Registro oficial del CVE, aviso de Ubuntu y BleepingComputer",
+    "urls": [],
+    "cifra": "casi 21 años"
+  },
+  {
+    "inicio": 326.5,
+    "tipo": "noticia",
+    "titular": "MAI Transcribe 2.5, de Microsoft",
+    "fuente": "Blog de Microsoft AI",
+    "urls": [],
+    "cifra": "65 idiomas"
+  },
+  {
+    "inicio": 356.8,
+    "tipo": "chismecito",
+    "titular": "Linus Torvalds responde sobre Landlock",
+    "fuente": "Mensaje original en la lista del kernel",
+    "urls": []
+  },
+  {
+    "inicio": 391.5,
+    "tipo": "efemeride",
+    "titular": "Nace Eric S. Raymond",
+    "fuente": "Wikipedia",
+    "urls": [],
+    "cifra": "69 años"
+  },
+  {
+    "inicio": 410.2,
+    "tipo": "cierre",
+    "titular": "Cierre de viernes",
+    "fuente": "",
+    "urls": []
+  }
+]

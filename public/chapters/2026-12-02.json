@@ -1,0 +1,50 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.7,
+      "title": "Flash Tech, miércoles 2 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 31.8,
+      "title": "Amazon Ergo, modelo propio de AWS",
+      "toc": true
+    },
+    {
+      "startTime": 83.7,
+      "title": "Falla en Docker Sandboxes",
+      "toc": true
+    },
+    {
+      "startTime": 142.6,
+      "title": "Laravel Rust, primera beta",
+      "toc": true
+    },
+    {
+      "startTime": 187.3,
+      "title": "CellGemma, de Google DeepMind",
+      "toc": true
+    },
+    {
+      "startTime": 234.0,
+      "title": "Pro-1, el robot de Proception",
+      "toc": true
+    },
+    {
+      "startTime": 277.1,
+      "title": "El truco de Notch con Claude",
+      "toc": true
+    },
+    {
+      "startTime": 308.7,
+      "title": "Primera reacción nuclear en cadena",
+      "toc": true
+    },
+    {
+      "startTime": 331.7,
+      "title": "Cierre de miércoles",
+      "toc": true
+    }
+  ]
+}

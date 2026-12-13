@@ -1,0 +1,63 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.4,
+      "title": "Flash Tech, martes 8 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 38.6,
+      "title": "Interoperable Context working group",
+      "toc": true,
+      "url": "https://interoperable-context.org/en/letter"
+    },
+    {
+      "startTime": 106.2,
+      "title": "OpenAI Capture para Codex",
+      "toc": true,
+      "url": "https://x.com/OpenAIDevs/status/2130036423755780118"
+    },
+    {
+      "startTime": 156.5,
+      "title": "Cognition lanza Devin Red Teaming",
+      "toc": true,
+      "url": "https://devin.ai/blog/red-teaming"
+    },
+    {
+      "startTime": 208.0,
+      "title": "Cohere Transcribe 2 y Nano",
+      "toc": true,
+      "url": "https://docs.cohere.com/changelog/transcribe-2"
+    },
+    {
+      "startTime": 257.0,
+      "title": "Ataque a la CI de HashiCorp",
+      "toc": true,
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
+    },
+    {
+      "startTime": 306.4,
+      "title": "TeamViewer: falla con CVSS 10",
+      "toc": true,
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+    },
+    {
+      "startTime": 353.6,
+      "title": "GPT-6.3 en Codex, sin comentarios",
+      "toc": true,
+      "url": "https://x.com/rezoundous/status/2130191394883219829"
+    },
+    {
+      "startTime": 394.6,
+      "title": "Muere George Boole",
+      "toc": true,
+      "url": "https://en.wikipedia.org/wiki/George_Boole"
+    },
+    {
+      "startTime": 416.9,
+      "title": "Cierre de martes",
+      "toc": true
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "inicio": 6.7,
+    "tipo": "apertura",
+    "titular": "Flash Tech, sábado 28 de noviembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 29.3,
+    "tipo": "noticia",
+    "titular": "OpenAI contrademanda a Apple",
+    "fuente": "BBC, con información de Reuters",
+    "urls": []
+  },
+  {
+    "inicio": 75.9,
+    "tipo": "noticia",
+    "titular": "XPENG muestra 8 robots IRON",
+    "fuente": "Gasgoo",
+    "urls": [],
+    "cifra": "76 grados de libertad"
+  },
+  {
+    "inicio": 114.8,
+    "tipo": "noticia",
+    "titular": "Unitree presenta Embodied Avatar 3.0",
+    "fuente": "Post oficial de Unitree Robotics en X",
+    "urls": [],
+    "cifra": "80 ms de latencia"
+  },
+  {
+    "inicio": 160.7,
+    "tipo": "noticia",
+    "titular": "Codex baja 80% menos datos",
+    "fuente": "Post de Charlie Marsh en X",
+    "urls": [],
+    "cifra": "80% menos datos"
+  },
+  {
+    "inicio": 202.2,
+    "tipo": "noticia",
+    "titular": "Liquid AI lanza d1.3 ultra",
+    "fuente": "TokenPost",
+    "urls": [],
+    "cifra": "76,4 puntos"
+  },
+  {
+    "inicio": 243.6,
+    "tipo": "vulnerabilidades",
+    "titular": "Drupal core bajo ataque",
+    "fuente": "Aviso oficial de Drupal, catálogo de CISA, aviso de GeoServer y BleepingComputer",
+    "urls": []
+  },
+  {
+    "inicio": 307.2,
+    "tipo": "chismecito",
+    "titular": "Musk y el buscador de X",
+    "fuente": "Posts de Elon Musk en X",
+    "urls": []
+  },
+  {
+    "inicio": 342.3,
+    "tipo": "efemeride",
+    "titular": "Mariner 4 viaja a Marte",
+    "fuente": "",
+    "urls": [],
+    "cifra": "62 años"
+  },
+  {
+    "inicio": 372.2,
+    "tipo": "cierre",
+    "titular": "Cierre de sábado",
+    "fuente": "",
+    "urls": []
+  }
+]

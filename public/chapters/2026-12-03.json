@@ -1,0 +1,60 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 7.1,
+      "title": "Flash Tech, jueves 3 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 35.8,
+      "title": "NSA: acelerar criptografía poscuántica",
+      "toc": true
+    },
+    {
+      "startTime": 103.6,
+      "title": "OpenAI sigue en Grok Build",
+      "toc": true
+    },
+    {
+      "startTime": 154.6,
+      "title": "Gemini 4 Live y Live Translate",
+      "toc": true
+    },
+    {
+      "startTime": 193.8,
+      "title": "Chrome 158 corrige 229 fallas",
+      "toc": true
+    },
+    {
+      "startTime": 235.8,
+      "title": "Perplexity frena a un agente atacante",
+      "toc": true
+    },
+    {
+      "startTime": 282.5,
+      "title": "Visual Studio Code 1.149",
+      "toc": true
+    },
+    {
+      "startTime": 319.1,
+      "title": "Stretch supera 50 millones de cajas",
+      "toc": true
+    },
+    {
+      "startTime": 349.4,
+      "title": "SpaceX y la declaración sobre cifrado",
+      "toc": true
+    },
+    {
+      "startTime": 383.4,
+      "title": "Se envía el primer SMS",
+      "toc": true
+    },
+    {
+      "startTime": 407.7,
+      "title": "Cierre de jueves",
+      "toc": true
+    }
+  ]
+}

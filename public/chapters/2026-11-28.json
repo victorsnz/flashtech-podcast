@@ -1,0 +1,55 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.7,
+      "title": "Flash Tech, sábado 28 de noviembre",
+      "toc": true
+    },
+    {
+      "startTime": 29.3,
+      "title": "OpenAI contrademanda a Apple",
+      "toc": true
+    },
+    {
+      "startTime": 75.9,
+      "title": "XPENG muestra 8 robots IRON",
+      "toc": true
+    },
+    {
+      "startTime": 114.8,
+      "title": "Unitree presenta Embodied Avatar 3.0",
+      "toc": true
+    },
+    {
+      "startTime": 160.7,
+      "title": "Codex baja 80% menos datos",
+      "toc": true
+    },
+    {
+      "startTime": 202.2,
+      "title": "Liquid AI lanza d1.3 ultra",
+      "toc": true
+    },
+    {
+      "startTime": 243.6,
+      "title": "Drupal core bajo ataque",
+      "toc": true
+    },
+    {
+      "startTime": 307.2,
+      "title": "Musk y el buscador de X",
+      "toc": true
+    },
+    {
+      "startTime": 342.3,
+      "title": "Mariner 4 viaja a Marte",
+      "toc": true
+    },
+    {
+      "startTime": 372.2,
+      "title": "Cierre de sábado",
+      "toc": true
+    }
+  ]
+}

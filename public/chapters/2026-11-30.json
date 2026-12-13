@@ -1,0 +1,60 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.7,
+      "title": "Flash Tech, lunes 30 de noviembre",
+      "toc": true
+    },
+    {
+      "startTime": 29.6,
+      "title": "Nace el grupo CIRG de criptógrafos",
+      "toc": true
+    },
+    {
+      "startTime": 76.8,
+      "title": "Falla crítica en TLS de Erlang/OTP",
+      "toc": true
+    },
+    {
+      "startTime": 129.8,
+      "title": "AWS Quick Docs, Sheets y Slides",
+      "toc": true
+    },
+    {
+      "startTime": 181.8,
+      "title": "Google aclara la suspensión de cuentas",
+      "toc": true
+    },
+    {
+      "startTime": 228.2,
+      "title": "Rocket cierra el 31 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 267.0,
+      "title": "UBTech presenta el humanoide Walker S3",
+      "toc": true
+    },
+    {
+      "startTime": 305.4,
+      "title": "Jensen Huang declara en el Congreso",
+      "toc": true
+    },
+    {
+      "startTime": 341.4,
+      "title": "Musk y el rumor sobre RSA",
+      "toc": true
+    },
+    {
+      "startTime": 380.9,
+      "title": "ChatGPT cumple cuatro años",
+      "toc": true
+    },
+    {
+      "startTime": 399.9,
+      "title": "Cierre de lunes",
+      "toc": true
+    }
+  ]
+}

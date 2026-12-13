@@ -1,0 +1,68 @@
+[
+  {
+    "inicio": 6.5,
+    "tipo": "apertura",
+    "titular": "Flash Tech, domingo 6 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 35.3,
+    "tipo": "noticia",
+    "titular": "OpenAI y Anthropic sobre criptografía",
+    "fuente": "Declaración en los blogs oficiales de OpenAI y de Anthropic",
+    "urls": []
+  },
+  {
+    "inicio": 97.7,
+    "tipo": "noticia",
+    "titular": "Copias de Gemini desde China",
+    "fuente": "The Information, vía The Decoder",
+    "urls": []
+  },
+  {
+    "inicio": 143.7,
+    "tipo": "noticia",
+    "titular": "DeepMind publica Formal Papers",
+    "fuente": "Repositorio oficial de Google DeepMind en GitHub",
+    "urls": [],
+    "cifra": "casi 28.000 papers"
+  },
+  {
+    "inicio": 191.9,
+    "tipo": "noticia",
+    "titular": "Musk busca alquilar cómputo",
+    "fuente": "Post de Elon Musk en X y Tesla North",
+    "urls": [],
+    "cifra": "US$ 51.300 millones"
+  },
+  {
+    "inicio": 235.1,
+    "tipo": "vulnerabilidades",
+    "titular": "El FBI alerta sobre Artex",
+    "fuente": "Aviso del FBI en su sitio IC3",
+    "urls": []
+  },
+  {
+    "inicio": 293.1,
+    "tipo": "chismecito",
+    "titular": "Jaan Tallinn y los gobiernos",
+    "fuente": "BBC y posts originales en X",
+    "urls": []
+  },
+  {
+    "inicio": 352.8,
+    "tipo": "efemeride",
+    "titular": "Google presenta Gemini 1.0",
+    "fuente": "Blog oficial de Google",
+    "urls": [],
+    "cifra": "3 años"
+  },
+  {
+    "inicio": 374.9,
+    "tipo": "cierre",
+    "titular": "Cierre de domingo",
+    "fuente": "",
+    "urls": []
+  }
+]

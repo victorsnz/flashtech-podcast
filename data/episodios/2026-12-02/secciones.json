@@ -1,0 +1,67 @@
+[
+  {
+    "inicio": 6.7,
+    "tipo": "apertura",
+    "titular": "Flash Tech, miércoles 2 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 31.8,
+    "tipo": "noticia",
+    "titular": "Amazon Ergo, modelo propio de AWS",
+    "fuente": "Resumen oficial de Amazon, en About Amazon",
+    "urls": []
+  },
+  {
+    "inicio": 83.7,
+    "tipo": "vulnerabilidades",
+    "titular": "Falla en Docker Sandboxes",
+    "fuente": "Aviso de seguridad de Docker, Endor Labs y BleepingComputer",
+    "urls": []
+  },
+  {
+    "inicio": 142.6,
+    "tipo": "noticia",
+    "titular": "Laravel Rust, primera beta",
+    "fuente": "Blog oficial de Laravel",
+    "urls": []
+  },
+  {
+    "inicio": 187.3,
+    "tipo": "noticia",
+    "titular": "CellGemma, de Google DeepMind",
+    "fuente": "Blog oficial de Google",
+    "urls": []
+  },
+  {
+    "inicio": 234.0,
+    "tipo": "noticia",
+    "titular": "Pro-1, el robot de Proception",
+    "fuente": "The Robot Report",
+    "urls": [],
+    "cifra": "US$ 65.000"
+  },
+  {
+    "inicio": 277.1,
+    "tipo": "chismecito",
+    "titular": "El truco de Notch con Claude",
+    "fuente": "Posteo de Notch en X",
+    "urls": []
+  },
+  {
+    "inicio": 308.7,
+    "tipo": "efemeride",
+    "titular": "Primera reacción nuclear en cadena",
+    "fuente": "Wikipedia",
+    "urls": [],
+    "cifra": "84 años"
+  },
+  {
+    "inicio": 331.7,
+    "tipo": "cierre",
+    "titular": "Cierre de miércoles",
+    "fuente": "",
+    "urls": []
+  }
+]

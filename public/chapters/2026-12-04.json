@@ -1,0 +1,65 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.9,
+      "title": "Flash Tech, viernes 4 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 32.6,
+      "title": "Ingresos de OpenAI quedan cortos",
+      "toc": true
+    },
+    {
+      "startTime": 82.3,
+      "title": "MiniMax presenta M4",
+      "toc": true
+    },
+    {
+      "startTime": 132.0,
+      "title": "Codex CLI 0.174",
+      "toc": true
+    },
+    {
+      "startTime": 169.3,
+      "title": "Dos novedades de GitHub Copilot",
+      "toc": true
+    },
+    {
+      "startTime": 207.3,
+      "title": "Provider de Terraform para Claude",
+      "toc": true
+    },
+    {
+      "startTime": 238.1,
+      "title": "TanStack Oracles, testing por leyes",
+      "toc": true
+    },
+    {
+      "startTime": 274.1,
+      "title": "Falla crítica en Netfilter",
+      "toc": true
+    },
+    {
+      "startTime": 326.5,
+      "title": "MAI Transcribe 2.5, de Microsoft",
+      "toc": true
+    },
+    {
+      "startTime": 356.8,
+      "title": "Linus Torvalds responde sobre Landlock",
+      "toc": true
+    },
+    {
+      "startTime": 391.5,
+      "title": "Nace Eric S. Raymond",
+      "toc": true
+    },
+    {
+      "startTime": 410.2,
+      "title": "Cierre de viernes",
+      "toc": true
+    }
+  ]
+}

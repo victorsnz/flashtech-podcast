@@ -1,0 +1,60 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.6,
+      "title": "Flash Tech, lunes 7 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 33.8,
+      "title": "NSA evalúa limitar cripto con IA",
+      "toc": true
+    },
+    {
+      "startTime": 85.5,
+      "title": "Apple: App Store para agentes",
+      "toc": true
+    },
+    {
+      "startTime": 120.7,
+      "title": "Meta Muse llega a Europa",
+      "toc": true
+    },
+    {
+      "startTime": 145.6,
+      "title": "Nadella y las dos fronteras",
+      "toc": true
+    },
+    {
+      "startTime": 187.7,
+      "title": "Freehand, de Microsoft Research",
+      "toc": true
+    },
+    {
+      "startTime": 241.0,
+      "title": "Falla de Exchange ya explotada",
+      "toc": true
+    },
+    {
+      "startTime": 289.1,
+      "title": "Prueba matemática anónima en Lean",
+      "toc": true
+    },
+    {
+      "startTime": 333.2,
+      "title": "Dario Amodei y la pausa global",
+      "toc": true
+    },
+    {
+      "startTime": 382.0,
+      "title": "Galileo entra en Júpiter",
+      "toc": true
+    },
+    {
+      "startTime": 406.1,
+      "title": "Cierre de lunes",
+      "toc": true
+    }
+  ]
+}
