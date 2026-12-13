@@ -37,6 +37,7 @@ from episode_meta import (  # noqa: E402
 )
 from site_html import (  # noqa: E402
     build_archive_page,
+    build_como_se_hace_page,
     build_episode_page,
     build_home,
 )
@@ -69,6 +70,7 @@ INDEX_FILE = SITE_DIR / "index.html"
 CHAPTERS_DIR = SITE_DIR / "chapters"
 TRANSCRIPTS_DIR = SITE_DIR / "transcripts"
 EPISODIOS_SITE_DIR = SITE_DIR / "episodios"
+COMO_SE_HACE_DIR = SITE_DIR / "como-se-hace"
 DEFAULT_SRC = Path("/workspace/flash-tech")
 
 MESES = [
@@ -286,9 +288,14 @@ def build_feed(episodios: list[dict], now: str) -> str:
 
 def write_site(enriched: list[dict]) -> None:
     EPISODIOS_SITE_DIR.mkdir(parents=True, exist_ok=True)
+    COMO_SE_HACE_DIR.mkdir(parents=True, exist_ok=True)
     latest_fecha = max(e["fecha"] for e in enriched) if enriched else None
 
     INDEX_FILE.write_text(build_home(enriched, base_url=BASE_URL), encoding="utf-8")
+    (COMO_SE_HACE_DIR / "index.html").write_text(
+        build_como_se_hace_page(base_url=BASE_URL),
+        encoding="utf-8",
+    )
 
     keep_dirs: set[str] = set()
     for ep in enriched:
@@ -325,8 +332,9 @@ def write_outputs(data: dict) -> None:
     FEED_FILE.write_text(build_feed(data["episodios"], now), encoding="utf-8")
     write_site(enriched)
     print(
-        f"Escritos {FEED_FILE}, {INDEX_FILE}, capítulos/transcripciones y "
-        f"páginas de episodio ({len(data['episodios'])} episodios)."
+        f"Escritos {FEED_FILE}, {INDEX_FILE}, /como-se-hace/, "
+        f"capítulos/transcripciones y páginas de episodio "
+        f"({len(data['episodios'])} episodios)."
     )
 
 
@@ -556,6 +564,27 @@ def validate() -> int:
             errors.append("index.html no incluye a Ada")
         if "assets/logo.png" not in idx:
             errors.append("index.html no incluye el logo")
+        if 'href="index.html"' in idx or "index.html#como-se-hace" in idx:
+            errors.append("index.html todavía enlaza a index.html (rompe en Cloudflare)")
+        if 'href="/como-se-hace/"' not in idx:
+            errors.append("index.html no enlaza a /como-se-hace/")
+        if "Linus" not in idx:
+            errors.append("index.html no menciona a Linus en Sobre Flash Tech")
+
+    como = COMO_SE_HACE_DIR / "index.html"
+    if not como.is_file():
+        errors.append("Falta /como-se-hace/index.html")
+    else:
+        como_html = como.read_text(encoding="utf-8")
+        if 'id="suscribirse"' not in como_html:
+            errors.append("/como-se-hace/ no tiene #suscribirse")
+        if 'aria-current="page"' not in como_html or 'href="/como-se-hace/"' not in como_html:
+            errors.append("/como-se-hace/ no marca Cómo se hace como página actual")
+        for name in ("Victor Sanchez", "Ada", "Andy", "Walt", "Linus"):
+            if name not in como_html:
+                errors.append(f"/como-se-hace/ no menciona a {name}")
+        if "index.html#como-se-hace" in como_html or 'href="index.html"' in como_html:
+            errors.append("/como-se-hace/ todavía enlaza a index.html")
 
     for ep in data["episodios"]:
         page = EPISODIOS_SITE_DIR / ep["fecha"] / "index.html"
@@ -565,6 +594,10 @@ def validate() -> int:
     if len(data["episodios"]) > 6:
         if not (EPISODIOS_SITE_DIR / "index.html").is_file():
             errors.append("Falta /episodios/index.html del archivo completo")
+        else:
+            arch = (EPISODIOS_SITE_DIR / "index.html").read_text(encoding="utf-8")
+            if "index.html#como-se-hace" in arch or 'href="../index.html"' in arch:
+                errors.append("/episodios/ todavía enlaza a index.html en la navegación")
 
     for asset in (
         SITE_DIR / "assets" / "logo.png",

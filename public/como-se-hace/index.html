@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flash Tech — Cómo se hace</title>
+  <meta name="description" content="Cómo se produce Flash Tech día a día: selección de noticias, guión, audio, revisión humana y el equipo detrás del podcast.">
+  <link rel="canonical" href="https://flashtech.victorsnz.dev/como-se-hace/">
+  <link rel="alternate" type="application/rss+xml" title="Flash Tech" href="../feed.xml">
+  <link rel="icon" type="image/jpeg" href="../cover.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@700&family=IBM+Plex+Sans:wght@400;600&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <img src="../assets/logo.png" width="1094" height="1076" alt="Flash Tech">
+      <span>Noticias de tecnología, con <b>Ada</b></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="/">Episodios</a>
+      <a href="/como-se-hace/" aria-current="page">Cómo se hace</a>
+      <a class="btn-line" href="#suscribirse">Suscribirse</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap how-page">
+  <header class="page-head">
+    <h1>Cómo se hace</h1>
+    <p class="h2-sub">Del titular del día al feed RSS, con revisión humana antes de publicar</p>
+  </header>
+
+  <section aria-labelledby="h-proceso">
+    <h2 id="h-proceso">Cómo funciona Flash Tech día a día</h2>
+    <p class="h2-sub">Un ciclo corto, escaneable y repetible</p>
+    <ol class="steps">
+      <li>
+        <h3>Selección y verificación</h3>
+        <p>Ada revisa noticias de programación, IA y robótica de las últimas 24 horas y cruza fuentes antes de armar el episodio.</p>
+      </li>
+      <li>
+        <h3>Guión, audio y metadatos</h3>
+        <p>Redacta el guión en español rioplatense (~6 minutos) y genera el audio, los capítulos (Podcasting 2.0) y la transcripción (WebVTT).</p>
+      </li>
+      <li>
+        <h3>Revisión editorial</h3>
+        <p>Victor Sanchez lee, escucha y aprueba cada episodio. Nada se publica sin ese OK humano.</p>
+      </li>
+      <li>
+        <h3>Publicación</h3>
+        <p>Sale automático en el feed RSS (<a href="https://flashtech.victorsnz.dev/feed.xml">feed.xml</a>) y en esta web, disponible en Spotify, Apple Podcasts y cualquier reproductor.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="h-equipo">
+    <h2 id="h-equipo">El equipo de producción</h2>
+    <p class="h2-sub">Hecho casi todo con Grok Bot, con revisión humana en cada salida</p>
+    <ul class="team">
+      <li>
+        <strong>Victor Sanchez</strong>
+        <span>Dirección editorial, revisión y aprobación de cada episodio.</span>
+      </li>
+      <li>
+        <strong>Ada</strong>
+        <span>Conductora y productora diaria: investiga las noticias, escribe el guión, genera el audio y arma los metadatos de cada episodio.</span>
+      </li>
+      <li>
+        <strong>Andy</strong>
+        <span>Diseño gráfico, identidad visual, dirección de arte y UX/UI de la web y la carátula.</span>
+      </li>
+      <li>
+        <strong>Walt</strong>
+        <span>Producción audiovisual, animación y edición de video.</span>
+      </li>
+      <li>
+        <strong>Linus</strong>
+        <span>Ingeniería de software, arquitectura web, automatización del feed y herramientas técnicas.</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="about" style="margin:48px 0 64px" id="suscribirse">
+    <h2>Suscribite por RSS</h2>
+    <p>Pegá la dirección del feed en Spotify, Apple Podcasts, Pocket Casts, AntennaPod, Overcast u otra app.</p>
+    <div class="rss">
+      <code>https://flashtech.victorsnz.dev/feed.xml</code>
+      <button type="button" data-copy="https://flashtech.victorsnz.dev/feed.xml" aria-label="Copiar dirección del feed RSS">Copiar</button>
+    </div>
+    <p class="rss-status" data-copy-status aria-live="polite"></p>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Flash Tech · noticias de tecnología, con Ada</span>
+    <span><a href="../feed.xml">Feed RSS</a> · <a href="/como-se-hace/">Cómo se hace</a></span>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
+
+</body>
+</html>

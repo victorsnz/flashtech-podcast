@@ -21,6 +21,14 @@ export default {
       return withHtmlType(assetResponse);
     }
 
+    // /como-se-hace y /como-se-hace/ → .../index.html
+    if (path === "/como-se-hace" || path === "/como-se-hace/") {
+      const target = new URL(request.url);
+      target.pathname = "/como-se-hace/index.html";
+      const assetResponse = await env.ASSETS.fetch(new Request(target, request));
+      return withHtmlType(assetResponse);
+    }
+
     const assetResponse = await env.ASSETS.fetch(request);
     const headers = new Headers(assetResponse.headers);
 
