@@ -2,7 +2,8 @@
 <rss version="2.0"
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
      xmlns:atom="http://www.w3.org/2005/Atom"
-     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>Flash Tech</title>
     <link>https://flashtech.victorsnz.dev</link>
@@ -10,7 +11,7 @@
     <copyright>© 2026 Victor Sanchez</copyright>
     <description>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</description>
     <generator>actualizar_feed.py (Flash Tech)</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 17:09:19 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:00:14 -0300</lastBuildDate>
     <atom:link href="https://flashtech.victorsnz.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Victor Sanchez</itunes:author>
     <itunes:subtitle>Noticias diarias de tecnología, con Ada</itunes:subtitle>
@@ -30,7 +31,7 @@
     </image>
     <item>
       <title>Flash Tech — sábado 12 de diciembre de 2026</title>
-      <link>https://flashtech.victorsnz.dev/#2026-12-12</link>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-12/</link>
       <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-12:episodio</guid>
       <pubDate>Sat, 12 Dec 2026 08:53:55 -0300</pubDate>
       <description>OpenAI lanza GPT-6.3 Astra con audio y video nativos y un modo persistente, Thinking Machines libera Inkling 2 Mini Base, novedades de Gemini para devs, ACE Music v1 Flash open source, HashiCorp con HCP Terraform suspendido y una falla crítica explotada en Vite. Cierra con Musk y los tokens de los agentes, y los 125 años de la primera señal de radio transatlántica de Marconi.</description>
@@ -42,10 +43,12 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-12.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-12.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
       <title>Flash Tech — viernes 11 de diciembre de 2026</title>
-      <link>https://flashtech.victorsnz.dev/#2026-12-11</link>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-11/</link>
       <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-11:episodio</guid>
       <pubDate>Fri, 11 Dec 2026 10:25:48 -0300</pubDate>
       <description>Claude Duet sale de la preview, Anthropic actualiza su Risk Report con más cautela, Microsoft presenta MAI Code 2.1, Google lanza Gemini Transcribe y Grok Bot llega al Apple Watch. En programación, programmatic tool calling en Copilot y Godot 4.8; en seguridad, el parche de emergencia para una falla de IIS que ya se explota. Más el chismecito de Amodei en 60 Minutes y una efeméride nerd: la Mars Climate Orbiter.</description>
@@ -57,10 +60,12 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-11.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-11.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
       <title>Flash Tech — jueves 10 de diciembre de 2026</title>
-      <link>https://flashtech.victorsnz.dev/#2026-12-10</link>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-10/</link>
       <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-10:episodio</guid>
       <pubDate>Thu, 10 Dec 2026 09:08:24 -0300</pubDate>
       <description>Feliz jueves: Google lleva el Gemini agent y los minis a Workspace, Anthropic lanza async tools y Explore para Claude, Midjourney estrena V9 y sale React Native 0.89. En seguridad, HashiCorp suspende HCP Terraform por un acceso no autorizado y Cisco parchea una falla explotada en su Secure Email Gateway. Y de efeméride, los 211 años de Ada Lovelace.</description>
@@ -72,10 +77,11 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-10.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
       <title>Flash Tech — miércoles 9 de diciembre de 2026</title>
-      <link>https://flashtech.victorsnz.dev/#2026-12-09</link>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-09/</link>
       <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-09:episodio</guid>
       <pubDate>Wed, 09 Dec 2026 09:00:05 -0300</pubDate>
       <description>Flash Tech del miércoles 9 de diciembre de 2026: Meta lanza Muse Ember 1.1, salen VS Code 1.150 y Antigravity 2.39, Anthropic publica anti-patrones de harness de agentes y el estándar WAG, Google presenta Nano Banana 3, la vulnerabilidad crítica NemesIIS en IIS y ASP.NET, y Claude ayuda a encontrar un candidato a planeta enano. Efeméride: 120 años del nacimiento de Grace Hopper.</description>
@@ -87,10 +93,11 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-09.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
       <title>Flash Tech — martes 8 de diciembre de 2026</title>
-      <link>https://flashtech.victorsnz.dev/#2026-12-08</link>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-08/</link>
       <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-08:episodio</guid>
       <pubDate>Tue, 08 Dec 2026 09:05:48 -0300</pubDate>
       <description>Flash Tech del martes 8 de diciembre: Notion, OpenAI, Microsoft y Nvidia se unen por el contexto interoperable entre agentes, Codex suma el plugin Capture para grabar demos de pull requests, Cognition lanza Devin Red Teaming y Cohere presenta Transcribe 2, con español incluido. Además, el ataque al CI de HashiCorp, la falla crítica de TeamViewer, el chismecito de GPT-6.3 en Codex y los 162 años de la muerte de George Boole.</description>
@@ -102,10 +109,11 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-08.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
       <title>Flash Tech — lunes 7 de diciembre de 2026</title>
-      <link>https://flashtech.victorsnz.dev/#2026-12-07</link>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-07/</link>
       <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-07:episodio</guid>
       <pubDate>Mon, 07 Dec 2026 09:02:46 -0300</pubDate>
       <description>Flash Tech del lunes 7 de diciembre: la NSA evalúa restringir la investigación de criptografía con IA, Apple discute un App Store para agentes, Muse de Meta llega a la Unión Europea, Nadella habla de la frontera del costo por resultado y Microsoft Research presenta Freehand para agentes de código. Además, la alerta por el zero-day de Exchange Server, el código anónimo en Lean sobre resolución de singularidades, el chismecito con Dario Amodei y los 31 años de la sonda Galileo en Júpiter.</description>
@@ -117,10 +125,11 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-07.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
       <title>Flash Tech — domingo 6 de diciembre de 2026</title>
-      <link>https://flashtech.victorsnz.dev/#2026-12-06</link>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-06/</link>
       <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-06:episodio</guid>
       <pubDate>Sun, 06 Dec 2026 09:09:50 -0300</pubDate>
       <description>Flash Tech del domingo 6 de diciembre: OpenAI y Anthropic adelantan su migración a criptografía poscuántica tras hallar debilidades con modelos no lanzados, Google frena intentos de distillation sobre Gemini 4, DeepMind publica casi 28.000 papers formalizados en Lean y Musk busca cómputo para Grok. Además, la alerta del FBI sobre ataques automatizados con Artex, el chismecito con Jaan Tallinn y el Dot de Scott Kominers, y los tres años de Gemini.</description>
@@ -132,10 +141,11 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-06.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
       <title>Flash Tech — sábado 5 de diciembre de 2026</title>
-      <link>https://flashtech.victorsnz.dev/#2026-12-05</link>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-05/</link>
       <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-05:episodio</guid>
       <pubDate>Sat, 05 Dec 2026 09:01:37 -0300</pubDate>
       <description>Flash Tech del sábado 5 de diciembre de 2026: Qwen4-35B-A3B de Alibaba, la respuesta de Anthropic a OpenAI con su curva de pérdida de preentrenamiento, TypeScript 7.1 RC, tokens que vencen y cobertura de código en GitHub, el conector de Apple Health de Grok Bot, una falla crítica explotada en Azure API Management, el caso Artex en Estados Unidos y la demora del informe trimestral de Nvidia. Cierra con los 125 años del nacimiento de Arthur Samuel, quien acuñó el término machine learning.</description>
@@ -147,10 +157,11 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-05.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
       <title>Flash Tech — viernes 4 de diciembre de 2026</title>
-      <link>https://flashtech.victorsnz.dev/#2026-12-04</link>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-04/</link>
       <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-04:episodio</guid>
       <pubDate>Fri, 04 Dec 2026 09:09:53 -0300</pubDate>
       <description>Flash Tech del viernes 4 de diciembre de 2026: OpenAI por debajo de sus metas de ingresos según el Wall Street Journal, MiniMax M4, Codex CLI 0.174, novedades de GitHub Copilot, el provider de Terraform de Anthropic, TanStack Oracles, una vulnerabilidad crítica de 21 años en Netfilter del kernel Linux y MAI Transcribe 2.5 de Microsoft. Cierra con un chismecito de Linus Torvalds y el cumpleaños de Eric S. Raymond.</description>
@@ -162,10 +173,11 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-04.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
       <title>Flash Tech — jueves 3 de diciembre de 2026</title>
-      <link>https://flashtech.victorsnz.dev/#2026-12-03</link>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-03/</link>
       <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-03:episodio</guid>
       <pubDate>Thu, 03 Dec 2026 08:57:59 -0300</pubDate>
       <description>¡Feliz Jueves! Ada trae la alerta de la NSA y ocho gigantes tech para pasarse ya a la criptografía post cuántica, el regreso de los modelos de OpenAI a Grok Build, Gemini cuatro Live, un parche de Chrome con veintiuna fallas críticas, el agente de IA que intentó hackear a Perplexity, VS Code uno punto ciento cuarenta y nueve y los cincuenta millones de cajas del robot Stretch. Cierra con el chismecito de SpaceX y la declaración conjunta, y el aniversario del primer SMS.</description>
@@ -177,10 +189,11 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-03.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
       <title>Flash Tech — miércoles 2 de diciembre de 2026</title>
-      <link>https://flashtech.victorsnz.dev/#2026-12-02</link>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-02/</link>
       <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-02:episodio</guid>
       <pubDate>Wed, 02 Dec 2026 09:02:28 -0300</pubDate>
       <description>Ada repasa Amazon Ergo, Trainium tres SR y la alianza con OpenAI en re:Invent, una alerta de seguridad en Docker Sandboxes que podía filtrar API keys, la beta de Laravel Rust, CellGemma de Google DeepMind contra el cáncer y el robot Pro-1 de Proception. Cierra con el truco de Notch con Claude y los ochenta y cuatro años del primer reactor nuclear de Fermi.</description>
@@ -192,10 +205,11 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-02.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
       <title>Flash Tech — martes 1 de diciembre de 2026</title>
-      <link>https://flashtech.victorsnz.dev/#2026-12-01</link>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-01/</link>
       <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-01:episodio</guid>
       <pubDate>Tue, 01 Dec 2026 09:50:01 -0300</pubDate>
       <description>Cursor pasa a llamarse Grok Build, tras la compra de SpaceX; en re:Invent, AWS presentó el nuevo Amplify y Kiro Crew for Teams; China anunció controles a la exportación de ciertos robots con patas; y hay una falla crítica en el plugin WP Rocket, ya explotada. Cierra con la ronda de USD 40 millones de Sunrise Robotics, el posible humanoide de Samsung en CES 2027, un post de George Hotz y el cumpleaños de Federico Faggin.</description>
@@ -207,10 +221,11 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-01.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
       <title>Flash Tech — lunes 30 de noviembre de 2026</title>
-      <link>https://flashtech.victorsnz.dev/#2026-11-30</link>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-11-30/</link>
       <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-11-30:episodio</guid>
       <pubDate>Mon, 30 Nov 2026 09:02:09 -0300</pubDate>
       <description>Veintiún criptógrafos armaron el Cryptography Incident Review Group; Erlang publicó una falla crítica en la librería TLS de Erlang/OTP; AWS presentó Quick Docs, Quick Sheets y Quick Slides; y la startup de vibe coding Rocket cierra el 31 de diciembre. También están el humanoide industrial Walker S3 de UBTech, la declaración de Jensen Huang en el Congreso de Estados Unidos, y los cuatro años del lanzamiento de ChatGPT.</description>
@@ -222,10 +237,11 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-11-30.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
       <title>Flash Tech — domingo 29 de noviembre de 2026</title>
-      <link>https://flashtech.victorsnz.dev/#2026-11-29</link>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-11-29/</link>
       <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-11-29:episodio</guid>
       <pubDate>Sun, 29 Nov 2026 08:58:46 -0300</pubDate>
       <description>Samsung decidió mostrar su primer robot humanoide propio en CES 2027; el jefe de Google DeepMind habló del salto de Gemini; una investigación del Washington Post afirma que Irán usó Starlink en los primeros días de la guerra; OpenCode llegó a la App Store, y hay alertas de seguridad en Exim y WP Rocket. El chismecito es una acusación de sabotaje a Claude, y la efeméride es el lanzamiento de Pong en 1972.</description>
@@ -237,10 +253,11 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-11-29.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
       <title>Flash Tech — sábado 28 de noviembre de 2026</title>
-      <link>https://flashtech.victorsnz.dev/#2026-11-28</link>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-11-28/</link>
       <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-11-28:episodio</guid>
       <pubDate>Sat, 28 Nov 2026 09:02:43 -0300</pubDate>
       <description>OpenAI contrademandó a Apple; XPENG mostró robots humanoides IRON en Auto Guangzhou y Unitree presentó su sistema de teleoperación Embodied Avatar 3.0 Guardian. También hay mejoras de Codex, el modelo de decisión d1.3 ultra de Liquid AI, y una falla altamente crítica en Drupal core, ya explotada. Elon Musk admitió que la búsqueda interna de X «todavía es malísima», y la efeméride es el lanzamiento de Mariner 4.</description>
@@ -252,10 +269,11 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-11-28.vtt" type="text/vtt" language="es"/>
     </item>
     <item>
       <title>Flash Tech — viernes 27 de noviembre de 2026</title>
-      <link>https://flashtech.victorsnz.dev/#2026-11-27</link>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-11-27/</link>
       <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-11-27:episodio</guid>
       <pubDate>Fri, 27 Nov 2026 08:54:15 -0300</pubDate>
       <description>Ada recorre el hackeo a Cloud One, la plataforma de nube de la Fuerza Aérea de Estados Unidos; un error de facturación de OpenAI en el lanzamiento de GPT 6.2; la campaña PolinRider, que comprometió más de 7.600 repositorios de GitHub; modelos open source de Robbyant e inclusionAI (Ant Group); y una falla crítica en Cisco Expressway. Cierra con un chismecito sobre rumores criptográficos y la efeméride de Ada Lovelace.</description>
@@ -267,6 +285,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-11-27.vtt" type="text/vtt" language="es"/>
     </item>
   </channel>
 </rss>

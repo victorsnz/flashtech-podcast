@@ -1,0 +1,80 @@
+[
+  {
+    "inicio": 6.8,
+    "tipo": "apertura",
+    "titular": "Flash Tech, viernes once de diciembre",
+    "fuente": ""
+  },
+  {
+    "inicio": 41.1,
+    "tipo": "noticia",
+    "titular": "Claude Duet sale de la preview",
+    "fuente": "Changelog de Claude y cuenta oficial de Claude en X",
+    "cifra": "más de ciento cincuenta países"
+  },
+  {
+    "inicio": 82.3,
+    "tipo": "noticia",
+    "titular": "Anthropic actualiza su Risk Report",
+    "fuente": "Blog de Anthropic"
+  },
+  {
+    "inicio": 115.6,
+    "tipo": "noticia",
+    "titular": "MAI Code dos punto uno",
+    "fuente": "Cuenta de Microsoft AI en X y Neowin",
+    "cifra": "cincuenta y tres puntos"
+  },
+  {
+    "inicio": 153.2,
+    "tipo": "noticia",
+    "titular": "Google lanza Gemini Transcribe",
+    "fuente": "Blog de Google",
+    "cifra": "ochenta y ocho idiomas"
+  },
+  {
+    "inicio": 182.3,
+    "tipo": "noticia",
+    "titular": "Grok Bot llegó al Apple Watch",
+    "fuente": "Cuenta oficial de Grok Bot en X y 9to5Mac"
+  },
+  {
+    "inicio": 200.1,
+    "tipo": "noticia",
+    "titular": "Programmatic tool calling en Copilot",
+    "fuente": "Changelog de GitHub"
+  },
+  {
+    "inicio": 237.5,
+    "tipo": "noticia",
+    "titular": "Salió Godot cuatro punto ocho",
+    "fuente": "Sitio oficial de Godot",
+    "cifra": "cuatrocientos colaboradores"
+  },
+  {
+    "inicio": 268.0,
+    "tipo": "vulnerabilidades",
+    "titular": "Falla crítica explotada en IIS",
+    "fuente": "Microsoft Security Response Center, CISA y BleepingComputer",
+    "cifra": "CVE dos mil veintiséis guion ciento cinco mil quinientos diecinueve"
+  },
+  {
+    "inicio": 326.3,
+    "tipo": "chismecito",
+    "titular": "Amodei apunta a Huang y Zuckerberg",
+    "fuente": "CBS News, cuenta de Sixty Minutes en X y NDTV Profit"
+  },
+  {
+    "inicio": 369.4,
+    "tipo": "efeméride",
+    "titular": "Mars Climate Orbiter, veintiocho años",
+    "fuente": "NASA Science",
+    "cifra": "veintiocho años"
+  },
+  {
+    "inicio": 399.6,
+    "tipo": "cierre",
+    "titular": "Hasta mañana, soy Ada",
+    "fuente": ""
+  }
+]

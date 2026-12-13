@@ -11,6 +11,16 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const path = url.pathname;
+
+    // Rutas limpias de episodio: /episodios/AAAA-MM-DD → .../index.html
+    const episodeMatch = path.match(/^\/episodios\/(\d{4}-\d{2}-\d{2})\/?$/);
+    if (episodeMatch) {
+      const target = new URL(request.url);
+      target.pathname = `/episodios/${episodeMatch[1]}/index.html`;
+      const assetResponse = await env.ASSETS.fetch(new Request(target, request));
+      return withHtmlType(assetResponse);
+    }
+
     const assetResponse = await env.ASSETS.fetch(request);
     const headers = new Headers(assetResponse.headers);
 
@@ -60,6 +70,26 @@ export default {
       headers.set("Content-Type", "image/jpeg");
     }
 
+    if (path.startsWith("/chapters/") && path.endsWith(".json")) {
+      headers.set("Content-Type", "application/json+chapters");
+    } else if (path.endsWith(".json")) {
+      headers.set("Content-Type", "application/json; charset=utf-8");
+    }
+
+    if (path.endsWith(".vtt") || path.startsWith("/transcripts/")) {
+      headers.set("Content-Type", "text/vtt; charset=utf-8");
+    }
+
+    if (path.endsWith(".webp")) {
+      headers.set("Content-Type", "image/webp");
+    }
+
+    if (path.endsWith(".html") || path.endsWith("/")) {
+      if (!headers.get("Content-Type") || headers.get("Content-Type").includes("text/plain")) {
+        headers.set("Content-Type", "text/html; charset=utf-8");
+      }
+    }
+
     return new Response(assetResponse.body, {
       status: assetResponse.status,
       statusText: assetResponse.statusText,
@@ -67,6 +97,16 @@ export default {
     });
   },
 };
+
+function withHtmlType(assetResponse) {
+  const headers = new Headers(assetResponse.headers);
+  headers.set("Content-Type", "text/html; charset=utf-8");
+  return new Response(assetResponse.body, {
+    status: assetResponse.status,
+    statusText: assetResponse.statusText,
+    headers,
+  });
+}
 
 function parseByteRange(header, total) {
   const m = /^bytes=(\d*)-(\d*)$/i.exec(header.trim());

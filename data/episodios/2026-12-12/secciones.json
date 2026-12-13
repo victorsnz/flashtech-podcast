@@ -1,0 +1,69 @@
+[
+  {
+    "inicio": 6.7,
+    "tipo": "apertura",
+    "titular": "Flash Tech, sábado doce de diciembre",
+    "fuente": ""
+  },
+  {
+    "inicio": 40.1,
+    "tipo": "noticia",
+    "titular": "OpenAI lanza GPT seis punto tres Astra",
+    "fuente": "Blog oficial de OpenAI",
+    "cifra": "el triple de uso"
+  },
+  {
+    "inicio": 89,
+    "tipo": "noticia",
+    "titular": "Thinking Machines libera Inkling dos",
+    "fuente": "Blog de Thinking Machines Lab",
+    "cifra": "veintiséis mil cuatrocientos millones de parámetros"
+  },
+  {
+    "inicio": 119.3,
+    "tipo": "noticia",
+    "titular": "Novedades de Gemini para programadores",
+    "fuente": "Dataconomy y notas de versión de la Gemini API",
+    "cifra": "uno coma veinticinco veces"
+  },
+  {
+    "inicio": 160.5,
+    "tipo": "noticia",
+    "titular": "ACE Music v1 Flash, open source",
+    "fuente": "Cuenta oficial de ACE Music en X",
+    "cifra": "ocho gigas de memoria de video"
+  },
+  {
+    "inicio": 189.4,
+    "tipo": "noticia",
+    "titular": "HashiCorp sigue con HCP Terraform suspendido",
+    "fuente": "Página de estado de HashiCorp"
+  },
+  {
+    "inicio": 228.3,
+    "tipo": "vulnerabilidades",
+    "titular": "Falla crítica explotada en Vite",
+    "fuente": "Aviso de CISA y aviso de seguridad de Vite en GitHub",
+    "cifra": "nueve coma uno sobre diez"
+  },
+  {
+    "inicio": 276.8,
+    "tipo": "chismecito",
+    "titular": "Musk: agentes, mil veces más tokens",
+    "fuente": "Cuentas de a16z y Elon Musk en X",
+    "cifra": "mil veces más tokens"
+  },
+  {
+    "inicio": 309,
+    "tipo": "efeméride",
+    "titular": "Marconi cruza el Atlántico por radio",
+    "fuente": "Engineering and Technology History Wiki de la IEEE",
+    "cifra": "ciento veinticinco años"
+  },
+  {
+    "inicio": 335.3,
+    "tipo": "cierre",
+    "titular": "Cierre y buen finde",
+    "fuente": ""
+  }
+]

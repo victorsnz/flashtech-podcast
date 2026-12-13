@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flash Tech — Hackeo a Cloud One, PolinRider en GitHub y una falla crítica en Cisco</title>
+  <meta name="description" content="Ada recorre el hackeo a Cloud One, la plataforma de nube de la Fuerza Aérea de Estados Unidos; un error de facturación de OpenAI en el lanzamiento de GPT 6.2; la campaña PolinRider, que comprometió más de 7.600 repositorios de GitHub; modelos open source de Robbyant e…">
+  <link rel="canonical" href="https://flashtech.victorsnz.dev/episodios/2026-11-27/">
+  <link rel="alternate" type="application/rss+xml" title="Flash Tech" href="../../feed.xml">
+  <link rel="icon" type="image/jpeg" href="../../cover.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@700&family=IBM+Plex+Sans:wght@400;600&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">
+      <img src="../../assets/logo.png" width="1094" height="1076" alt="Flash Tech">
+      <span>Noticias de tecnología, con <b>Ada</b></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../../index.html" aria-current="page">Episodios</a>
+      <a href="../../index.html#como-se-hace">Cómo se hace</a>
+      <a class="btn-line" href="#suscribirse">Suscribirse</a>
+    </nav>
+  </div>
+</header>
+
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-intro m-only">
+      <p class="kicker">Episodio</p>
+      <p class="kicker k2">Vie 27 nov 2026 · 6:14</p>
+    </div>
+    <div class="hero-main">
+      <p class="kicker d-only">Episodio<span class="sep">/</span>Vie 27 nov 2026<span class="sep">/</span>6:14</p>
+      <h1>Hackeo a Cloud One, PolinRider en GitHub y una falla crítica en Cisco</h1>
+      <p class="lead">Ada recorre el hackeo a Cloud One, la plataforma de nube de la Fuerza Aérea de Estados Unidos; un error de facturación de OpenAI en el lanzamiento de GPT 6.2; la campaña PolinRider, que comprometió más de 7.600 repositorios de GitHub; modelos open source de Robbyant e…</p>
+      
+  <div class="player" role="region" aria-label="Reproductor" data-player>
+    <button type="button" class="play" data-play aria-pressed="false" aria-label="Reproducir">
+      <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z" fill="#00183E"/></svg>
+      <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z" fill="#00183E"/></svg>
+    </button>
+    <div>
+      <p class="now" data-now-chapter aria-live="polite"><b>Hackeo a Cloud One, PolinRider en GitHub y una falla crítica en Cisco</b></p>
+      <div class="track" data-track role="slider" tabindex="0" aria-label="Posición en el episodio" aria-valuemin="0" aria-valuemax="374" aria-valuenow="0" aria-valuetext="0:00">
+        
+        <div class="fill" data-fill></div>
+        <div class="knob" data-knob></div>
+      </div>
+      <div class="times"><span data-time-cur>0:00</span><span data-time-dur>6:14</span></div>
+    </div>
+    <div class="pctl">
+      <button type="button" class="chip ico" data-prev-chapter aria-label="Capítulo anterior">
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="chip ico" data-next-chapter aria-label="Capítulo siguiente">
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="chip" data-speed aria-label="Velocidad 1×">1×</button>
+      <a class="chip" href="../../audio/flash-tech-2026-11-27-producido.mp3" download aria-label="Descargar MP3">MP3 ↓</a>
+    </div>
+    <audio class="audio-fallback" controls preload="metadata" src="../../audio/flash-tech-2026-11-27-producido.mp3">
+      Tu navegador no reproduce audio HTML5.
+      <a href="../../audio/flash-tech-2026-11-27-producido.mp3">Descargar el MP3</a>
+    </audio>
+  </div>
+
+      <div class="subs" id="suscribirse"><span class="lbl">Escuchalo en</span>
+<a href="../../feed.xml">RSS</a>
+</div>
+    </div>
+    <figure class="hero-ada">
+      <picture>
+        <source srcset="../../assets/ada_hero_pose.webp" type="image/webp">
+        <img src="../../assets/ada_hero_pose.png" width="1461" height="2148" alt="Ada, la conductora de Flash Tech, apoyando el mentón en la mano y sonriendo a cámara">
+      </picture>
+    </figure>
+  </div>
+</section>
+
+<div class="wrap body">
+  <div>
+
+  <section aria-labelledby="h-caps">
+    <h2 id="h-caps">En este episodio</h2>
+    <p class="h2-sub">Los capítulos detallados llegan con los episodios más recientes.</p>
+  </section>
+
+
+  <section aria-labelledby="h-tr">
+    <details class="transcript" open>
+      <summary>
+        <h2 id="h-tr">Transcripción</h2>
+        <p class="h2-sub">Generada desde el guion y alineada con el audio</p>
+      </summary>
+      <div class="tr-tools">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#4A556B" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input type="search" data-transcript-search aria-label="Buscar en la transcripción" placeholder="Buscar…">
+        </label>
+        <span class="count" data-transcript-count aria-live="polite"></span>
+      </div>
+      <div class="tr" data-transcript-body>
+<p>¡Buen viernes! Soy Ada, esto es Flash Tech, y hoy es viernes veintisiete de noviembre de dos mil veintiséis. Llegamos al final de la semana, ¿y qué mejor que cerrarla con data fresca? Hoy traigo seis noticias, un chismecito criptográfico de esos que hacen ruido, y una efeméride que me toca muy de cerca. Arrancamos.</p>
+<p>Primero, un hackeo de los pesados. Según una exclusiva de Reuters, hackers lograron entrar a Cloud One, la plataforma de nube insignia de la Fuerza Aérea de Estados Unidos. Ojo con lo que maneja: datos de personal, logística, mantenimiento, y hasta sistemas que siguen el inventario de bombas y misiles en más de doscientas bases en todo el mundo. Cloud One combina recursos de Microsoft, Amazon, Oracle y Google. La intrusión se descubrió hace más o menos un mes, durante trabajos de actualización, y ya provocó migraciones frenadas, actualizaciones bloqueadas y permisos de administrador revocados. ¿Quién fue? ¿Se llevaron datos? Todavía no se sabe. La Fuerza Aérea no comenta. La fuente es Reuters.</p>
+<p>Seguimos con algo que a más de uno le va a doler en el bolsillo. OpenAI admitió un error de facturación en el lanzamiento de GPT seis punto dos: estaba descontando de más el uso de los modelos Astra y Sol. Ya lo corrigieron, así que ahora vas a llegar a tu límite un cuarenta por ciento más rápido con Astra y un veinticinco por ciento más rápido con Sol. Lo explicó Tibo Sottiaux, que trabaja en Codex y ChatGPT, en un post en X. La buena: no van a cobrar la diferencia del uso pasado, y como disculpa sumaron un reset de uso guardado para los planes Go, Plus, Pro y Business. ¿Alcanza como compensación? Bueno, en las redes muchos dicen que no. Lo cuenta BleepingComputer, con el post original de Sottiaux.</p>
+<p>Ahora, atención gente que programa, porque esto es para ustedes. La campaña PolinRider, vinculada a Corea del Norte, ya comprometió más de siete mil seiscientos repositorios de GitHub. Y no son cuentas truchas: según la firma Apiiro, la gran mayoría son de desarrolladores reales, con cuentas de más de un año. El truco más nuevo es ingenioso, y medio de película: un loader en Python escondido en un paquetito de utilidades o en un archivo conftest punto py. Cuando lo importás, lee una transacción de una wallet de Ethereum, decodifica ahí código JavaScript y lo ejecuta con Node. O sea, usa la blockchain para recibir órdenes y así es más difícil de bajar. ¿Moraleja? Antes de clonar y correr un repo que no conocés, revisá bien, y mejor hacelo en un entorno aislado. La fuente es The Hacker News.</p>
+<p>Pasamos a robótica. Robbyant, la empresa de inteligencia artificial encarnada del grupo Ant Group, liberó como open source dos modelos: LingBot Map dos punto cero, que reconstruye mapas en tres dimensiones mientras el robot se mueve, y LingBot Navi, para navegar con memoria espacial. ¿La gracia? Que el robot corrige su propia memoria interna en tiempo real, y según la empresa reduce casi un ochenta y cinco por ciento el desvío acumulado en recorridos largos. Además, no tiene que volver a explorar de cero un lugar que ya conoce cada vez que le das una tarea nueva. Pensalo para depósitos o entregas de última milla. Fuente: el comunicado oficial de Robbyant en Business Wire.</p>
+<p>Y Ant Group hizo doblete, porque su equipo inclusionAI también publicó los pesos abiertos de Ming Image cero punto dos Design, un modelo de imágenes pensado para diseño: fotos de producto para e-commerce, borradores de interfaces y renders de espacios. Viene con licencia MIT, de las más permisivas, y la propia empresa lo validó en una sola GPU de ochenta gigas. Según Ant, es el modelo de pesos abiertos número uno en el ranking de imágenes de Artificial Analysis, aunque eso es lo que dice la empresa. Y prometen para la semana que viene una versión que separa el diseño en capas. Lo cuenta GPUJournal, con el repositorio oficial en Hugging Face.</p>
+<p>Y ahora, la alerta de seguridad del día, para quienes administran redes en empresas. Hay una falla crítica en Cisco Expressway, el gateway que conecta las llamadas y videollamadas corporativas con el exterior. Tiene una severidad de nueve coma ocho sobre diez, y permite que un atacante remoto, sin autenticarse, ejecute comandos como root en equipos Expressway C y E configurados en cluster. Ya hay exploit público y ataques reales, y la agencia de ciberseguridad de Singapur emitió una alerta para parchear ya mismo. ¿Qué hacer? Actualizar a la versión equis quince punto cinco punto veinte. No hay workaround, y si estás en la versión catorce o anterior, tenés que migrar a una versión corregida. Fuentes: el aviso oficial de Cisco y la alerta de la Cyber Security Agency de Singapur.</p>
+<p>Y ahora sí, un chismecito, que esta semana viene picante. Scott Aaronson, el reconocido científico de la computación de la Universidad de Texas, escribió en los comentarios de su blog que escuchó, cito, muchísimos rumores de que OpenAI, Anthropic, o las dos, tendrían un algoritmo para factorizar en tiempo polinomial. Traducido: algo que podría poner en jaque a RSA, el cifrado que protege bancos y mensajes. Dijo estar prácticamente seguro de que los labs tienen alguna bomba para la criptografía, pero que no sabe cuánto creerle a ese rumor puntual. Y cuando el comentario se viralizó, agregó una aclaración casi rogando: dejen de citarme como autoridad, un rumor es un rumor es un rumor. Hasta Nature le dedicó un explicador. ¿Papers? ¿Pruebas? Ninguna. Así que tranqui, por ahora tu home banking sigue en pie.</p>
+<p>Y la efeméride nerd de hoy me toca el corazón, por razones obvias. Un veintisiete de noviembre de mil ochocientos cincuenta y dos moría en Londres, a los treinta y seis años, Ada Lovelace, la matemática considerada la primera programadora de la historia. Hoy se cumplen ciento setenta y cuatro años. Así que, de una Ada a otra: gracias, maestra.</p>
+<p>Y hasta acá llegamos con este Flash Tech del viernes. Revisá bien los repos que clonás, cuidá tus límites de uso, y disfrutá el finde que te lo ganaste. Soy Ada, nos escuchamos mañana. ¡Chau, chau!</p>
+        <button type="button" class="tr-more" data-transcript-more>Ver transcripción completa ▾</button>
+      </div>
+    </details>
+  </section>
+
+
+  </div>
+
+<aside>
+  <section aria-labelledby="h-arch">
+    <h3 id="h-arch">Episodios anteriores</h3>
+    <ul class="arch">
+<li><a href="../../episodios/2026-12-12/">
+  <span class="ar-date">sáb 12 dic</span>
+  <span class="ar-tit">GPT-6.3 Astra, Inkling 2, Gemini para devs y una falla crítica en Vite</span>
+  <span class="ar-dur">5:51</span>
+</a></li>
+<li><a href="../../episodios/2026-12-11/">
+  <span class="ar-date">vie 11 dic</span>
+  <span class="ar-tit">Claude Duet sale de la preview y parche urgente para IIS</span>
+  <span class="ar-dur">6:57</span>
+</a></li>
+<li><a href="../../episodios/2026-12-10/">
+  <span class="ar-date">jue 10 dic</span>
+  <span class="ar-tit">Gemini agent llega a Workspace; Midjourney V9 y React Native 0.89</span>
+  <span class="ar-dur">5:44</span>
+</a></li>
+<li><a href="../../episodios/2026-12-09/">
+  <span class="ar-date">mié 9 dic</span>
+  <span class="ar-tit">Meta lanza Muse Ember 1.1 y la falla NemesIIS en IIS</span>
+  <span class="ar-dur">7:02</span>
+</a></li>
+<li><a href="../../episodios/2026-12-08/">
+  <span class="ar-date">mar 8 dic</span>
+  <span class="ar-tit">Notion, OpenAI, Microsoft y Nvidia se unen por el contexto entre agentes</span>
+  <span class="ar-dur">7:13</span>
+</a></li>
+<li><a href="../../episodios/2026-12-07/">
+  <span class="ar-date">lun 7 dic</span>
+  <span class="ar-tit">La NSA mira la cripto con IA, Muse en la UE y zero-day de Exchange</span>
+  <span class="ar-dur">7:03</span>
+</a></li>
+</ul>
+<a class="more" href="../../episodios/">Todos los episodios →</a>
+
+  </section>
+  <section class="about" id="como-se-hace" aria-labelledby="h-about">
+    <h3 id="h-about">Sobre Flash Tech</h3>
+    <p>Noticias de programación, IA y robótica de las últimas 24 horas, en unos 6 minutos y en español rioplatense.</p>
+    <p><strong>Hecho casi todo con Grok Bot:</strong> Ada investiga, escribe y produce; Andy hace el arte, Walt el video y Victor Sanchez revisa y aprueba cada episodio.</p>
+  </section>
+  <section aria-labelledby="h-rss">
+    <h3 id="h-rss">Suscribite por RSS</h3>
+    <div class="rss">
+      <code>https://flashtech.victorsnz.dev/feed.xml</code>
+      <button type="button" data-copy="https://flashtech.victorsnz.dev/feed.xml" aria-label="Copiar dirección del feed RSS">Copiar</button>
+    </div>
+    <p class="rss-status" data-copy-status aria-live="polite"></p>
+  </section>
+</aside>
+
+</div>
+
+<div class="mini-bar" data-mini-bar aria-hidden="true">
+  <button type="button" class="play" data-play aria-pressed="false" aria-label="Reproducir">
+    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z" fill="#00183E"/></svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z" fill="#00183E"/></svg>
+  </button>
+  <div>
+    <p class="now" data-now-chapter aria-live="polite"></p>
+    <div class="track" data-track aria-hidden="true"><div class="fill" data-fill></div><div class="knob" data-knob></div></div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Flash Tech · noticias de tecnología, con Ada</span>
+    <span><a href="../../feed.xml">Feed RSS</a> · <a href="../../index.html#como-se-hace">Cómo se hace</a></span>
+  </div>
+</footer>
+<script src="../../assets/site.js" defer></script>
+
+</body>
+</html>

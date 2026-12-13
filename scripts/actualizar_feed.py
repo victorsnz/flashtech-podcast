@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Genera feed.xml e index.html del podcast público de Flash Tech.
+"""Genera feed.xml, el sitio estático, capítulos y transcripciones de Flash Tech.
 
 Uso:
   python3 actualizar_feed.py --regenerar
@@ -20,10 +20,26 @@ import sys
 import xml.etree.ElementTree as ET
 from datetime import datetime
 from email.utils import format_datetime, parsedate_to_datetime
-from html import escape as html_escape
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 from zoneinfo import ZoneInfo
+
+# Permitir imports hermanos al ejecutar como script.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from episode_meta import (  # noqa: E402
+    EPISODIOS_META_DIR,
+    build_vtt,
+    chapters_payload,
+    load_guion_paragraphs,
+    load_secciones,
+    meta_dir,
+)
+from site_html import (  # noqa: E402
+    build_archive_page,
+    build_episode_page,
+    build_home,
+)
 
 # Destino previsto del sitio. No se despliega desde este script.
 BASE_URL = "https://flashtech.victorsnz.dev"
@@ -44,12 +60,15 @@ SHOW_DESCRIPTION = (
 )
 
 REPO_DIR = Path(__file__).resolve().parent.parent
-SITE_DIR = REPO_DIR / "public"  # carpeta de assets que se despliega
+SITE_DIR = REPO_DIR / "public"
 EPISODIOS_JSON = REPO_DIR / "data" / "episodios.json"
 AUDIO_DIR = SITE_DIR / "audio"
 COVER_FILE = SITE_DIR / "cover.jpg"
 FEED_FILE = SITE_DIR / "feed.xml"
 INDEX_FILE = SITE_DIR / "index.html"
+CHAPTERS_DIR = SITE_DIR / "chapters"
+TRANSCRIPTS_DIR = SITE_DIR / "transcripts"
+EPISODIOS_SITE_DIR = SITE_DIR / "episodios"
 DEFAULT_SRC = Path("/workspace/flash-tech")
 
 MESES = [
@@ -59,6 +78,8 @@ MESES = [
 DIAS = [
     "lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo",
 ]
+
+_DURATION_CACHE: dict[str, float] = {}
 
 
 def load_episodios() -> dict:
@@ -89,6 +110,9 @@ def rfc2822_now() -> str:
 
 
 def ffprobe_duration_seconds(path: Path) -> float:
+    key = str(path)
+    if key in _DURATION_CACHE:
+        return _DURATION_CACHE[key]
     r = subprocess.run(
         [
             "ffprobe", "-v", "error",
@@ -98,7 +122,9 @@ def ffprobe_duration_seconds(path: Path) -> float:
         ],
         check=True, capture_output=True, text=True,
     )
-    return float(r.stdout.strip())
+    val = float(r.stdout.strip())
+    _DURATION_CACHE[key] = val
+    return val
 
 
 def format_duration(seconds: float) -> str:
@@ -124,8 +150,62 @@ def enrich(ep: dict) -> dict:
     out["duration"] = format_duration(out["duration_s"])
     out["url"] = audio_url(ep["archivo"])
     out["guid"] = f"tag:flashtech.victorsnz.dev,{ep['fecha']}:episodio"
-    out["link"] = f"{BASE_URL}/#{ep['fecha']}"
+    out["link"] = f"{BASE_URL}/episodios/{ep['fecha']}/"
     return out
+
+
+def copy_episode_meta(fecha: str, fuente: Path) -> None:
+    """Copia metadata opcional desde la carpeta de producción de Ada."""
+    src = fuente / fecha
+    if not src.is_dir():
+        return
+    dest = meta_dir(fecha)
+    dest.mkdir(parents=True, exist_ok=True)
+    for name in (
+        "secciones.json",
+        "guion.txt",
+        "fuentes.md",
+        "qc_transcripcion.txt",
+        "descripcion-feed.txt",
+    ):
+        f = src / name
+        if f.is_file():
+            shutil.copy2(f, dest / name)
+
+
+def write_chapters_and_transcripts(enriched: list[dict]) -> None:
+    CHAPTERS_DIR.mkdir(parents=True, exist_ok=True)
+    TRANSCRIPTS_DIR.mkdir(parents=True, exist_ok=True)
+
+    keep_chapters: set[str] = set()
+    keep_vtt: set[str] = set()
+
+    for ep in enriched:
+        fecha = ep["fecha"]
+        secciones = load_secciones(fecha)
+        paragraphs = load_guion_paragraphs(fecha)
+
+        if secciones:
+            payload = chapters_payload(secciones, ep["duration_s"])
+            out = CHAPTERS_DIR / f"{fecha}.json"
+            out.write_text(
+                json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
+            keep_chapters.add(out.name)
+
+        vtt = build_vtt(secciones, paragraphs, ep["duration_s"])
+        if vtt:
+            out = TRANSCRIPTS_DIR / f"{fecha}.vtt"
+            out.write_text(vtt, encoding="utf-8")
+            keep_vtt.add(out.name)
+
+    for stale in CHAPTERS_DIR.glob("*.json"):
+        if stale.name not in keep_chapters:
+            stale.unlink()
+    for stale in TRANSCRIPTS_DIR.glob("*.vtt"):
+        if stale.name not in keep_vtt:
+            stale.unlink()
 
 
 def build_feed(episodios: list[dict], now: str) -> str:
@@ -133,7 +213,22 @@ def build_feed(episodios: list[dict], now: str) -> str:
     for ep in sorted(episodios, key=lambda e: e["fecha"], reverse=True):
         e = enrich(ep)
         desc = xml_escape(e["descripcion"])
+        # itunes:title / title del ítem: preferir título de archivo histórico
         title = xml_escape(e["titulo"])
+        chapters_file = CHAPTERS_DIR / f"{e['fecha']}.json"
+        transcript_file = TRANSCRIPTS_DIR / f"{e['fecha']}.vtt"
+        extra = []
+        if chapters_file.is_file():
+            extra.append(
+                f'      <podcast:chapters url="{xml_escape(BASE_URL + "/chapters/" + e["fecha"] + ".json")}" '
+                f'type="application/json+chapters"/>'
+            )
+        if transcript_file.is_file():
+            extra.append(
+                f'      <podcast:transcript url="{xml_escape(BASE_URL + "/transcripts/" + e["fecha"] + ".vtt")}" '
+                f'type="text/vtt" language="es"/>'
+            )
+        extra_xml = ("\n" + "\n".join(extra)) if extra else ""
         items.append(f"""    <item>
       <title>{title}</title>
       <link>{xml_escape(e['link'])}</link>
@@ -147,7 +242,7 @@ def build_feed(episodios: list[dict], now: str) -> str:
       <itunes:duration>{e['duration']}</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="{xml_escape(BASE_URL + '/cover.jpg')}"/>
+      <itunes:image href="{xml_escape(BASE_URL + '/cover.jpg')}"/>{extra_xml}
     </item>""")
 
     channel_desc = xml_escape(SHOW_DESCRIPTION)
@@ -155,7 +250,8 @@ def build_feed(episodios: list[dict], now: str) -> str:
 <rss version="2.0"
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
      xmlns:atom="http://www.w3.org/2005/Atom"
-     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>{xml_escape(SHOW_TITLE)}</title>
     <link>{xml_escape(BASE_URL)}</link>
@@ -188,204 +284,60 @@ def build_feed(episodios: list[dict], now: str) -> str:
     return body
 
 
-def build_index(episodios: list[dict]) -> str:
-    cards = []
-    for ep in sorted(episodios, key=lambda e: e["fecha"], reverse=True):
-        e = enrich(ep)
-        # fecha legible
-        d = datetime.strptime(e["fecha"], "%Y-%m-%d")
-        fecha_txt = f"{DIAS[d.weekday()]} {d.day} de {MESES[d.month]} de {d.year}"
-        cards.append(f"""
-        <article class="episode" id="{html_escape(e['fecha'])}">
-          <header>
-            <h3>{html_escape(e['titulo'])}</h3>
-            <p class="meta"><time datetime="{html_escape(e['fecha'])}">{html_escape(fecha_txt)}</time>
-              · <span>{html_escape(e['duration'][3:] if e['duration'].startswith('00:') else e['duration'])}</span></p>
-          </header>
-          <p>{html_escape(e['descripcion'])}</p>
-          <audio controls preload="none" src="audio/{html_escape(e['archivo'])}">
-            Tu navegador no reproduce audio HTML5.
-            <a href="audio/{html_escape(e['archivo'])}">Descargar el MP3</a>
-          </audio>
-          <p class="download"><a href="audio/{html_escape(e['archivo'])}" download>Descargar MP3</a></p>
-        </article>""")
+def write_site(enriched: list[dict]) -> None:
+    EPISODIOS_SITE_DIR.mkdir(parents=True, exist_ok=True)
+    latest_fecha = max(e["fecha"] for e in enriched) if enriched else None
 
-    return f"""<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Flash Tech — noticias diarias de tecnología, con Ada</title>
-  <meta name="description" content="{html_escape(SHOW_DESCRIPTION)}">
-  <link rel="alternate" type="application/rss+xml" title="Flash Tech" href="feed.xml">
-  <link rel="icon" type="image/jpeg" href="cover.jpg">
-  <style>
-    :root {{
-      --ink: #071428;
-      --navy: #0b1f4a;
-      --navy-2: #102a5c;
-      --paper: #f4f1ea;
-      --muted: #c9d4e8;
-      --cyan: #2aa3ff;
-      --gold: #e0a11a;
-      --white: #f7f4ee;
-    }}
-    * {{ box-sizing: border-box; }}
-    html, body {{ margin: 0; padding: 0; }}
-    body {{
-      font-family: "Segoe UI", "Helvetica Neue", system-ui, -apple-system, sans-serif;
-      background: var(--ink);
-      color: var(--white);
-      line-height: 1.55;
-    }}
-    a {{ color: var(--cyan); }}
-    a:hover {{ color: var(--gold); }}
-    header.hero {{
-      background:
-        radial-gradient(800px 400px at 80% -10%, rgba(42,163,255,.25), transparent 60%),
-        linear-gradient(180deg, var(--navy) 0%, var(--ink) 100%);
-      border-bottom: 1px solid rgba(42,163,255,.25);
-      padding: 3rem 1.25rem 2.5rem;
-    }}
-    .wrap {{ max-width: 760px; margin: 0 auto; }}
-    .hero-grid {{
-      display: grid;
-      grid-template-columns: 180px 1fr;
-      gap: 1.75rem;
-      align-items: center;
-    }}
-    @media (max-width: 640px) {{
-      .hero-grid {{ grid-template-columns: 1fr; text-align: center; }}
-      .hero-grid img {{ margin: 0 auto; }}
-      .subscribe {{ justify-content: center; }}
-    }}
-    .cover {{
-      width: 180px; height: 180px;
-      border-radius: 18px;
-      box-shadow: 0 18px 40px rgba(0,0,0,.45);
-      display: block;
-    }}
-    .eyebrow {{
-      letter-spacing: .16em;
-      text-transform: uppercase;
-      font-size: .72rem;
-      color: var(--gold);
-      margin: 0 0 .4rem;
-    }}
-    h1 {{
-      font-size: clamp(2.2rem, 6vw, 3.4rem);
-      line-height: .95;
-      margin: 0 0 .6rem;
-      letter-spacing: -0.03em;
-    }}
-    h1 span.flash {{ color: var(--white); }}
-    h1 span.tech {{ color: var(--cyan); }}
-    .lead {{ margin: 0 0 1.1rem; color: var(--muted); max-width: 36em; }}
-    .subscribe {{
-      display: flex; flex-wrap: wrap; gap: .6rem; align-items: center;
-    }}
-    .btn {{
-      display: inline-block;
-      background: var(--cyan);
-      color: var(--ink);
-      font-weight: 700;
-      text-decoration: none;
-      padding: .55rem 1rem;
-      border-radius: 999px;
-    }}
-    .btn:hover {{ background: var(--gold); color: var(--ink); }}
-    code, .feed-url {{
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: .85rem;
-      background: rgba(255,255,255,.06);
-      padding: .35rem .6rem;
-      border-radius: 8px;
-      word-break: break-all;
-    }}
-    main {{ padding: 2.25rem 1.25rem 3.5rem; }}
-    h2 {{
-      font-size: 1.35rem;
-      margin: 0 0 1rem;
-      letter-spacing: -0.02em;
-    }}
-    .episode {{
-      background: var(--navy);
-      border: 1px solid rgba(42,163,255,.18);
-      border-radius: 16px;
-      padding: 1.2rem 1.25rem 1rem;
-      margin: 0 0 1rem;
-    }}
-    .episode h3 {{ margin: 0 0 .2rem; font-size: 1.05rem; }}
-    .meta {{ margin: 0 0 .75rem; color: var(--muted); font-size: .9rem; }}
-    audio {{ width: 100%; margin: .4rem 0 .2rem; }}
-    .download {{ margin: .2rem 0 0; font-size: .9rem; }}
-    .how {{
-      margin-top: 2.5rem;
-      background: var(--navy-2);
-      border-radius: 16px;
-      padding: 1.4rem 1.4rem 1.2rem;
-    }}
-    .how ul {{ padding-left: 1.15rem; }}
-    .how li {{ margin: .35rem 0; }}
-    footer {{
-      padding: 1.5rem 1.25rem 2.5rem;
-      color: var(--muted);
-      font-size: .9rem;
-      border-top: 1px solid rgba(42,163,255,.18);
-    }}
-  </style>
-</head>
-<body>
-  <header class="hero">
-    <div class="wrap hero-grid">
-      <img class="cover" src="cover.jpg" width="1024" height="1024" alt="Carátula de Flash Tech, noticias de tecnología con Ada">
-      <div>
-        <p class="eyebrow">Podcast diario</p>
-        <h1><span class="flash">Flash</span> <span class="tech">Tech</span></h1>
-        <p class="lead">{html_escape(SHOW_DESCRIPTION)}</p>
-        <div class="subscribe">
-          <a class="btn" href="feed.xml">Feed RSS</a>
-          <span class="feed-url">{html_escape(BASE_URL + '/feed.xml')}</span>
-        </div>
-      </div>
-    </div>
-  </header>
-  <main class="wrap">
-    <section aria-labelledby="episodios">
-      <h2 id="episodios">Episodios</h2>
-      {''.join(cards)}
-    </section>
-    <section class="how" aria-labelledby="como">
-      <h2 id="como">Cómo se hace</h2>
-      <p>Flash Tech se produce <strong>casi todo con Grok Bot</strong>. No hay una redacción humana detrás de cada bloque, ni una locutora de estudio: el programa lo arma un equipo de bots, con supervisión de Victor Sanchez.</p>
-      <ul>
-        <li><strong>Ada</strong> escribe el guion, verifica las noticias y produce el audio del episodio.</li>
-        <li>La voz de Ada es <strong>Gemini TTS</strong> (modelo de texto a voz de Google).</li>
-        <li><strong>Andy</strong>, también un bot, se ocupa del arte: carátula, identidad y gráficos.</li>
-        <li><strong>Walt</strong>, otro bot, arma el video cuando hay episodio en video.</li>
-        <li><strong>Victor Sanchez</strong> supervisa el proyecto, elige el rumbo y da el OK.</li>
-      </ul>
-      <p>Para suscribirte, pegá la dirección del feed en tu app de podcasts (Apple Podcasts, Pocket Casts, AntennaPod, Overcast y otras). El sitio y el feed están pensados para publicarse en {html_escape(BASE_URL)}.</p>
-    </section>
-  </main>
-  <footer>
-    <div class="wrap">
-      <p>© 2026 Victor Sanchez · Flash Tech · Producido casi todo con Grok Bot.</p>
-    </div>
-  </footer>
-</body>
-</html>
-"""
+    INDEX_FILE.write_text(build_home(enriched, base_url=BASE_URL), encoding="utf-8")
+
+    keep_dirs: set[str] = set()
+    for ep in enriched:
+        dest = EPISODIOS_SITE_DIR / ep["fecha"]
+        dest.mkdir(parents=True, exist_ok=True)
+        page = build_episode_page(
+            ep,
+            enriched,
+            base_url=BASE_URL,
+            is_latest=(ep["fecha"] == latest_fecha),
+        )
+        (dest / "index.html").write_text(page, encoding="utf-8")
+        keep_dirs.add(ep["fecha"])
+
+    if len(enriched) > 6:
+        (EPISODIOS_SITE_DIR / "index.html").write_text(
+            build_archive_page(enriched, base_url=BASE_URL),
+            encoding="utf-8",
+        )
+    else:
+        archive = EPISODIOS_SITE_DIR / "index.html"
+        if archive.exists():
+            archive.unlink()
+
+    for child in EPISODIOS_SITE_DIR.iterdir():
+        if child.is_dir() and child.name not in keep_dirs:
+            shutil.rmtree(child)
 
 
 def write_outputs(data: dict) -> None:
     now = rfc2822_now()
+    enriched = [enrich(ep) for ep in data["episodios"]]
+    write_chapters_and_transcripts(enriched)
     FEED_FILE.write_text(build_feed(data["episodios"], now), encoding="utf-8")
-    INDEX_FILE.write_text(build_index(data["episodios"]), encoding="utf-8")
-    print(f"Escritos {FEED_FILE} y {INDEX_FILE} ({len(data['episodios'])} episodios).")
+    write_site(enriched)
+    print(
+        f"Escritos {FEED_FILE}, {INDEX_FILE}, capítulos/transcripciones y "
+        f"páginas de episodio ({len(data['episodios'])} episodios)."
+    )
 
 
-def agregar(fecha: str, descripcion: str, titulo: str | None, pubdate: str | None, fuente: Path) -> None:
+def agregar(
+    fecha: str,
+    descripcion: str,
+    titulo: str | None,
+    pubdate: str | None,
+    fuente: Path,
+    titulo_web: str | None = None,
+) -> None:
     if not descripcion.strip():
         raise SystemExit("Necesito --descripcion (1 o 2 oraciones, del contenido real del episodio).")
     src = fuente / fecha / f"flash-tech-{fecha}-producido.mp3"
@@ -395,6 +347,7 @@ def agregar(fecha: str, descripcion: str, titulo: str | None, pubdate: str | Non
     dest_name = f"flash-tech-{fecha}-producido.mp3"
     dest = AUDIO_DIR / dest_name
     shutil.copy2(src, dest)
+    copy_episode_meta(fecha, fuente)
 
     if pubdate:
         pd = pubdate
@@ -411,6 +364,10 @@ def agregar(fecha: str, descripcion: str, titulo: str | None, pubdate: str | Non
         "archivo": dest_name,
         "pubDate": pd,
     }
+    if titulo_web:
+        entry["titulo_web"] = titulo_web.strip()
+    elif existing and existing[0].get("titulo_web"):
+        entry["titulo_web"] = existing[0]["titulo_web"]
     if existing:
         data["episodios"] = [e for e in data["episodios"] if e["fecha"] != fecha]
         print(f"Actualizo el episodio {fecha}.")
@@ -434,9 +391,14 @@ def validate() -> int:
     ns = {
         "itunes": "http://www.itunes.com/dtds/podcast-1.0.dtd",
         "atom": "http://www.w3.org/2005/Atom",
+        "podcast": "https://podcastindex.org/namespace/1.0",
     }
     if root.tag != "rss" or root.get("version") != "2.0":
         errors.append("La raíz no es rss version=2.0")
+    if root.get("{https://podcastindex.org/namespace/1.0}podcast") is not None:
+        pass  # xmlns is attribute, checked below
+    if "podcastindex.org/namespace/1.0" not in text:
+        errors.append("Falta xmlns:podcast del Podcasting 2.0")
     channel = root.find("channel")
     if channel is None:
         errors.append("Falta channel")
@@ -463,13 +425,30 @@ def validate() -> int:
     img = channel.find("itunes:image", ns)
     if img is None or not (img.get("href") or "").startswith(BASE_URL):
         errors.append("itunes:image href no apunta a BASE_URL")
+    if img is not None and not (img.get("href") or "").endswith("/cover.jpg"):
+        errors.append("itunes:image debería apuntar a /cover.jpg")
     self_link = channel.find("atom:link", ns)
     if self_link is None or self_link.get("rel") != "self" or self_link.get("href") != f"{BASE_URL}/feed.xml":
         errors.append("atom:link rel=self incorrecto")
 
-    # El feed no debe mencionar el dominio viejo .com
     if "victorsnz.com" in text:
         errors.append("El feed todavía menciona victorsnz.com; debe ser victorsnz.dev")
+
+    if not COVER_FILE.is_file():
+        errors.append("Falta public/cover.jpg")
+    else:
+        # Cabecera JPEG: verificar dimensiones mínimas Apple (1400) leyendo SOF
+        raw = COVER_FILE.read_bytes()
+        sof = raw.find(b"\xff\xc0")
+        if sof < 0:
+            sof = raw.find(b"\xff\xc2")
+        if sof >= 0:
+            h = int.from_bytes(raw[sof + 5 : sof + 7], "big")
+            w = int.from_bytes(raw[sof + 7 : sof + 9], "big")
+            if w < 1400 or h < 1400:
+                errors.append(f"cover.jpg es {w}×{h}; Apple pide ≥1400")
+            if w != h:
+                errors.append(f"cover.jpg no es cuadrada ({w}×{h})")
 
     items = channel.findall("item")
     if not items:
@@ -506,7 +485,6 @@ def validate() -> int:
         if not length or not length.isdigit() or int(length) <= 0:
             errors.append(f"{title}: enclosure length inválido: {length!r}")
         else:
-            # cotejar con el archivo local
             name = url.rsplit("/", 1)[-1] if url else ""
             path = AUDIO_DIR / name
             if path.is_file() and path.stat().st_size != int(length):
@@ -515,18 +493,98 @@ def validate() -> int:
                 errors.append(f"{title}: el enclosure parece una copia de respaldo Elena")
         if not dur or not all(p.isdigit() for p in dur.split(":")):
             errors.append(f"{title}: itunes:duration inválido: {dur!r}")
+
+        # Capítulos / transcripción si hay secciones o guion
+        fecha = None
+        if guid.startswith("tag:flashtech.victorsnz.dev,") and guid.endswith(":episodio"):
+            fecha = guid[len("tag:flashtech.victorsnz.dev,") : -len(":episodio")]
+        if fecha and load_secciones(fecha):
+            ch = item.find("podcast:chapters", ns)
+            if ch is None:
+                errors.append(f"{title}: tiene secciones.json pero falta podcast:chapters")
+            else:
+                href = ch.get("url") or ""
+                if href != f"{BASE_URL}/chapters/{fecha}.json":
+                    errors.append(f"{title}: podcast:chapters url incorrecta: {href}")
+                if ch.get("type") != "application/json+chapters":
+                    errors.append(f"{title}: podcast:chapters type incorrecto")
+                local = CHAPTERS_DIR / f"{fecha}.json"
+                if not local.is_file():
+                    errors.append(f"{title}: falta archivo local {local}")
+                else:
+                    try:
+                        payload = json.loads(local.read_text(encoding="utf-8"))
+                        if payload.get("version") != "1.2.0" or not payload.get("chapters"):
+                            errors.append(f"{title}: chapters.json inválido")
+                    except json.JSONDecodeError as e:
+                        errors.append(f"{title}: chapters.json mal formado: {e}")
+        if fecha and (load_secciones(fecha) or load_guion_paragraphs(fecha)):
+            tr = item.find("podcast:transcript", ns)
+            # Guion solo (sin tiempos) también genera VTT degradado
+            if load_guion_paragraphs(fecha):
+                if tr is None:
+                    errors.append(f"{title}: hay guion pero falta podcast:transcript")
+                else:
+                    href = tr.get("url") or ""
+                    if href != f"{BASE_URL}/transcripts/{fecha}.vtt":
+                        errors.append(f"{title}: podcast:transcript url incorrecta: {href}")
+                    if tr.get("type") != "text/vtt":
+                        errors.append(f"{title}: podcast:transcript type incorrecto")
+                    if (tr.get("language") or "") != "es":
+                        errors.append(f"{title}: podcast:transcript language debería ser es")
+                    local = TRANSCRIPTS_DIR / f"{fecha}.vtt"
+                    if not local.is_file():
+                        errors.append(f"{title}: falta {local}")
+                    else:
+                        body = local.read_text(encoding="utf-8")
+                        if not body.startswith("WEBVTT"):
+                            errors.append(f"{title}: VTT no empieza con WEBVTT")
+
         if guid in by_guid:
             del by_guid[guid]
 
     if by_guid:
         errors.append("Hay episodios en episodios.json que no están en el feed: " + ", ".join(by_guid))
 
+    if not INDEX_FILE.is_file():
+        errors.append("Falta index.html")
+    else:
+        idx = INDEX_FILE.read_text(encoding="utf-8")
+        if 'class="hero"' not in idx:
+            errors.append("index.html no parece el rediseño (falta .hero)")
+        if "ada_hero_pose" not in idx:
+            errors.append("index.html no incluye a Ada")
+        if "assets/logo.png" not in idx:
+            errors.append("index.html no incluye el logo")
+
+    for ep in data["episodios"]:
+        page = EPISODIOS_SITE_DIR / ep["fecha"] / "index.html"
+        if not page.is_file():
+            errors.append(f"Falta página de episodio {page}")
+
+    if len(data["episodios"]) > 6:
+        if not (EPISODIOS_SITE_DIR / "index.html").is_file():
+            errors.append("Falta /episodios/index.html del archivo completo")
+
+    for asset in (
+        SITE_DIR / "assets" / "logo.png",
+        SITE_DIR / "assets" / "ada_hero_pose.webp",
+        SITE_DIR / "assets" / "ada_hero_pose.png",
+        SITE_DIR / "assets" / "site.css",
+        SITE_DIR / "assets" / "site.js",
+    ):
+        if not asset.is_file():
+            errors.append(f"Falta asset {asset.relative_to(REPO_DIR)}")
+
     if errors:
         print("Validación: FALLÓ")
         for err in errors:
             print(" -", err)
         return 1
-    print(f"Validación: OK ({len(items)} episodios, XML bien formado, tags de podcast presentes).")
+    print(
+        f"Validación: OK ({len(items)} episodios, XML bien formado, "
+        f"capítulos/transcripciones y sitio presentes)."
+    )
     return 0
 
 
@@ -537,6 +595,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--fecha", help="YYYY-MM-DD")
     ap.add_argument("--descripcion", help="1 o 2 oraciones, del contenido real")
     ap.add_argument("--titulo", default=None)
+    ap.add_argument("--titulo-web", default=None, dest="titulo_web", help="Titular corto para la web")
     ap.add_argument("--pubdate", default=None, help="RFC 2822; si se omite, se usa la fecha de modificación del MP3")
     ap.add_argument("--fuente", type=Path, default=DEFAULT_SRC, help="Carpeta raíz con subcarpetas YYYY-MM-DD")
     ap.add_argument("--validar", action="store_true", help="Valida feed.xml y sale con código 0 o 1")
@@ -545,7 +604,14 @@ def main(argv: list[str] | None = None) -> int:
     if args.agregar:
         if not args.fecha:
             raise SystemExit("--agregar requiere --fecha YYYY-MM-DD")
-        agregar(args.fecha, args.descripcion or "", args.titulo, args.pubdate, args.fuente)
+        agregar(
+            args.fecha,
+            args.descripcion or "",
+            args.titulo,
+            args.pubdate,
+            args.fuente,
+            titulo_web=args.titulo_web,
+        )
         return validate()
     if args.regenerar:
         data = load_episodios()

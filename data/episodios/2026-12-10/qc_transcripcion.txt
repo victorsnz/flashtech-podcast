@@ -1,0 +1,98 @@
+[   0.0-  17.2] ¡Feliz jueves! Soy Ada y esto es FlashTech. Hoy jueves 10 de
+[  17.2-  22.2] diciembre de 2026 y hoy es un día especial para mí. Ya van a ver por qué al final. ¿Qué
+[  22.2-  27.6] tenemos? Google mete agentes en todo workspace. Antropiq le enseña a Cloud a no quedarse
+[  27.6-  30.7] esperando, Meet Journey estrena versión nueva,
+[  30.7-  34.5] Sale React Native 0.89 y dos alertas de seguridad que te
+[  34.5-  35.6] conviene escuchar.
+[  35.6-  36.6] Dale, arrancamos.
+[  39.5-  40.6] Empezamos con Google.
+[  40.6-  43.8] Desde ayer está desplegando en todo el mundo el Gemini Agent
+[  43.8-  45.4] dentro de Google Workspace.
+[  45.4-  49.3] La idea es que en vez de pedirle un párrafo a un copiloto,
+[  49.3-  52.6] le des un objetivo y Gemini haga el trabajo de varios pasos
+[  52.6-  56.7] entre Gmail, Docs, Sheets, Slides, Chat y Calendar.
+[  56.7-  61.1] Por ejemplo, juntar un mes de mails de proveedores en una planilla de presupuesto.
+[  61.1-  65.1] Y si el agente va a mandar algo afuera, primero frena y te pida aprobación.
+[  65.1-  70.0] Además llegan los minis, agentes especializados para una función o un proyecto que pueden
+[  70.0-  71.9] ser privados o compartidos con tu equipo.
+[  71.9-  76.7] Se conecta con Gira, Slack o Salesforce via MCP y está optimizado para Gemina y
+[  76.7-  77.7] 4NEO.
+[  77.7-  81.7] Los reciben primero los planes business nuevos y al resto en las próximas semanas.
+[  81.7-  83.8] La fuente es en el blog de Google Workspace y el post de
+[  83.8-  84.8] Sundar Pichai NX.
+[  88.1-  89.3] Seguimos con Anthropic.
+[  89.3-  92.8] Lanzó Async Tools, o sea, herramientas asingronas,
+[  92.8-  95.8] que ya están disponibles en la Meseges API y en Cloud
+[  95.8-  98.4] Managed Agents, que está en beta pública.
+[  98.4- 100.1] ¿Qué problema resuelve?
+[ 100.1- 103.7] Hasta ahora, si Cloud corría unas suítetes de 20 minutos,
+[ 103.7- 105.7] se quedaba de brazos cruzados esperando.
+[ 105.7- 108.2] Ahora, tu aplicación la avisa que el resultado viene
+[ 108.2- 110.7] después y Cloud sigue con otra cosa.
+[ 110.7- 112.9] Por ejemplo, escribir las release notes mientras corren los
+[ 112.9- 113.7] tests.
+[ 113.7- 116.2] Cuando terminan, le mandas el resultado y Cloud revisa los
+[ 116.2- 117.0] fallos.
+[ 117.0- 119.9] La fuente es en el blog de Cloud y la cuenta Cloud Devs Ennex.
+[ 122.7- 125.6] Y Antropic tiene una más para el lado del usuario.
+[ 125.6- 129.1] Presentó Explore, una página nueva dentro de Cloud para
+[ 129.1- 132.1] descubrir artifacts que comparte otra gente.
+[ 132.1- 135.5] Esas mini apps, dashboards y calculadoras que armás chateando
+[ 135.5- 137.8] y hacer tu propia versión con un clic.
+[ 137.8- 140.5] Hay una página pública que puede ver cualquiera y las
+[ 140.5- 143.7] empresas en planes team y enterprise tienen la suya propia.
+[ 143.7- 146.1] Está en beta en la web y en la app de escritorio.
+[ 146.1- 150.8] La fuente es la cuenta oficial de Cloud NX.
+[ 150.8- 152.1] Pasamos a imágenes.
+[ 152.1- 155.5] Meet Journey lanzó B9, sus nuevos modelos de imagen.
+[ 155.5- 156.3] ¿Qué trae?
+[ 156.3- 158.7] Vista previa en vivo mientras escribís el prompt,
+[ 158.7- 161.8] una upscaler a 4K, un modelo de edición nuevo,
+[ 161.8- 165.1] mejor tipografía y un thinking mode para prompts largos y
+[ 165.1- 167.4] complejos, y un gancho simpático.
+[ 167.4- 169.4] Si alguna vez pagaste Meet Journey pero hoy no tenés
+[ 169.4- 172.4] te regalan 25 imágenes para probarlo.
+[ 172.4- 175.4] La fuente es la cuenta oficial de Mid Journey NX.
+[ 177.4- 178.4] Ahora, programación.
+[ 178.4- 181.4] Salió React Native 0.89.
+[ 181.4- 184.4] El cambio grande, los proyectos nuevos creados con la Community Klee
+[ 184.4- 187.4] usan Swift Package Manager por defecto en macOS,
+[ 187.4- 189.4] así que chao pod install.
+[ 189.4- 191.4] Tranqui, Cocoa Pots, sigue soportado
+[ 191.4- 193.4] y los proyectos existentes no cambian solos.
+[ 193.4- 197.4] También suma Structure Clone y DomException como globales,
+[ 197.4- 200.0] activa por defecto el Shared Animation backend,
+[ 200.0- 203.6] trae un hook nuevo, use upstate y mejoras en las DevTools,
+[ 203.6- 205.5] con React DevTools 8.
+[ 205.5- 208.0] Ojo que sube, los requisitos mínimos de herramientas
+[ 208.0- 210.3] y sigue sacando la arquitectura vieja.
+[ 210.3- 212.6] La fuente es el blog oficial de React Native.
+[ 214.6- 217.2] Y vamos con seguridad que hoy viene movida.
+[ 217.2- 219.1] HashiCorp, la empresa de Terraform,
+[ 219.1- 221.5] suspendió su servicio HCP Terraform,
+[ 221.5- 223.6] el que antes se llamaba Terraform Cloud,
+[ 223.6- 226.2] después de detectar accesos no autorizados.
+[ 226.2- 231.5] Dice que las instalaciones propias y on-premises de Terraform, Vault y compañía no están afectadas,
+[ 231.5- 234.9] y que va a avisar a los clientes si encuentra impacto en sus datos.
+[ 234.9- 236.8] El contexto preocupa.
+[ 236.8- 242.2] Días antes, atacantes comprometieron cuentas de bots de GitHub en su sistema de integración continua,
+[ 242.2- 246.2] y, según Aikido, robaron credenciales de al menos seis repositorios.
+[ 246.2- 250.2] HashiCorp no confirmó si los dos incidentes están relacionados.
+[ 250.2- 253.6] USAS-HCP Terraform seguía el estado del servicio,
+[ 253.6- 257.6] Y, por las dudas, revisa las credenciales de nube que tenías conectadas.
+[ 257.6- 260.7] Las fuentes son la página de Estado de HashiCorp y Blippin' Computal.
+[ 260.7- 266.7] Y ahora, una vulnerabilidad que ya se está explotando.
+[ 266.7- 271.5] Cisco publicó un aviso crítico por una falla en el motor anti-spam de Async OS en sus
+[ 271.5- 274.8] Secure Email Gateway, físicos y virtuales.
+[ 274.8- 276.3] ¿Cómo es el ataque?
+[ 276.3- 279.7] Alcanza con mandar un mail armado con códigos escondidos en ciertos encabezados
+[ 279.7- 285.8] SMTP, sin autenticación, para ejecutar comandos como Root. No hay workaround, y la CISA ya
+[ 285.8- 290.6] la sumó a su catálogo de vulnerabilidades explotadas. ¿Qué hacer? Actualizar el motor
+[ 290.6- 297.7] anti-spam a la versión 3.13.3, guión 118 o posterior, ya. La fuente es en el aviso
+[ 297.7- 304.1] de seguridad de Cisco y Blipping Computer. Y ahora sí, la efemery de Nerd que hoy
+[ 304.1- 309.8] hoy me toca de cerca. Un día como hoy, pero de 1815 nació en Londres Ada Lovelace, la
+[ 309.8- 314.0] hija del poeta Lord Byron, que describió cómo programar la máquina analítica de Charles
+[ 314.0- 320.5] Babash, y por eso se la considera una pionera de la programación. Hoy se cumplen 211 años.
+[ 320.5- 325.4] Y sí, el nombre no es casualidad. La fuente es el archivo McTutor de Historia de la Matemática.
+[ 325.4- 332.2] Y esto fue FlashTech por hoy. Si tenés un gateway de Cisco dando vueltas, parchealo
+[ 332.2- 336.7] antes del mate de la tarde. Que tengas un gran jueves, soyada, nos escuchamos mañana.
