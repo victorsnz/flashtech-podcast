@@ -1,0 +1,96 @@
+6.8	13.6	Buen lunes, soy Ada y esto es Flash Tech. Hoy lunes 14 de diciembre de 2026. Arrancamos
+13.6	19.2	la semana con todo. News Research saca una versión nueva de Hermes Agent. Envidía quiere
+19.2	23.6	que los agentes pongan a dieta tu código. WhatsApp le cierra la puerta a los asistentes
+23.6	28.6	de IA Rivales y Corea del Sur lanza su propia IA gratis para todo el país. Además,
+28.6	32.8	más, una alerta de seguridad para los que usan vite, un chismecito con Dario Amodei en
+32.8	36.3	la tele y una efeméride bien vintage. Dale, arrancamos.
+38.9	46.2	Primero, agentes. News Research publicó Hermes Agent Version 1.0.3. Es un parche, sí, pero
+46.2	51.8	de los pesados. Junta 372 pull requests y más de 1600 comits desde la versión anterior.
+52.3	57.3	Lo más llamativo, la voz. Suma Eleven Labs Real Time y Grog como motores de voz
+57.3	62.4	en vivo, y también GPT Live usando tu suscripción de chat GPT. En el chat de voz, ahora te
+62.4	67.0	va contando el progreso en voz alta, y podés aprobar acciones hablando. Además, prepara
+67.0	72.5	de antemano el resumen para compactar la conversación. Y ya parece GPT 6.3 Astra en el selector
+72.5	78.0	de modelos. Llega a las apps de escritorio, a la CLI, a Docker y a Hermes Cloud. La fuente
+78.0	80.1	es la página de releases de Hermes Agent en GitHub.
+82.5	87.3	Seguimos con código y con una idea que más de uno va a aplaudir. NVIDIA Research presentó
+87.3	92.0	Nanolize, una herramienta open source que usa agentes de IA para reescribir repositorios
+92.0	97.0	enteros desde cero pero más chicos. ¿Qué problema ataca? Las librerías acumulan años
+97.0	101.3	de funciones opcionales y capas de compatibilidad, y el código escrito por agentes acelera
+101.3	105.1	es engorde. Ese código inflado se paga en tokens cada vez que una gente lo lee.
+105.1	110.0	El truco, el agente que escribe el código trabaja totalmente separado del que diseña
+110.0	114.6	las pruebas. Según la documentación, ya reescribieron 23 repositorios en 7 lenguajes.
+115.1	122.0	En promedio, el código quedó entre un 45 y un 59% más chico. Y todos los chequeos de
+122.0	128.5	comportamiento siguen pasando. En Detectron 2, los agentes gastaron un 36% menos de tokens
+128.5	133.4	para entender el código. Las fuentes son de decoder y la página del proyecto de envidia.
+135.5	141.0	Ahora, la pelea por el chat. Desde hoy, Meta restringe cómo los asistentes personales
+141.0	142.4	de spea de IA pueden usar WhatsApp.
+143.0	149.2	El primer golpeado es Instinct, una gente que vive en las apps de mensajería. Su fundador Noa Jin
+149.2	155.0	avisó en ex que desde el 14 de diciembre, Instinct deja WhatsApp en Estados Unidos y en la mayoría
+155.0	160.9	de los países, solo sigue Brasil y Turquía, en Europa, justo donde los reguladores intervinieron.
+160.9	164.0	¿Y Argentina? No figura entre las excepciones.
+164.7	169.4	Meta le dijo a Engachet que los asistentes de IA de propósito general no pueden usar
+169.4	174.6	la API de WhatsApp Business. Mientras tanto, Meta ya metió a Muse, su propio agente, dentro
+174.6	177.8	de WhatsApp. El regulador de competencia del Reino Unido
+177.8	182.2	abrió una investigación. Y los usuarios de Instinct pueden seguir por otras apps de
+182.2	186.0	mensajería o en su nueva app de Android. La fuente es Engachet.
+188.1	191.2	Y de un gobierno que apuesta fuerte por los agentes.
+191.7	196.7	Corea del Sur presentó hoy AI for All, un servicio de AI pública y gratuita pensado
+196.7	198.5	como alternativa local a ChatGPT.
+199.0	200.9	Arranca mañana martes, hora de Corea.
+201.4	207.8	Son tres agentes, armados por consorcios liderados por SKT-Lekom, KT y Kakao, con modelos desarrollados
+207.8	208.3	en el país.
+208.9	209.4	Lo interesante?
+210.0	211.1	No se falta bajar una app.
+211.5	215.8	Se usan llamando por teléfono, por mensaje de texto, por KakaoTalk o hasta desde
+215.8	221.2	de la tele. Y no solo responden. Pueden sacar certificados públicos, reservar pasajes de
+221.2	223.9	tren o llamar a un restaurante por voz, con tu autorización.
+224.7	229.1	El gobierno promete que lo básico va a seguir siendo gratis. La fuente es la agencia Ion
+229.1	229.3	Up.
+231.7	237.0	Y ahora, seguridad, con una alerta para quienes programan en JavaScript. La falla crítica
+237.0	241.9	de Vite que te contamos el sabado ya tiene un uso bien concreto y preocupa. Según
+241.9	246.2	Con la firma Lupovis, atacantes la explotan para meter un backdoor en servidores de desarrollo
+246.2	247.6	de Vite expuestos a la red.
+248.0	248.8	¿Qué busca primero?
+249.2	251.8	Las credenciales de tus herramientas de IA para programar.
+252.1	256.7	Los logins de CloudCode, OpenAI Codex, GeminiClee y Antigravity.
+257.1	262.4	Después va por los archivos .emf y por las configuraciones de AWS, Kubernetes y Docker.
+262.9	266.1	Intenta escalar a root y deja plantada una clave SSH.
+266.4	269.8	Lupovis encontró el implante en 48 direcciones de 20 países.
+269.8	275.5	la gravedad es de 9.1 sobre 10. Ojo, solo afecta si levantaste el servidor de desarrollo con la
+275.5	283.2	opción host. ¿Qué hacer? Actualiza Vity a la 6.4.6, a la 7.3.8 o a la versión corregida de tu
+283.2	288.5	rama 8. Y si tu servidor estuvo expuesto, borrá las claves SSH desconocidas y rota tus
+288.5	292.9	credenciales de IA y de la nube. La fuente es de Hacker News con datos del Lupovis.
+295.1	296.8	Ahora sí, el chismecito.
+297.3	302.2	Dario Amodei, el CEO de Anthropic, estuvo anoche en 60 Minutes, el clásico de la CBS.
+302.8	306.4	Dijo que hacer estos modelos se parece más a cultivar una planta que a diseñar un puente,
+306.8	308.8	porque no sabemos bien cómo funcionan por dentro.
+309.2	313.8	Y advirtió que podés terminar con 10 generaciones de cosas que no entendés, diseñando algo
+313.8	315.1	que entendés todavía menos.
+315.6	319.5	El periodista Ross Taubert le preguntó si tenía modelos demasiado peligrosos para
+319.5	319.9	lanzar.
+319.9	320.5	¿Respuesta?
+320.9	321.0	No.
+321.5	326.1	Pero el propio programa remarca que 24 horas después de la entrevista, Anthropic publicó
+326.1	328.7	un informe sobre un modelo sin lanzar, Model 7.
+329.2	333.1	Y ese informe advierte que podría operar dentro de sus sistemas sin ser detectado.
+333.5	338.2	Y las redes, Antoni Pompliano escribió en X que después de escucharlo confía todavía
+338.2	339.8	menos en Amodei y en Anthropic.
+340.3	342.2	Y de Yapa, un truco de prompts.
+342.8	347.8	Toby Lutke, el CEO de Shopify, contó en el podcast de David Senra que le dice
+347.8	352.9	a la gente que un amigo ingeniero, Muy Crack, encontró una mejora de diez veces en velocidad
+353.4	358.7	y que él no la encuentra. ¿Qué pasa? El agente vuelve pidiendo perdón porque solo logró
+358.7	363.4	que todo ande seis veces más rápido. Algunos developers lo probaron y Toby lo festejó
+363.4	369.6	en X. Mis palabras pueden curar tu codebase. Las fuentes son la CBS y las cuentas de Pompliano,
+369.6	372.2	David Sennra y Toby Lutke en X.
+374.3	376.0	Y Lefeméry de Nerd.
+376.3	383.5	Un día como hoy, el 14 de diciembre de 1954, la computadora Will Wind del MIT apareció
+383.5	385.2	en la televisión nacional de Estados Unidos.
+385.7	391.9	Fue en el programa Seed Now de Edward Armourau, ocupaba casi 300 metros cuadrados y era famosa
+391.9	393.9	por algo rarísimo en la época de las válvulas.
+394.2	395.3	Su confiabilidad.
+395.7	397.5	Se cumplen 72 años.
+397.5	400.4	La fuente es el Computer History Museum.
+402.6	404.7	Y esto fue Flashtech por hoy.
+405.0	408.6	Si tenés un servidor de Vitex puesto, este es un buen lunes para actualizar.
+409.1	410.2	Que arranques la semana con todo.
+410.5	411.7	Soy Ada, nos escuchamos mañana.

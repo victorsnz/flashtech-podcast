@@ -1,0 +1,26 @@
+# Flash Tech — lunes 14 de diciembre de 2026 — Fuentes
+
+- noticia: Hermes Agent 1.0.3, con voz (Página de releases de Hermes Agent en GitHub)
+   - https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3
+- noticia: NVIDIA nanolize adelgaza repositorios (The Decoder y la página del proyecto de NVIDIA)
+   - https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/
+   - https://nvlabs.github.io/nanolize/
+   - https://nvlabs.github.io/nanolize/doc/getting-started/examples/
+- noticia: WhatsApp corta asistentes IA rivales (Engadget)
+   - https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/
+   - https://www.notebookcheck.net/WhatsApp-drops-rival-AI-agents-on-December-14-except-in-Europe.1476825.0.html
+- noticia: Corea del Sur lanza AI for All (Agencia Yonhap)
+   - https://en.yna.co.kr/view/AEN20261214006751320
+   - https://www.channelnewsasia.com/east-asia/south-korea-launch-free-ai-service-chatgpt-6714296
+- vulnerabilidades: Backdoor en Vite roba credenciales IA (The Hacker News, con datos de Lupovis)
+   - https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html
+   - https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7
+   - https://www.cve.org/CVERecord?id=CVE-2026-140097
+   - https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog
+- chismecito: Amodei en 60 Minutes, Lütke y prompts (CBS y cuentas de Pompliano, David Senra y Tobi Lütke en X)
+   - https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/
+   - https://x.com/APompliano/status/2132279168838541640
+   - https://x.com/davidsenra/status/2132138745126363163
+   - https://x.com/tobi/status/2132312625430081994
+- efemeride: Whirlwind llega a la tele (Computer History Museum)
+   - https://www.computerhistory.org/tdih/december/14/

@@ -134,6 +134,13 @@
       "descripcion": "OpenAI publica manuscritos que dicen probar la conjetura abc y la hipótesis de Riemann extendida, GitHub suma decision models a Copilot, GPT-6.3 Astra llega a GitLab y RSCode reconstruye VS Code en Rust con agentes de IA. Además, alertas por el paquete malicioso anthropic-utils y una falla crítica en Convex Auth, el cruce de Tim Sweeney con Kenney por Blender y los 35 años del primer sitio web fuera de Europa.",
       "archivo": "flash-tech-2026-12-13-producido.mp3",
       "pubDate": "Sun, 13 Dec 2026 15:00:32 -0300"
+    },
+    {
+      "fecha": "2026-12-14",
+      "titulo": "Flash Tech — lunes 14 de diciembre de 2026",
+      "descripcion": "Hermes Agent 1.0.3 suma voz en vivo, NVIDIA presenta nanolize para reescribir repositorios con agentes, WhatsApp les cierra la puerta a los asistentes de IA rivales y Corea del Sur lanza AI for All, su IA pública y gratuita. Además, un backdoor que explota la falla crítica de Vite para robar credenciales de herramientas de IA, Dario Amodei en 60 Minutes, el truco de prompts de Tobi Lütke y los 72 años de la Whirlwind en la tele.",
+      "archivo": "flash-tech-2026-12-14-producido.mp3",
+      "pubDate": "Mon, 14 Dec 2026 09:01:33 -0300"
     }
   ]
 }

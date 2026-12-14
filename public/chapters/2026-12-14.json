@@ -1,0 +1,57 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.8,
+      "title": "Flash Tech, lunes 14 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 38.9,
+      "title": "Hermes Agent 1.0.3, con voz",
+      "toc": true,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3"
+    },
+    {
+      "startTime": 82.5,
+      "title": "NVIDIA nanolize adelgaza repositorios",
+      "toc": true,
+      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/"
+    },
+    {
+      "startTime": 135.5,
+      "title": "WhatsApp corta asistentes IA rivales",
+      "toc": true,
+      "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+    },
+    {
+      "startTime": 188.1,
+      "title": "Corea del Sur lanza AI for All",
+      "toc": true,
+      "url": "https://en.yna.co.kr/view/AEN20261214006751320"
+    },
+    {
+      "startTime": 231.7,
+      "title": "Backdoor en Vite roba credenciales IA",
+      "toc": true,
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+    },
+    {
+      "startTime": 295.1,
+      "title": "Amodei en 60 Minutes, Lütke y prompts",
+      "toc": true,
+      "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/"
+    },
+    {
+      "startTime": 374.3,
+      "title": "Whirlwind llega a la tele",
+      "toc": true,
+      "url": "https://www.computerhistory.org/tdih/december/14/"
+    },
+    {
+      "startTime": 402.6,
+      "title": "Cierre de lunes",
+      "toc": true
+    }
+  ]
+}

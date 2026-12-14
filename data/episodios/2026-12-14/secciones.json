@@ -1,0 +1,144 @@
+[
+  {
+    "inicio": 6.8,
+    "tipo": "apertura",
+    "titular": "Flash Tech, lunes 14 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 38.9,
+    "tipo": "noticia",
+    "titular": "Hermes Agent 1.0.3, con voz",
+    "fuente": "Página de releases de Hermes Agent en GitHub",
+    "urls": [
+      {
+        "label": "Hermes Agent v1.0.3 — release en GitHub",
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3"
+      }
+    ],
+    "cifra": "372 pull requests"
+  },
+  {
+    "inicio": 82.5,
+    "tipo": "noticia",
+    "titular": "NVIDIA nanolize adelgaza repositorios",
+    "fuente": "The Decoder y la página del proyecto de NVIDIA",
+    "urls": [
+      {
+        "label": "The Decoder — Nanolize",
+        "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/"
+      },
+      {
+        "label": "nanolize — página del proyecto (NVlabs)",
+        "url": "https://nvlabs.github.io/nanolize/"
+      },
+      {
+        "label": "nanolize — ejemplos y resultados",
+        "url": "https://nvlabs.github.io/nanolize/doc/getting-started/examples/"
+      }
+    ],
+    "cifra": "45–59 % menos código"
+  },
+  {
+    "inicio": 135.5,
+    "tipo": "noticia",
+    "titular": "WhatsApp corta asistentes IA rivales",
+    "fuente": "Engadget",
+    "urls": [
+      {
+        "label": "Engadget — Meta bloquea a Instinct en WhatsApp",
+        "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+      },
+      {
+        "label": "Notebookcheck — WhatsApp deja afuera agentes rivales el 14/12",
+        "url": "https://www.notebookcheck.net/WhatsApp-drops-rival-AI-agents-on-December-14-except-in-Europe.1476825.0.html"
+      }
+    ]
+  },
+  {
+    "inicio": 188.1,
+    "tipo": "noticia",
+    "titular": "Corea del Sur lanza AI for All",
+    "fuente": "Agencia Yonhap",
+    "urls": [
+      {
+        "label": "Yonhap — AI for All",
+        "url": "https://en.yna.co.kr/view/AEN20261214006751320"
+      },
+      {
+        "label": "CNA — servicio gratuito desde el martes",
+        "url": "https://www.channelnewsasia.com/east-asia/south-korea-launch-free-ai-service-chatgpt-6714296"
+      }
+    ]
+  },
+  {
+    "inicio": 231.7,
+    "tipo": "vulnerabilidades",
+    "titular": "Backdoor en Vite roba credenciales IA",
+    "fuente": "The Hacker News, con datos de Lupovis",
+    "urls": [
+      {
+        "label": "The Hacker News — backdoor vía Vite",
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+      },
+      {
+        "label": "GHSA-p4f5-76q4-ffq7 (Vite)",
+        "url": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7"
+      },
+      {
+        "label": "CVE-2026-140097",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-140097"
+      },
+      {
+        "label": "CISA KEV — alta del 11/12",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
+      }
+    ],
+    "cifra": "9,1/10"
+  },
+  {
+    "inicio": 295.1,
+    "tipo": "chismecito",
+    "titular": "Amodei en 60 Minutes, Lütke y prompts",
+    "fuente": "CBS y cuentas de Pompliano, David Senra y Tobi Lütke en X",
+    "urls": [
+      {
+        "label": "CBS — transcripción de 60 Minutes con Dario Amodei",
+        "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/"
+      },
+      {
+        "label": "Anthony Pompliano en X",
+        "url": "https://x.com/APompliano/status/2132279168838541640"
+      },
+      {
+        "label": "David Senra: el prompt de Tobi Lütke",
+        "url": "https://x.com/davidsenra/status/2132138745126363163"
+      },
+      {
+        "label": "Tobi Lütke: “my words can heal your codebase”",
+        "url": "https://x.com/tobi/status/2132312625430081994"
+      }
+    ]
+  },
+  {
+    "inicio": 374.3,
+    "tipo": "efemeride",
+    "titular": "Whirlwind llega a la tele",
+    "fuente": "Computer History Museum",
+    "urls": [
+      {
+        "label": "Computer History Museum — 14 de diciembre",
+        "url": "https://www.computerhistory.org/tdih/december/14/"
+      }
+    ],
+    "cifra": "72 años"
+  },
+  {
+    "inicio": 402.6,
+    "tipo": "cierre",
+    "titular": "Cierre de lunes",
+    "fuente": "",
+    "urls": []
+  }
+]
