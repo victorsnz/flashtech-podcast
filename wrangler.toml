@@ -17,4 +17,4 @@ binding = "ASSETS"
 html_handling = "auto-trailing-slash"
 not_found_handling = "404-page"
 # Audio (Range 206), feed/MIME de capítulos y rutas limpias (Worker redirige bare → /).
-run_worker_first = ["/audio/*", "/feed.xml", "/chapters/*", "/transcripts/*", "/episodios/*", "/como-se-hace", "/como-se-hace/"]
+run_worker_first = ["/audio/*", "/feed.xml", "/chapters/*", "/transcripts/*", "/episodios/*", "/como-se-hace", "/como-se-hace/", "/especiales", "/especiales.xml", "/especiales/*"]

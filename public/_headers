@@ -1,13 +1,22 @@
 /feed.xml
   Content-Type: application/rss+xml; charset=utf-8
 
+/especiales.xml
+  Content-Type: application/rss+xml; charset=utf-8
+
 /audio/*
   Content-Type: audio/mpeg
 
 /chapters/*
   Content-Type: application/json+chapters
 
+/especiales/chapters/*
+  Content-Type: application/json+chapters
+
 /transcripts/*
+  Content-Type: text/vtt; charset=utf-8
+
+/especiales/transcripts/*
   Content-Type: text/vtt; charset=utf-8
 
 /*.webp

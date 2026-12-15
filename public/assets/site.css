@@ -213,3 +213,37 @@ footer a:hover{text-decoration:underline}
   .arch-full li a{grid-template-columns:1fr auto}
   .arch-full .ar-date{grid-column:1/-1}
 }
+
+/* especiales */
+.especiales{padding:var(--s8) var(--s6) 0}
+.esp-index{padding-top:var(--s8);padding-bottom:var(--s9)}
+.esp-head h2{margin-bottom:var(--s2)}
+.esp-grid{display:grid;gap:var(--s5);margin-top:var(--s5)}
+.esp-card{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:var(--s6);align-items:center;background:var(--surface);border:1px solid var(--rule);border-radius:var(--r);overflow:hidden}
+.esp-card-media{display:block;background:var(--ink)}
+.esp-card-img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.esp-card-body{padding:var(--s5) var(--s6) var(--s5) 0}
+.esp-kicker{font:500 13px/1.4 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--link);margin:0 0 var(--s2)}
+.esp-card h3{font:700 28px/1.1 var(--f-display);margin:0 0 var(--s3)}
+.esp-card h3 a{color:var(--text);text-decoration:none}
+.esp-card h3 a:hover{color:var(--link);text-decoration:underline}
+.esp-desc{margin:0 0 var(--s4);color:var(--text-2)}
+.esp-links{margin:0}
+.esp-btn{display:inline-block;background:var(--ink);color:var(--offwhite);text-decoration:none;font-weight:600;padding:10px 16px;border-radius:var(--r)}
+.esp-btn:hover{background:var(--ink-2)}
+.esp-hero .wrap{grid-template-columns:1fr minmax(0,460px);align-items:center}
+.esp-hero-fig{margin:0;padding:var(--s7) 0}
+.esp-hero-banner{display:block;width:100%;height:auto;border-radius:var(--r);border:1px solid var(--ink-line)}
+@media (max-width:1024px){
+  .esp-card{grid-template-columns:minmax(0,320px) 1fr}
+  .esp-hero .wrap{grid-template-columns:1fr 320px}
+}
+@media (max-width:640px){
+  .especiales{padding:var(--s6) var(--s4) 0}
+  .esp-card{grid-template-columns:1fr}
+  .esp-card-body{padding:var(--s4)}
+  .esp-card h3{font-size:24px}
+  .esp-hero .wrap{grid-template-columns:1fr}
+  .esp-hero-fig{padding:0 0 var(--s5);grid-row:1}
+  .esp-hero .hero-main{grid-row:2}
+}

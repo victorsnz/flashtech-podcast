@@ -48,3 +48,36 @@ Después del push, Actions despliega solo. Verificar el run con la API de GitHub
 - `itunes:owner` usa el email de Outlook de Victor (confirmado).
 - Cada MP3 debe pesar menos de 25 MiB (límite de assets de Workers).
 - El Range en `/audio/*` pasa por el Worker porque el pipeline de assets responde 200 con el archivo entero.
+
+## Episodios especiales (feed aparte)
+
+Los especiales que usan canciones de terceros como cortinas van en un **feed aparte**, `https://flashtech.victorsnz.dev/especiales.xml`, que **nunca se envía a Spotify**. El feed principal `feed.xml` no los incluye y no cambia.
+
+- `data/especiales.json` — metadatos de los especiales.
+- `data/especiales/AAAA-MM-DD/` — `guion.txt`, `fuentes.md`, `secciones.json` (mismo contrato que los diarios) y `descripcion-feed.txt`.
+- `public/especiales.xml` — RSS con iTunes y Podcasting 2.0 (chapters y VTT), mismo owner y carátula 3000×3000 que el feed principal, y `<itunes:block>Yes</itunes:block>` en el canal.
+- `public/especiales/` — listado; `public/especiales/AAAA-MM-DD/` — página del especial (reproductor, capítulos, transcripción y fuentes).
+- `public/especiales/chapters/` y `public/especiales/transcripts/` — capítulos y VTT.
+- `public/audio/especial-AAAA-MM-DD.mp3` — audio, bajo `/audio/` para que el Worker responda Range con 206.
+- `public/assets/especiales/` — banner del especial.
+- La home tiene una sección **Especiales** entre `<!-- especiales:start -->` y `<!-- especiales:end -->`. Se vuelve a insertar sola cuando se regenera la home.
+- `scripts/especiales.py` — generación y validación.
+
+### Agregar un especial (solo local; publicar requiere el ok de Victor)
+
+Dejá en `/workspace/flash-tech/AAAA-MM-DD/` el MP3 `flash-tech-AAAA-MM-DD-producido.mp3`, `guion.txt`, `fuentes.md` y `secciones.json` (con los `inicio` en segundos, sacados de una transcripción local con faster-whisper, y las urls tomadas de `fuentes.md`).
+
+```bash
+cd /workspace/flash-tech/feed-repo
+python3 scripts/actualizar_feed.py --especial --fecha AAAA-MM-DD \
+  --descripcion "Descripción del especial." \
+  --titulo "Flash Tech Especial — ..." \
+  --titulo-web "Titular corto" \
+  --pubdate "Fri, 20 Nov 2026 12:00:00 -0300" \
+  --banner /workspace/flash-tech/brand/banner.jpg
+python3 scripts/actualizar_feed.py --validar
+python3 -m unittest discover -s tests
+git diff -- public/feed.xml   # tiene que salir vacío
+```
+
+Si se omite `--pubdate`, se usa el mediodía ART del día del especial (o se conserva el pubDate anterior si ya existía). `--regenerar-especiales` rehace `especiales.xml`, las páginas y la sección de la home sin tocar el feed principal. Los GUID de los especiales son `tag:flashtech.victorsnz.dev,AAAA-MM-DD:especial`.

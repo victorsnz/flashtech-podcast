@@ -1,0 +1,13 @@
+{
+  "especiales": [
+    {
+      "fecha": "2026-11-20",
+      "titulo": "Flash Tech Especial — GTA VI",
+      "descripcion": "Especial de Flash Tech sobre el lanzamiento de GTA VI: los números de ventas, la crítica, la historia del desarrollo, qué hay adentro del juego, las repercusiones, el impacto laboral, cultural y en la industria. Cierra con el chismecito de Musk y Zelnick y la efeméride de Windows 1.0.",
+      "archivo": "especial-2026-11-20.mp3",
+      "pubDate": "Fri, 20 Nov 2026 12:00:00 -0300",
+      "titulo_web": "Especial GTA VI: el lanzamiento, los números y la fiebre",
+      "banner": "assets/especiales/2026-11-20.jpg"
+    }
+  ]
+}

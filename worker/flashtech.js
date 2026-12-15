@@ -27,6 +27,27 @@ export default {
       return withHtmlType(assetResponse);
     }
 
+    // /especiales.xml → RSS del feed de especiales
+    if (path === "/especiales.xml") {
+      const assetResponse = await env.ASSETS.fetch(request);
+      const headers = new Headers(assetResponse.headers);
+      headers.set("Content-Type", "application/rss+xml; charset=utf-8");
+      return new Response(assetResponse.body, {
+        status: assetResponse.status,
+        statusText: assetResponse.statusText,
+        headers,
+      });
+    }
+
+    // /especiales y /especiales/AAAA-MM-DD → una sola redirección a la barra final
+    if (path === "/especiales") {
+      return redirectTo("/especiales/");
+    }
+    const especialMatch = path.match(/^\/especiales\/(\d{4}-\d{2}-\d{2})$/);
+    if (especialMatch) {
+      return redirectTo(`/especiales/${especialMatch[1]}/`);
+    }
+
     // /como-se-hace → once to .../; /como-se-hace/ → 200 HTML
     if (path === "/como-se-hace") {
       return redirectTo("/como-se-hace/");
@@ -85,7 +106,7 @@ export default {
       headers.set("Content-Type", "image/jpeg");
     }
 
-    if (path.startsWith("/chapters/") && path.endsWith(".json")) {
+    if ((path.startsWith("/chapters/") || path.startsWith("/especiales/chapters/")) && path.endsWith(".json")) {
       headers.set("Content-Type", "application/json+chapters");
     } else if (path.endsWith(".json")) {
       headers.set("Content-Type", "application/json; charset=utf-8");

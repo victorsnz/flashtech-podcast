@@ -1,0 +1,127 @@
+[
+  {
+    "inicio": 21.9,
+    "tipo": "apertura",
+    "titular": "Flash Tech, edición especial Grand Theft Auto 6",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 50.1,
+    "tipo": "noticia",
+    "titular": "Los números del lanzamiento de GTA VI",
+    "fuente": "Comunicado de Take-Two/Rockstar, Reuters y USA Today",
+    "urls": [
+      {"label": "Take-Two/Rockstar — GTA VI ya disponible", "url": "https://www.take2games.com/ir/news/rockstar-games-announces-grand-theft-auto-vi-now-available"},
+      {"label": "Reuters — Sensor Tower, ~19 M de copias", "url": "https://www.investing.com/news/stock-market-news/taketwo-set-to-shatter-sales-records-as-gta-vi-launches-massive-fanfare-5039603"},
+      {"label": "Reuters vía CNA — Sensor Tower, 24,58 M de copias", "url": "https://www.channelnewsasia.com/business/take-two-set-shatter-sales-records-gta-vi-launches-massive-fanfare-6566746"},
+      {"label": "GTA Playbook — Take-Two no publicó cifras oficiales", "url": "https://gtaplaybook.com/news/gta-6-sensor-tower-19-million-report/"},
+      {"label": "USA Today — casi 6 M de espectadores en streams", "url": "https://www.usatoday.com/story/tech/gaming/2026/11/19/gta-6-major-takeaways-release-day/92862268007/"}
+    ],
+    "cifra": "24,58 M de copias"
+  },
+  {
+    "inicio": 109.3,
+    "tipo": "noticia",
+    "titular": "La crítica: 99 en Metacritic",
+    "fuente": "Metacritic y GameSpot",
+    "urls": [
+      {"label": "Metacritic — Grand Theft Auto VI", "url": "https://www.metacritic.com/game/grand-theft-auto-vi/"},
+      {"label": "GameSpot — GTA 6 is apparently everything Rockstar promised", "url": "https://www.gamespot.com/articles/gta-6-is-apparently-everything-rockstar-promised-and-then-some/"},
+      {"label": "GameSpot — reseña de Grand Theft Auto 6", "url": "https://www.gamespot.com/reviews/grand-theft-auto-6-review/"}
+    ],
+    "cifra": "99 en Metacritic"
+  },
+  {
+    "inicio": 141.5,
+    "tipo": "noticia",
+    "titular": "La historia del desarrollo y las filtraciones",
+    "fuente": "Fiscalía de la Corona británica (CPS) y Quartz",
+    "urls": [
+      {"label": "CPS — hacker de Lapsus$ que filtró GTA VI, condenado", "url": "https://www.cps.gov.uk/london-south/news/lapsus-hacker-who-leaked-gta-vi-gameplay-videos-convicted"},
+      {"label": "Quartz — cronología del lanzamiento de GTA 6", "url": "https://qz.com/gta-6-launch-milestones-timeline-gta-vi-hype"}
+    ]
+  },
+  {
+    "inicio": 190.1,
+    "tipo": "noticia",
+    "titular": "Qué hay adentro: Leonida, 212 GB y 30 fps",
+    "fuente": "USA Today, Yahoo Tech, The Verge y Quartz",
+    "urls": [
+      {"label": "USA Today — Jason, Lucia y Leonida", "url": "https://www.usatoday.com/story/tech/gaming/2026/11/19/gta-6-major-takeaways-release-day/92862268007/"},
+      {"label": "Yahoo Tech — 212 GB", "url": "https://tech.yahoo.com/gaming/breaking-news/article/playstation-network-outage-has-been-resolved-after-it-was-down-for-thousands-as-gta-launches-today-130407145.html"},
+      {"label": "The Verge — 30 fps, PS5 Pro, PSSR y ray tracing", "url": "https://www.theverge.com/games/1030749/rockstar-gta-6-30fps-ps5-pro-pssr-ray-tracing"},
+      {"label": "Quartz — Justice compone la banda sonora original", "url": "https://qz.com/gta-6-launch-milestones-timeline-gta-vi-hype"}
+    ],
+    "cifra": "212 GB"
+  },
+  {
+    "inicio": 231.4,
+    "tipo": "noticia",
+    "titular": "Repercusiones y polémicas",
+    "fuente": "BBC, VGC, Policía de Atlanta en X, Euronews, NDTV, TechRepublic y Polygon",
+    "urls": [
+      {"label": "BBC — escuelas británicas", "url": "https://www.bbc.co.uk/news/articles/cmreg8x74xd0o"},
+      {"label": "VGC — el congresista Tim Burchett", "url": "https://www.videogameschronicle.com/news/republican-congressman-says-youre-a-bad-parent-if-you-let-your-child-play-gta-6/"},
+      {"label": "Policía de Atlanta en X", "url": "https://x.com/Atlanta_Police/status/2122727262516838645"},
+      {"label": "Euronews — sin lanzamiento oficial en Rusia, China, Líbano y Qatar", "url": "https://www.euronews.com/2026/11/19/grand-theft-auto-vi-released-after-13-year-wait-selling-over-17-million-copies"},
+      {"label": "NDTV — no son prohibiciones de gobierno", "url": "https://www.ndtv.com/world-news/gta-6-not-available-in-russia-china-4-other-countries-heres-why-12348002"},
+      {"label": "TechRepublic — dos caídas de PSN", "url": "https://www.techrepublic.com/article/news-psn-back-online-gta-6-outages/"},
+      {"label": "Polygon — beneficios de GTA+ en el modo historia", "url": "https://www.polygon.com/gta-6-plus-membership-benefits-exclusive-car-garage/"}
+    ]
+  },
+  {
+    "inicio": 303.6,
+    "tipo": "noticia",
+    "titular": "¿Cuánta gente faltó al trabajo y cuánto cuesta?",
+    "fuente": "BambooHR, Employment Hero, Euronews, HotMinute, PolitiFact, Fortune y Metro",
+    "urls": [
+      {"label": "BambooHR — pedidos de PTO", "url": "https://www.bamboohr.com/resources/data-at-work/data-stories/gta-pto"},
+      {"label": "Employment Hero — vacaciones en Australia", "url": "https://employmenthero.com/news/gta-6-release-annual-leave-spike/"},
+      {"label": "Euronews — Remote, pedidos de licencia", "url": "https://www.euronews.com/2026/11/19/grand-theft-auto-vi-released-after-13-year-wait-selling-over-17-million-copies"},
+      {"label": "HotMinute — Uswitch/OnePoll, horas perdidas en Reino Unido", "url": "https://hotminute.co.uk/2026/10/20/nearly-900000-uk-workers-expected-to-pull-a-sickie-for-gta-vi-survey/"},
+      {"label": "PolitiFact — la cifra viral de US$1.000 M", "url": "https://politifact.com/article/2026/nov/18/grand-theft-auto-6-sick-days-workers/"},
+      {"label": "Fortune — Victor Matheson y el efecto sustitución", "url": "https://fortune.com/2026/10/22/gta-vi-sick-days-billion-economy-costs-productivity/"},
+      {"label": "Metro — GTA V en 2013, encuesta de IGN", "url": "https://metro.co.uk/2013/09/17/gta-v-flu-outbreak-expected-as-blockbuster-game-goes-on-sale-4036491/"}
+    ],
+    "cifra": "+13 % de pedidos de PTO"
+  },
+  {
+    "inicio": 401.2,
+    "tipo": "noticia",
+    "titular": "Impacto cultural y en la industria",
+    "fuente": "AFP vía NAMPA, Euronews, GameSpot y Reuters vía CNA",
+    "urls": [
+      {"label": "AFP vía NAMPA — Visibrain, 2,6 M de posts", "url": "https://www.nampa.org/text/23070194"},
+      {"label": "Euronews — \"el Taylor Swift de los videojuegos\" y Omdia", "url": "https://www.euronews.com/2026/11/19/grand-theft-auto-vi-released-after-13-year-wait-selling-over-17-million-copies"},
+      {"label": "GameSpot — 8 nominaciones a los Game Awards", "url": "https://www.gamespot.com/articles/gta-6-leads-tga-nominations-and-reviews-arent-even-live-yet/"},
+      {"label": "Reuters vía CNA — producción, PC y Online, Pocketpair", "url": "https://www.channelnewsasia.com/business/take-two-set-shatter-sales-records-gta-vi-launches-massive-fanfare-6566746"}
+    ],
+    "cifra": "8 nominaciones"
+  },
+  {
+    "inicio": 463.9,
+    "tipo": "chismecito",
+    "titular": "Musk, la IA y la respuesta de Zelnick",
+    "fuente": "GamesRadar",
+    "urls": [
+      {"label": "GamesRadar — Zelnick responde a Musk", "url": "https://www.gamesradar.com/games/grand-theft-auto/take-two-ceo-says-if-ai-replaces-anyone-it-should-be-elon-musk-after-his-claim-gta-6-could-come-from-gen-ai-before-rockstar-the-richest-guy-on-earth-wouldnt-that-be-job-number-one-for-ai-to-take/"}
+    ]
+  },
+  {
+    "inicio": 491.3,
+    "tipo": "efemeride",
+    "titular": "Windows 1.0 cumple 41 años",
+    "fuente": "Wikipedia",
+    "urls": [
+      {"label": "Wikipedia — Windows 1.0", "url": "https://en.wikipedia.org/wiki/Windows_1.0"}
+    ]
+  },
+  {
+    "inicio": 509.9,
+    "tipo": "cierre",
+    "titular": "Cierre del especial",
+    "fuente": "",
+    "urls": []
+  }
+]

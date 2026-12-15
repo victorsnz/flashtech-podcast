@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Flash Tech Especiales</title>
+    <link>https://flashtech.victorsnz.dev/especiales/</link>
+    <language>es</language>
+    <copyright>© 2026 Victor Sanchez</copyright>
+    <description>Episodios especiales de Flash Tech, el podcast de noticias de tecnología con Ada. Los especiales pueden usar canciones como cortinas y tienen su propio feed, separado del feed diario.</description>
+    <generator>actualizar_feed.py --especial (Flash Tech)</generator>
+    <lastBuildDate>Tue, 15 Dec 2026 12:54:15 -0300</lastBuildDate>
+    <atom:link href="https://flashtech.victorsnz.dev/especiales.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>Victor Sanchez</itunes:author>
+    <itunes:subtitle>Episodios especiales de Flash Tech, con Ada</itunes:subtitle>
+    <itunes:summary>Episodios especiales de Flash Tech, el podcast de noticias de tecnología con Ada. Los especiales pueden usar canciones como cortinas y tienen su propio feed, separado del feed diario.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Victor Sanchez</itunes:name>
+      <itunes:email>victor_sanchez@outlook.com</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <itunes:category text="Technology"/>
+    <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+    <image>
+      <url>https://flashtech.victorsnz.dev/cover.jpg</url>
+      <title>Flash Tech Especiales</title>
+      <link>https://flashtech.victorsnz.dev/especiales/</link>
+    </image>
+    <item>
+      <title>Flash Tech Especial — GTA VI</title>
+      <link>https://flashtech.victorsnz.dev/especiales/2026-11-20/</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-11-20:especial</guid>
+      <pubDate>Fri, 20 Nov 2026 12:00:00 -0300</pubDate>
+      <description>Especial de Flash Tech sobre el lanzamiento de GTA VI: los números de ventas, la crítica, la historia del desarrollo, qué hay adentro del juego, las repercusiones, el impacto laboral, cultural y en la industria. Cierra con el chismecito de Musk y Zelnick y la efeméride de Windows 1.0.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/especial-2026-11-20.mp3" length="12948994" type="audio/mpeg"/>
+      <itunes:title>Flash Tech Especial — GTA VI</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>Especial de Flash Tech sobre el lanzamiento de GTA VI: los números de ventas, la crítica, la historia del desarrollo, qué hay adentro del juego, las repercusiones, el impacto laboral, cultural y en la industria. Cierra con el chismecito de Musk y Zelnick y la efeméride de Windows 1.0.</itunes:summary>
+      <itunes:duration>00:08:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/especiales/chapters/2026-11-20.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/especiales/transcripts/2026-11-20.vtt" type="text/vtt" language="es"/>
+    </item>
+  </channel>
+</rss>

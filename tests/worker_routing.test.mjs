@@ -168,3 +168,53 @@ describe("audio Range still works via Worker", () => {
     assert.deepEqual([...buf], [2, 3, 4, 5]);
   });
 });
+
+describe("especiales routes", () => {
+  const html = "<!doctype html><title>especial</title>";
+  const files = {
+    "/especiales/": html,
+    "/especiales/2026-11-20/": html,
+    "/especiales.xml": "<?xml version=\"1.0\"?><rss/>",
+  };
+
+  it("bare /especiales redirects once to trailing slash, then 200", async () => {
+    const hops = await followRedirects("/especiales", envWith(files));
+    assert.equal(hops.length, 2);
+    assert.equal(hops[0].status, 307);
+    assert.equal(hops[0].location, "/especiales/");
+    assert.equal(hops[1].status, 200);
+  });
+
+  it("bare /especiales/DATE redirects once, trailing slash returns 200 (no loop)", async () => {
+    const hops = await followRedirects("/especiales/2026-11-20", envWith(files));
+    assert.equal(hops.length, 2);
+    assert.equal(hops[0].location, "/especiales/2026-11-20/");
+    assert.equal(hops[1].status, 200);
+    const direct = await followRedirects("/especiales/2026-11-20/", envWith(files));
+    assert.equal(direct.length, 1);
+    assert.equal(direct[0].status, 200);
+  });
+
+  it("/especiales.xml is served as RSS", async () => {
+    const res = await worker.fetch(new Request(`${ORIGIN}/especiales.xml`), envWith(files));
+    assert.equal(res.status, 200);
+    assert.match(res.headers.get("Content-Type"), /^application\/rss\+xml/);
+  });
+
+  it("returns 206 for a byte range on the special MP3", async () => {
+    const bytes = new Uint8Array([0, 1, 2, 3, 4, 5, 6, 7, 8, 9]);
+    const env = {
+      ASSETS: {
+        async fetch() {
+          return new Response(bytes, { status: 200, headers: { "Content-Length": "10" } });
+        },
+      },
+    };
+    const res = await worker.fetch(
+      new Request(`${ORIGIN}/audio/especial-2026-11-20.mp3`, { headers: { Range: "bytes=0-3" } }),
+      env
+    );
+    assert.equal(res.status, 206);
+    assert.equal(res.headers.get("Content-Range"), "bytes 0-3/10");
+  });
+});

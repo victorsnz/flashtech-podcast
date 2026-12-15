@@ -292,6 +292,9 @@ def write_site(enriched: list[dict]) -> None:
     latest_fecha = max(e["fecha"] for e in enriched) if enriched else None
 
     INDEX_FILE.write_text(build_home(enriched, base_url=BASE_URL), encoding="utf-8")
+    # La home se reescribe entera: volver a insertar la sección Especiales si hay especiales.
+    import especiales as _esp  # import diferido para evitar ciclos
+    _esp.inject_home(_esp.load_especiales()["especiales"])
     (COMO_SE_HACE_DIR / "index.html").write_text(
         build_como_se_hace_page(base_url=BASE_URL),
         encoding="utf-8",
@@ -632,6 +635,11 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--pubdate", default=None, help="RFC 2822; si se omite, se usa la fecha de modificación del MP3")
     ap.add_argument("--fuente", type=Path, default=DEFAULT_SRC, help="Carpeta raíz con subcarpetas YYYY-MM-DD")
     ap.add_argument("--validar", action="store_true", help="Valida feed.xml y sale con código 0 o 1")
+    ap.add_argument("--especial", action="store_true",
+                    help="Suma (o actualiza) un episodio ESPECIAL en el feed aparte especiales.xml; no toca feed.xml")
+    ap.add_argument("--banner", type=Path, default=None, help="Banner del especial (con --especial)")
+    ap.add_argument("--regenerar-especiales", action="store_true",
+                    help="Regenera especiales.xml, páginas de especiales y la sección de la home")
     args = ap.parse_args(argv)
 
     if args.agregar:
@@ -652,8 +660,25 @@ def main(argv: list[str] | None = None) -> int:
             raise SystemExit("episodios.json no tiene episodios")
         write_outputs(data)
         return validate()
+    if args.especial:
+        import especiales as esp
+        esp.agregar_especial(
+            args.fecha or "",
+            args.descripcion or "",
+            args.titulo,
+            args.titulo_web,
+            args.pubdate,
+            args.fuente,
+            args.banner,
+        )
+        return validate() | esp.validate_especiales()
+    if args.regenerar_especiales:
+        import especiales as esp
+        esp.write_especiales_outputs()
+        return esp.validate_especiales()
     if args.validar:
-        return validate()
+        import especiales as esp
+        return validate() | esp.validate_especiales()
     ap.print_help()
     return 2
 

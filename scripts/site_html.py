@@ -110,6 +110,7 @@ def site_header(*, depth: int = 0, current: str = "episodios") -> str:
     p = asset_prefix(depth)
     ep_cur = ' aria-current="page"' if current == "episodios" else ""
     how_cur = ' aria-current="page"' if current == "como" else ""
+    esp_cur = ' aria-current="page"' if current == "especiales" else ""
     # Rutas absolutas: /index.html dispara 307 → / en Cloudflare Static Assets
     # y recarga la página, así que logo / Episodios / Cómo se hace van limpios.
     return f"""<header class="top">
@@ -120,6 +121,7 @@ def site_header(*, depth: int = 0, current: str = "episodios") -> str:
     </a>
     <nav class="nav" aria-label="Principal">
       <a href="/"{ep_cur}>Episodios</a>
+      <a href="/especiales/"{esp_cur}>Especiales</a>
       <a href="/como-se-hace/"{how_cur}>Cómo se hace</a>
       <a class="btn-line" href="#suscribirse">Suscribirse</a>
     </nav>
