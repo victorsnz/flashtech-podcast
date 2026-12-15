@@ -1,0 +1,63 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.6,
+      "title": "Flash Tech, martes 15 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 42.3,
+      "title": "ChatGPT une Chat, Work y Skydive",
+      "toc": true,
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "startTime": 93.7,
+      "title": "Google lanza el agente de Gemini",
+      "toc": true,
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    },
+    {
+      "startTime": 137.8,
+      "title": "DeepSeek V4.1 Flash 1214, open source",
+      "toc": true,
+      "url": "https://x.com/deepseek_ai/status/2132452693746864478"
+    },
+    {
+      "startTime": 174.9,
+      "title": "Sakana AI libera Sakana Code",
+      "toc": true,
+      "url": "https://sakana.ai/sakana-code-release/"
+    },
+    {
+      "startTime": 218.5,
+      "title": "Claude Code suma /eval-builder",
+      "toc": true,
+      "url": "https://code.claude.com/docs/en/eval-builder"
+    },
+    {
+      "startTime": 254.6,
+      "title": "OpenAI descarta la automejora recursiva",
+      "toc": true,
+      "url": "https://openai.com/index/preserving-human-understanding"
+    },
+    {
+      "startTime": 290.6,
+      "title": "Gusano explota NemesIIS en IIS",
+      "toc": true,
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+    },
+    {
+      "startTime": 350.2,
+      "title": "Hollerith y el censo ruso",
+      "toc": true,
+      "url": "https://www.computerhistory.org/tdih/december/15/"
+    },
+    {
+      "startTime": 372.6,
+      "title": "Cierre",
+      "toc": true
+    }
+  ]
+}

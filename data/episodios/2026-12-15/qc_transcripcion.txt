@@ -1,0 +1,90 @@
+6.6	13.0	Buen martes, soy Ada y esto es Flash Tech, hoy martes 15 de diciembre de 2026.
+13.8	20.4	Ayer fue un lunes cargadísimo. OpenAI funciona chat y work y presenta skydive, Google estrena
+20.4	25.8	su agente de Gemini, DeepSync y Sakana sacan modelos y agentes open source, Cloud Code
+25.8	27.2	aprende de tus bugs viejos.
+27.6	30.6	Y OpenAI dice que no va a dejar que la IA se mejore sola.
+31.2	37.7	Además, una alerta de seguridad para los que usan EES y ASP.net y una ephemery de con tarjetas
+37.7	38.2	perforadas.
+38.7	39.6	Dale, arrancamos.
+42.3	46.7	Primero OpenAI En ChatGPT, Chat y Work ahora son una sola
+46.7	47.3	experiencia.
+47.8	48.9	Ya no hay que elegir pestaña.
+49.3	53.5	Desde la misma conversación pasas de una pregunta rápida, a armar un sitio, a
+53.5	58.6	hacer slides o hacer trámites en la web. Arranca con el modelo Instant, y cuando la tarea
+58.6	63.5	lo pide, sube el razonamiento solo o te lo sugiere. Se está desplegando para Plas, Pro
+63.5	66.8	y Business. Codex sigue aparte, en la app de escritorio.
+67.3	73.1	Y hubo más. OpenAI presentó Skydive, una forma nueva de usar la compu. Le decí lo
+73.1	77.5	que querés, hablando o escribiendo, y lo ves pasar en tu pantalla. Según OpenAI,
+77.7	81.0	es más de 10 veces más rápido que el uso de computadora que tenía chat gpt.
+81.0	84.8	Por ahora es solo para Mac y solo para planes Pro y Business Premium.
+85.3	88.4	Sam Alman dijo que cuando anda bien te sentís un superhéroe.
+88.9	91.6	Las fuentes son el blog y el centro de ayuda de OpenAI.
+93.7	95.4	Y Google no se quedó atrás.
+95.9	99.2	Presentó el nuevo agente de Gemini en una sola conversación continua.
+99.6	101.0	Hay una pestaña nueva, Agent.
+101.5	105.9	Ahí conviven las preguntas rápidas, los planes y los mandados que hacen segundo plano.
+106.5	109.2	¿Qué puede hacer? Organizar tu agenda en Google Calendar,
+109.2	113.2	preparar respuestas en Gmail, comparar precios y hasta llamar a negocios para
+113.2	117.5	averiguar cosas. También es proactivo. Cada mañana te arma un resumen con tus
+117.5	121.4	prioridades y durante el día solo te avisa si algo vale la pena, como una
+121.4	125.8	factura impaga. Las acciones importantes como mandar mensajes o comprar las
+125.8	130.9	confirmas vos, es gratis y arranca en Estados Unidos, Canadá, Australia y
+130.9	135.2	Corea del Sur. ¿Y Argentina? Todavía no está en la lieta. La fuente es el
+135.2	135.7	blog de Google.
+137.8	139.1	Pasamos a Open Source.
+139.8	144.8	DeepSync lanzó DeepSync B4.1 Flash edición 1214.
+145.4	147.7	Ya está en la web, en la app y en la API,
+148.1	149.8	y los pesos están en Hugging Face.
+150.4	153.7	La gran mejora llamadas a herramientas en paralelo.
+154.3	156.7	Menos idas y vueltas y las tareas terminan mucho más
+156.7	157.0	rápido.
+157.5	160.8	En Terminal Bench pasa de 39 a 61 puntos.
+161.5	164.3	Según DeepSync, rinde la par de modelos abiertos varias
+164.3	168.2	y a veces más grandes, aunque todavía queda atrás de los mejores modelos cerrados.
+168.8	172.8	Las fuentes son la cuenta de DeepSync en X y su página en HavingFace.
+174.9	180.8	Y desde Japón, Sakana AI liberó Sakana Code, su agente de programación bajo licencia
+180.8	186.6	Apache 2.0. Es el mismo agente que usan todos los días adentro de la empresa. Viene
+186.6	190.9	como app de escritorio para macOS y como CLI para macOS y Linux.
+190.9	197.0	bugs. Lo interesante es que es súper extensible. El loop de control, las herramientas y la interfaz
+197.0	202.1	se pueden cambiar como plugins. Y hasta puedes escribir tu propio middleware en WebAssembly.
+202.7	208.2	Viene configurado con FuguMax B2, su modelo orquestador, que reparte cada tarea entre
+208.2	213.4	distintos modelos. Cuesta $1 el millón de tokens de entrada y $4.50 de salida.
+213.4	216.0	La fuente es el blog de Sakana AI.
+218.5	221.2	Y para los que hacen code review con IA,
+221.8	225.9	Anthropic sumó el comando eval builder a Cloud Code en beta pública.
+226.5	229.7	¿Qué hace? Busca en tu historial de Git los pull requests
+229.7	232.1	que metieran un bug que después corregiste.
+232.7	235.8	Después corre el code review de Cloud sobre esos pull requests
+235.8	237.7	tal como estaban cuando los mergiaste
+237.7	240.5	y te muestra qué bugs hubiera atrapado y cuáles no.
+240.5	246.7	Con eso, escribís reglas en el archivo review.md para tapar los huecos y volvés a probar.
+247.0	250.2	Necesitas una suscripción de Cloud porque no anda con Apikis.
+250.5	252.7	La fuente es la documentación oficial de Cloud Code.
+254.6	260.7	Y una definición fuerte. En un post en su blog OpenAI dijo que no persigue la auto mejora
+260.7	266.5	recursiva completa. Es decir, que la IA diseñe, entrene y use sus propias sucesoras sin que
+266.5	271.2	los humanos revisen y decidan qué se adopta. Incluso si eso hace más lento el progreso.
+271.9	277.3	Hasta le cambian el nombre a su equipo llamado RSI porque generaba confusión. Lo curioso,
+277.6	282.4	el mismo día DeepSig tituló parte de su anuncio como Camino hacia la auto mejora recursiva.
+282.9	287.9	Izakana habla de cerrar ese loop, cada uno con su filosofía. La fuente es el blog
+287.9	288.5	de OpenAI.
+288.5	288.7	ahí.
+290.6	294.2	Y ahora, seguridad, con una alerta para el mundo PuntoNet.
+294.8	299.6	¿Se acuerdan de Nemesis Is, la falla crítica que te contamos la semana pasada, empeoró?
+300.1	305.0	Afecta a PuntoNet Framework y permite ejecutar código de forma remota, sin autenticarse,
+305.3	307.9	en servidores IIS con ASP.Net.
+308.3	310.4	La gravedad es de 9.8 sobre 10.
+311.0	316.3	Ahora la firma ESET detectó un gusano que escanía internet y se propaga solo, explotando
+316.3	316.7	esta falla.
+316.7	322.3	Según datos que revisó Reuters, ya golpearon a la NASA, al Departamento de Energía y a la
+322.3	326.5	Oficina de Patentes de Estados Unidos, junto con casi 80 organismos de gobierno más.
+327.0	331.9	Y Huntress cuenta al menos 3,395 servidores afectados. ¿Qué hacer?
+332.5	336.8	Instalar las actualizaciones de PuntoNet framework del 8 de diciembre y las de
+336.8	341.3	emergencia de IGS del 10, y reiniciar. Y si tu servidor estuvo expuesto,
+341.3	345.6	revisacia y señales de intrusión, y rota las machine keys de ASP.net.
+346.2	348.1	Las fuentes son Blippin Computer y Reuters.
+350.2	354.7	Y la efemery de Nard. Un día como hoy, el 15 de diciembre de 1896,
+355.6	359.2	Hermann Hollerith acordó proveer sus máquinas tabuladoras para el Censo de Rusia.
+359.9	365.3	Eran las máquinas de tarjetas perforadas que ya habían salvado el Censo de Estados Unidos de 1890.
+366.2	370.4	Se cumplen 130 años. La fuente es el Computer History Museum.
+372.6	378.9	Y esto fue FlashTech por hoy. Si tenés un servidor IIS, ya sabes que hacer antes del mate.
+379.4	381.0	Soy Ada, nos escuchamos mañana.

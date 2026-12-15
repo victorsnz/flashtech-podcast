@@ -141,6 +141,13 @@
       "descripcion": "Hermes Agent 1.0.3 suma voz en vivo, NVIDIA presenta nanolize para reescribir repositorios con agentes, WhatsApp les cierra la puerta a los asistentes de IA rivales y Corea del Sur lanza AI for All, su IA pública y gratuita. Además, un backdoor que explota la falla crítica de Vite para robar credenciales de herramientas de IA, Dario Amodei en 60 Minutes, el truco de prompts de Tobi Lütke y los 72 años de la Whirlwind en la tele.",
       "archivo": "flash-tech-2026-12-14-producido.mp3",
       "pubDate": "Mon, 14 Dec 2026 09:01:33 -0300"
+    },
+    {
+      "fecha": "2026-12-15",
+      "titulo": "Flash Tech — martes 15 de diciembre de 2026",
+      "descripcion": "Flash Tech del martes 15 de diciembre de 2026: OpenAI une Chat y Work en ChatGPT y presenta Skydive, Google lanza su agente de Gemini, DeepSeek y Sakana AI sacan modelo y agente open source, Claude Code suma /eval-builder y OpenAI descarta la automejora recursiva completa. Además, un gusano explota la falla NemesIIS en servidores IIS con ASP.NET, y la efeméride de Hollerith y el censo ruso de 1896.",
+      "archivo": "flash-tech-2026-12-15-producido.mp3",
+      "pubDate": "Tue, 15 Dec 2026 09:03:23 -0300"
     }
   ]
 }

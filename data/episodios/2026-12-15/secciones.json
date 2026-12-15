@@ -1,0 +1,141 @@
+[
+  {
+    "inicio": 6.6,
+    "tipo": "apertura",
+    "titular": "Flash Tech, martes 15 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 42.3,
+    "tipo": "noticia",
+    "titular": "ChatGPT une Chat, Work y Skydive",
+    "fuente": "Blog y centro de ayuda de OpenAI",
+    "urls": [
+      {
+        "label": "OpenAI — Meet Skydive",
+        "url": "https://openai.com/index/meet-skydive/"
+      },
+      {
+        "label": "OpenAI Help Center — Bringing Chat and Work together",
+        "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"
+      },
+      {
+        "label": "Sam Altman en X sobre Skydive",
+        "url": "https://x.com/sama/status/2132570430586376613"
+      }
+    ],
+    "cifra": "10x más rápido"
+  },
+  {
+    "inicio": 93.7,
+    "tipo": "noticia",
+    "titular": "Google lanza el agente de Gemini",
+    "fuente": "Blog de Google",
+    "urls": [
+      {
+        "label": "Google — Meet the new Gemini agent",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+      }
+    ]
+  },
+  {
+    "inicio": 137.8,
+    "tipo": "noticia",
+    "titular": "DeepSeek V4.1 Flash 1214, open source",
+    "fuente": "Cuenta de DeepSeek en X y Hugging Face",
+    "urls": [
+      {
+        "label": "DeepSeek en X",
+        "url": "https://x.com/deepseek_ai/status/2132452693746864478"
+      },
+      {
+        "label": "Hugging Face — DeepSeek-V4.1-Flash-1214",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      }
+    ],
+    "cifra": "39 → 61 en Terminal-Bench"
+  },
+  {
+    "inicio": 174.9,
+    "tipo": "noticia",
+    "titular": "Sakana AI libera Sakana Code",
+    "fuente": "Blog de Sakana AI",
+    "urls": [
+      {
+        "label": "Sakana AI — Sakana Code y Fugu Max v2",
+        "url": "https://sakana.ai/sakana-code-release/"
+      }
+    ],
+    "cifra": "US$1 / 4,50 por millón de tokens"
+  },
+  {
+    "inicio": 218.5,
+    "tipo": "noticia",
+    "titular": "Claude Code suma /eval-builder",
+    "fuente": "Documentación oficial de Claude Code",
+    "urls": [
+      {
+        "label": "Claude Code Docs — /eval-builder",
+        "url": "https://code.claude.com/docs/en/eval-builder"
+      },
+      {
+        "label": "ClaudeDevs en X",
+        "url": "https://x.com/ClaudeDevs/status/2132635379463537078"
+      }
+    ]
+  },
+  {
+    "inicio": 254.6,
+    "tipo": "noticia",
+    "titular": "OpenAI descarta la automejora recursiva",
+    "fuente": "Blog de OpenAI",
+    "urls": [
+      {
+        "label": "OpenAI — Preserving human understanding",
+        "url": "https://openai.com/index/preserving-human-understanding"
+      }
+    ]
+  },
+  {
+    "inicio": 290.6,
+    "tipo": "vulnerabilidades",
+    "titular": "Gusano explota NemesIIS en IIS",
+    "fuente": "BleepingComputer y Reuters",
+    "urls": [
+      {
+        "label": "BleepingComputer — NemesIIS Autohunt",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+      },
+      {
+        "label": "Reuters (vía Investing.com) — organismos de EE.UU. atacados",
+        "url": "https://www.investing.com/news/economy-news/exclusiveus-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-5084889"
+      },
+      {
+        "label": "Microsoft MSRC — CVE-2026-142748",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+      }
+    ],
+    "cifra": "9,8/10"
+  },
+  {
+    "inicio": 350.2,
+    "tipo": "efemeride",
+    "titular": "Hollerith y el censo ruso",
+    "fuente": "Computer History Museum",
+    "urls": [
+      {
+        "label": "Computer History Museum — This Day in History, 15 de diciembre",
+        "url": "https://www.computerhistory.org/tdih/december/15/"
+      }
+    ],
+    "cifra": "130 años"
+  },
+  {
+    "inicio": 372.6,
+    "tipo": "cierre",
+    "titular": "Cierre",
+    "fuente": "",
+    "urls": []
+  }
+]

@@ -1,0 +1,24 @@
+# Flash Tech — martes 15 de diciembre de 2026 — Fuentes
+
+- noticia: ChatGPT une Chat, Work y Skydive (Blog y centro de ayuda de OpenAI)
+   - https://openai.com/index/meet-skydive/
+   - https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt
+   - https://x.com/sama/status/2132570430586376613
+- noticia: Google lanza el agente de Gemini (Blog de Google)
+   - https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
+- noticia: DeepSeek V4.1 Flash 1214, open source (Cuenta de DeepSeek en X y Hugging Face)
+   - https://x.com/deepseek_ai/status/2132452693746864478
+   - https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+- noticia: Sakana AI libera Sakana Code (Blog de Sakana AI)
+   - https://sakana.ai/sakana-code-release/
+- noticia: Claude Code suma /eval-builder (Documentación oficial de Claude Code)
+   - https://code.claude.com/docs/en/eval-builder
+   - https://x.com/ClaudeDevs/status/2132635379463537078
+- noticia: OpenAI descarta la automejora recursiva (Blog de OpenAI)
+   - https://openai.com/index/preserving-human-understanding
+- vulnerabilidades: Gusano explota NemesIIS en IIS (BleepingComputer y Reuters)
+   - https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/
+   - https://www.investing.com/news/economy-news/exclusiveus-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-5084889
+   - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748
+- efemeride: Hollerith y el censo ruso (Computer History Museum)
+   - https://www.computerhistory.org/tdih/december/15/
