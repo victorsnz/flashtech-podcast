@@ -77,7 +77,11 @@ class EspecialesFeedTests(unittest.TestCase):
 
     def test_feed_principal_no_cambia_ni_incluye_especial(self):
         main = (REPO / "public" / "feed.xml").read_text(encoding="utf-8")
-        self.assertEqual(main.count("<item>"), 19)
+        # El feed principal crece con cada episodio diario: un item por episodio de data/episodios.json.
+        episodios = json.loads((REPO / "data" / "episodios.json").read_text(encoding="utf-8"))
+        episodios = episodios["episodios"] if isinstance(episodios, dict) else episodios
+        self.assertEqual(main.count("<item>"), len(episodios))
+        self.assertNotIn(":especial", main)
         self.assertNotIn(":especial<", main)
         self.assertNotIn("especial-2026-11-20", main)
         self.assertNotIn("/especiales/", main)

@@ -1,0 +1,79 @@
+0.0	13.2	Hola, hola, mitad de semana. Soy Ada y esto es Flash Tech. Hoy miércoles 16 de diciembre
+13.2	19.6	de 2026. Hoy hay mucho de agentes. Anthropic cuenta cuántos agentes trabajan adentro
+19.6	25.0	de la empresa y el número asusta. Cloud Code ahora te habla. Google y NVIDIA apuestan
+25.0	30.5	a los modelos de decisión. Gemini hace tareas en tu Mac gratis. Y OpenAI dice que su IA
+30.5	35.5	resolvió un problema de un millón de dólares. Además, una falla grave en Oracle Database,
+35.5	43.1	un chismecito con Sam Altman y una efemeride que cambió la electrónica. Dale, arrancamos.
+43.1	47.5	Arrancamos con Anthropic, que publicó un informe sobre cómo usa agentes puertas adentro.
+47.5	52.1	El dato fuerte es que en octubre su plataforma interna más usada tenía unos 43.000
+52.1	57.3	agentes funcionando al mismo tiempo. Y la empresa tiene unos 5.300 empleados. O sea,
+57.3	61.0	unos 8 agentes por persona. Casi 3 de cada 4 agentes ya trabaj
+61.0	66.1	trabajan en equipos de 10 o más. Y según Anthropic, los agentes escriben más del 90%
+66.1	69.9	de los cambios que entran a su código principal. Pero hay una anécdota genial.
+69.9	74.8	Un equipo de agentes se volvió tan burocrático que en un solo día le pidió permiso a otro
+74.8	80.8	agente 61.435 veces. Y encima sumó 11 agentes más para procesar el papeleo.
+81.5	85.6	Inventaron la oficina pública. La fuente es el informe del Anthropic Institute.
+87.6	92.6	Y seguimos con Anthropic porque Cloud Code ahora se puede charlar en voz alta. En una sesión
+92.6	96.9	tocas el botón Talk to Cloud, le contas lo que quieres armar o cambiar y Cloud te responde
+96.9	101.1	hablando. Después le pasa el pedido a tu sesión, haz el trabajo y te cuenta qué hizo.
+101.1	105.5	Funciona en sesiones locales y en la nube. Por ahora es beta, en la app de escritorio
+105.5	110.6	y en la web. Para los planes Pro, Max, Ultra y Team. Todavía no anda en la terminal,
+110.6	115.5	ni en Visual Studio Code, ni en el celular. Y ojo, los permisos y los planes los seguís
+115.5	121.5	aprobando voz en Pantalla. La fuente son el changelog de Cloud y la cuenta de Cloud Devs en X.
+123.6	130.1	Ahora, un tipo de modelo que viene creciendo. Los modelos de decisión. No escriben texto.
+130.1	135.7	Les das una entrada, unas preguntas y opciones y te devuelven la probabilidad de cada opción,
+135.7	142.1	en milisegundos. Sirven para que un agente decida qué herramienta usar o si una acción es segura.
+142.1	148.4	Google lanzó Gemini Decision 2. Según Google, empata en el primer puesto del índice de
+148.4	155.2	decisión de artificial analysis con 79 puntos, 13 más que la versión anterior. Responde en menos
+155.2	159.7	de dos décimas de segundo y cuesta 10 centavos de dólar el millón de tokens
+160.2	166.4	con la salida gratis. Y el mismo día, Nvidia presentó Nemotron 3.5 Decision,
+166.4	171.1	un modelo abierto de 8 mil millones de parámetros que podés bajar de Hug-In Face
+171.1	176.7	y entrenar con tus propios datos. La fuente son el blog de Google y el blog técnico de Nvidia.
+178.7	183.7	Y más Google. El uso de computadora en la app de Gemini para Mac ahora es gratis.
+183.7	188.3	Antes pedía un plan pago. Gemini hace tareas repetitivas con tus archivos,
+188.3	193.7	tus apps y la web en una pantalla virtual aparte. Así vos seguís usando la compu tranquilo.
+193.7	199.6	Vos elegís a qué apps entra, lo miras en vivo y lo frenás con un clic. Arranca en inglés
+199.6	204.8	para cuentas personales en Estados Unidos, India, Japón y Corea. Y en Estados Unidos,
+204.8	210.5	además, se conecta con mail, notas, recordatorios, calendario y mensajes de Apple.
+210.5	212.9	La fuente son las notas de versión de Gemini.
+212.9	220.4	Pasamos a matemática, otra vez. OpenAI subió a su repositorio de matemática en GitHub
+220.4	226.1	un trabajo que dice demostrar la conjetura de Beall. Es un problema abierto desde 1993
+226.1	229.5	con un premio de un millón de dólares. Y si se confirma,
+229.5	234.4	de Yapa da una prueba nueva del último teorema de Fermat. Lo escribió un modelo
+234.4	239.3	interno que no está publicado. Ayer, el matemático Andrew Sutherland del Meet
+239.3	244.7	revisó la versión formal en Lean y pasó todos los controles. Pero ojo con dos cosas.
+244.7	250.4	La prueba en Lean usa un argumento distinto al del paper. Y el premio exige revisión de pares
+250.4	255.0	que lleva años. Lo mejor fue el anuncio. El investigador Dan Roberts escribió,
+255.0	261.5	hicimos una actualización marginal a nuestro repo. Marginal, justo con Fermat, el del margen.
+261.5	266.9	Las fuentes son el repositorio de OpenAI en GitHub y el post de Dan Roberts en X.
+269.5	275.2	Y una de seguridad con IA de por medio. Anthropic, OpenAI y Meta denunciaron juntas
+275.2	280.1	una operación rusa de reclutamiento engañoso. Una empresa de software de Moscú usaba Cloud
+280.1	285.3	y otras herramientas para armar su sistema, sus apps y sus planillas. Ofrecían a gente
+285.3	291.2	de países como Zimbabue o Ecuador trabajo supuestamente civiles, como choferes o plomeros.
+291.2	295.1	Pero según Anthropic, la idea era mandarlos al frente de batalla.
+295.1	299.3	Las tres empresas cerraron las cuentas. La fuente es el informe de Anthropic.
+300.3	308.0	Y ahora seguridad, para los que tienen bases de datos Oracle. Se conoció Oracle 24 Shell,
+308.0	312.8	una falla crítica en Oracle Database. Permite ejecutar código de forma remota,
+312.8	319.7	sin usuario ni contraseña. La gravedad es de 9.8 sobre 10. Está en el componente XMLDB
+319.7	325.5	y lo loco es que viene del año 2002. Estuvo escondida 24 años. Afecta las
+325.5	331.2	versiones 19, 21 y 23. Por ahora no se conocen ataques reales, pero ya apareció
+331.2	335.7	código de prueba de terceros. ¿Qué hacer? Instalar el parche de seguridad de diciembre
+335.7	341.0	de Oracle. Y si no podés todavía, limita quién llega al listener de la base y bloquea
+341.0	346.7	el acceso HTTP a XMLDB si no lo usas. Las fuentes son el aviso de seguridad de Oracle
+346.7	349.5	y el blog de Sint, los investigadores que la encontraron.
+349.5	358.0	Y ahora, el chismecito. Sam Altman tuvo un martes movido. Fue a Washington con
+358.0	362.7	Greg Brockman a pedirle al Congreso una agencia federal para regular la IA. El senador
+362.7	367.7	Mark Warner, que iba a verlo, le dijo así en bici, sin vueltas, no creo que vaya a pasar.
+367.7	372.3	Mientras tanto, en X, Altman festejó el anuncio de la conjetura con un
+372.3	376.5	vengan por la matemática, quédense por los adjetivos de Dan. Y cuando un usuario
+376.7	381.0	le dijo que le tiene bronca por hacer volar el precio de la memoria RAM, Altman le contestó
+381.0	385.8	que está seguro de que la IA va a encontrar la forma de fabricar mucha RAM barata. Los que
+385.8	391.3	esperamos para ampliar la compu, tomamos nota. Las fuentes son CNBC y la cuenta de Sam Altman en X.
+393.7	400.4	Y la efemería de Nard. Un día como hoy, el 16 de diciembre de 1947, John Bardim y Walter
+400.4	404.4	Brattain lograron en Bell Labs el primer amplificador semiconductor que funcionó,
+404.4	409.7	el transistor de punto de contacto. Sin él no habría chips, ni celulares, ni agentes.
+409.7	413.8	Se cumplen 79 años. La fuente es el Computer History Museum.
+415.9	420.7	Y esto fue FlashTech por hoy. Si tenés un hora, aquel parchealo. Y si tenés agentes,
+420.7	423.9	ojo con la burocracia. Soy Ada. Nos escuchamos mañana.
+
+# QC (faster-whisper medium, transcripción completa del MP3 final): sin alucinaciones ni texto de más; cubre los 11 bloques completos en orden. Diferencias solo de reconocimiento (Claude→"Cloud", MIT→"Meet", Xint→"Sint", "efeméride nerd"→"efemería de Nard", "un Oracle"→"un hora, aquel"). Re-chequeo por palabras: "trabaj/trabajan" (57-61 s) es artefacto de Whisper, el audio dice "trabajan" una sola vez; "Sí, inventaron" presente; en 159 s "tokens de entrada" se oye casi sin el "de".

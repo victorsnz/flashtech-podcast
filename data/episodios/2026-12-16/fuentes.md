@@ -1,0 +1,28 @@
+# Flash Tech — miércoles 16 de diciembre de 2026 — Fuentes
+
+- noticia: Anthropic: 43.000 agentes trabajando (Informe del Anthropic Institute)
+   - https://www.anthropic.com/institute/scaling-agents
+- noticia: Claude Code ahora habla en voz (Changelog de Claude y cuenta de Claude Devs en X)
+   - https://claude.com/changelog/voice-conversations-in-claude-code
+   - https://x.com/ClaudeDevs/status/2132951643415367772
+- noticia: Gemini Decision 2 y Nemotron Decision (Blog de Google y blog técnico de NVIDIA)
+   - https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+   - https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/
+- noticia: Gemini en Mac: computer use gratis (Notas de versión de Gemini)
+   - https://gemini.google/release-notes/
+- noticia: OpenAI y la conjetura de Beal (Repositorio de OpenAI en GitHub y post de Dan Roberts en X)
+   - https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/README.md
+   - https://github.com/openai/math/pull/9
+   - https://x.com/danintheory/status/2132744117432033454
+- noticia: Reclutamiento ruso usó Claude (Informe de Anthropic)
+   - https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
+- vulnerabilidades: Oracle24Shell: falla crítica en Oracle (Aviso de seguridad de Oracle y blog de Xint)
+   - https://www.oracle.com/security-alerts/cspudec2026.html
+   - https://xint.io/blog/oracle24shell-remote-code-execution
+   - https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution
+- chismecito: Altman: agencia federal y RAM barata (CNBC y cuenta de Sam Altman en X)
+   - https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html
+   - https://x.com/sama/status/2132863679729144211
+   - https://x.com/sama/status/2133009933968740546
+- efemeride: Nace el transistor en Bell Labs (Computer History Museum)
+   - https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/

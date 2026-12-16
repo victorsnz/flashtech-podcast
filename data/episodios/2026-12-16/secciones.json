@@ -1,0 +1,161 @@
+[
+  {
+    "inicio": 6.6,
+    "tipo": "apertura",
+    "titular": "Flash Tech, miércoles 16 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 42.7,
+    "tipo": "noticia",
+    "titular": "Anthropic: 43.000 agentes trabajando",
+    "fuente": "Informe del Anthropic Institute",
+    "urls": [
+      {
+        "label": "Anthropic Institute — Evidence from scaling agents at Anthropic",
+        "url": "https://www.anthropic.com/institute/scaling-agents"
+      }
+    ],
+    "cifra": "43.000 agentes"
+  },
+  {
+    "inicio": 87.8,
+    "tipo": "noticia",
+    "titular": "Claude Code ahora habla en voz",
+    "fuente": "Changelog de Claude y cuenta de Claude Devs en X",
+    "urls": [
+      {
+        "label": "Claude changelog — Voice conversations in Claude Code",
+        "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+      },
+      {
+        "label": "ClaudeDevs en X — anuncio de voz en Claude Code",
+        "url": "https://x.com/ClaudeDevs/status/2132951643415367772"
+      }
+    ]
+  },
+  {
+    "inicio": 124.1,
+    "tipo": "noticia",
+    "titular": "Gemini Decision 2 y Nemotron Decision",
+    "fuente": "Blog de Google y blog técnico de NVIDIA",
+    "urls": [
+      {
+        "label": "Google — Gemini Decision 2: A frontier decision model",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+      },
+      {
+        "label": "NVIDIA Technical Blog — Nemotron 3.5 Decision",
+        "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+      }
+    ],
+    "cifra": "79 puntos"
+  },
+  {
+    "inicio": 179.2,
+    "tipo": "noticia",
+    "titular": "Gemini en Mac: computer use gratis",
+    "fuente": "Notas de versión de Gemini",
+    "urls": [
+      {
+        "label": "Gemini Apps — Release notes (2026.12.15)",
+        "url": "https://gemini.google/release-notes/"
+      }
+    ]
+  },
+  {
+    "inicio": 215.2,
+    "tipo": "noticia",
+    "titular": "OpenAI y la conjetura de Beal",
+    "fuente": "Repositorio de OpenAI en GitHub y post de Dan Roberts en X",
+    "urls": [
+      {
+        "label": "OpenAI math — Beal's conjecture and primes of order three",
+        "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/README.md"
+      },
+      {
+        "label": "OpenAI math — Pull request #9",
+        "url": "https://github.com/openai/math/pull/9"
+      },
+      {
+        "label": "Dan Roberts en X — marginal update",
+        "url": "https://x.com/danintheory/status/2132744117432033454"
+      }
+    ],
+    "cifra": "US$1 millón"
+  },
+  {
+    "inicio": 269.5,
+    "tipo": "noticia",
+    "titular": "Reclutamiento ruso usó Claude",
+    "fuente": "Informe de Anthropic",
+    "urls": [
+      {
+        "label": "Anthropic — Disrupting a deceptive recruitment operation",
+        "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+      }
+    ]
+  },
+  {
+    "inicio": 302.2,
+    "tipo": "vulnerabilidades",
+    "titular": "Oracle24Shell: falla crítica en Oracle",
+    "fuente": "Aviso de seguridad de Oracle y blog de Xint",
+    "urls": [
+      {
+        "label": "Oracle — Critical Security Patch Update, December 2026",
+        "url": "https://www.oracle.com/security-alerts/cspudec2026.html"
+      },
+      {
+        "label": "Xint — Oracle24Shell",
+        "url": "https://xint.io/blog/oracle24shell-remote-code-execution"
+      },
+      {
+        "label": "Tenable — Oracle24Shell FAQ",
+        "url": "https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution"
+      }
+    ],
+    "cifra": "9,8/10"
+  },
+  {
+    "inicio": 351.8,
+    "tipo": "chismecito",
+    "titular": "Altman: agencia federal y RAM barata",
+    "fuente": "CNBC y cuenta de Sam Altman en X",
+    "urls": [
+      {
+        "label": "CNBC — OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+        "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
+      },
+      {
+        "label": "Sam Altman en X — adjetivos de Dan",
+        "url": "https://x.com/sama/status/2132863679729144211"
+      },
+      {
+        "label": "Sam Altman en X — RAM barata",
+        "url": "https://x.com/sama/status/2133009933968740546"
+      }
+    ]
+  },
+  {
+    "inicio": 393.8,
+    "tipo": "efemeride",
+    "titular": "Nace el transistor en Bell Labs",
+    "fuente": "Computer History Museum",
+    "urls": [
+      {
+        "label": "Computer History Museum — 1947: Invention of the Point-Contact Transistor",
+        "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+      }
+    ],
+    "cifra": "79 años"
+  },
+  {
+    "inicio": 416.5,
+    "tipo": "cierre",
+    "titular": "Cierre de miércoles",
+    "fuente": "",
+    "urls": []
+  }
+]

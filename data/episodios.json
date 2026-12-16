@@ -148,6 +148,13 @@
       "descripcion": "Flash Tech del martes 15 de diciembre de 2026: OpenAI une Chat y Work en ChatGPT y presenta Skydive, Google lanza su agente de Gemini, DeepSeek y Sakana AI sacan modelo y agente open source, Claude Code suma /eval-builder y OpenAI descarta la automejora recursiva completa. Además, un gusano explota la falla NemesIIS en servidores IIS con ASP.NET, y la efeméride de Hollerith y el censo ruso de 1896.",
       "archivo": "flash-tech-2026-12-15-producido.mp3",
       "pubDate": "Tue, 15 Dec 2026 09:03:23 -0300"
+    },
+    {
+      "fecha": "2026-12-16",
+      "titulo": "Flash Tech — miércoles 16 de diciembre de 2026",
+      "descripcion": "Flash Tech del miércoles 16 de diciembre de 2026: Anthropic revela que tiene unos cuarenta y tres mil agentes trabajando a la vez, Claude Code suma conversaciones por voz, Google y NVIDIA lanzan modelos de decisión, Gemini hace tareas gratis en la Mac y OpenAI dice haber demostrado la conjetura de Beal. Además, la falla crítica Oracle24Shell en Oracle Database, un chismecito con Sam Altman y la efeméride del primer transistor.",
+      "archivo": "flash-tech-2026-12-16-producido.mp3",
+      "pubDate": "Wed, 16 Dec 2026 08:57:00 -0300"
     }
   ]
 }
