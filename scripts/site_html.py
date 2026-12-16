@@ -2,7 +2,9 @@
 from __future__ import annotations
 
 from datetime import datetime
+from functools import lru_cache
 from html import escape as html_escape
+from pathlib import Path
 from typing import Any
 from urllib.parse import quote
 
@@ -16,6 +18,80 @@ from episode_meta import (
     sources_for_episode,
     transcript_cues,
 )
+
+# Assets de tema navideño (SVG inline; Ada se elige en el cliente solo en temporada).
+_ASSETS_DIR = Path(__file__).resolve().parent.parent / "public" / "assets"
+
+ADA_ALT = (
+    "Ada, la conductora de Flash Tech, apoyando el mentón en la mano y sonriendo a cámara"
+)
+ADA_ALT_NAVIDAD = (
+    "Ada, la conductora de Flash Tech, con un gorro navideño rojo, "
+    "apoyando el mentón en la mano y sonriendo a cámara"
+)
+
+# Estrella / etiqueta: mismas paths que mockup_navidad.html.
+_NAV_STAR_PATH = (
+    "M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 "
+    "1.3-6.6L2.5 9.4l6.6-.8z"
+)
+NAV_STAR_SVG = (
+    f'<svg class="nav-star nav-only" viewBox="0 0 24 24" aria-hidden="true" '
+    f'focusable="false"><path d="{_NAV_STAR_PATH}" fill="none" stroke="currentColor" '
+    f'stroke-width="1.6" stroke-linejoin="round"/></svg>'
+)
+NAV_TAG_HTML = (
+    f'<span class="nav-tag nav-only"><svg viewBox="0 0 24 24" aria-hidden="true" '
+    f'focusable="false"><path d="{_NAV_STAR_PATH}" fill="currentColor"/></svg>'
+    f"Edición fiestas</span>"
+)
+
+# Activa .theme-navidad antes del paint (America/Argentina/Buenos_Aires).
+# ?navidad-fecha=AAAA-MM-DD fuerza la fecha (solo para verificación).
+# La lógica de temporada está espejada en is_navidad_season() (tests en Python).
+NAVIDAD_BOOT_SCRIPT = """  <script>
+(function () {
+  function isNavidadSeason(month, day) {
+    return (month === 12 && day >= 8) || (month === 1 && day <= 8);
+  }
+  function argentinaMonthDay(now) {
+    var forced = null;
+    try {
+      forced = new URLSearchParams(location.search).get("navidad-fecha");
+    } catch (e) {}
+    if (forced && /^\\d{4}-\\d{2}-\\d{2}$/.test(forced)) {
+      var p = forced.split("-");
+      return { month: +p[1], day: +p[2] };
+    }
+    var parts = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "America/Argentina/Buenos_Aires",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    }).formatToParts(now || new Date());
+    var map = {};
+    for (var i = 0; i < parts.length; i++) map[parts[i].type] = parts[i].value;
+    return { month: +map.month, day: +map.day };
+  }
+  var md = argentinaMonthDay();
+  if (isNavidadSeason(md.month, md.day)) {
+    document.documentElement.classList.add("theme-navidad");
+  }
+})();
+  </script>"""
+
+
+def is_navidad_season(month: int, day: int) -> bool:
+    """Temporada navideña inclusive: 8 dic → 8 ene (hora Argentina en el cliente)."""
+    return (month == 12 and day >= 8) or (month == 1 and day <= 8)
+
+
+@lru_cache(maxsize=1)
+def _nav_luces_markup() -> str:
+    """Guirnaldas C9 desktop/móvil, inline (aria-hidden en el SVG)."""
+    d = (_ASSETS_DIR / "luces_d.svg").read_text(encoding="utf-8").strip()
+    m = (_ASSETS_DIR / "luces_m.svg").read_text(encoding="utf-8").strip()
+    return f"{d}\n{m}"
 
 # URLs de plataformas: vacías = ocultas en la UI hasta el alta.
 SPOTIFY_URL = ""
@@ -102,6 +178,7 @@ def site_head(
   <link rel="icon" type="image/jpeg" href="{p}cover.jpg">
 {FONT_LINKS}
   <link rel="stylesheet" href="{p}assets/site.css">
+{NAVIDAD_BOOT_SCRIPT}
 </head>
 """
 
@@ -135,6 +212,7 @@ def site_footer(*, depth: int = 0) -> str:
     return f"""<footer>
   <div class="wrap">
     <span>Flash Tech · noticias de tecnología, con Ada</span>
+    <span class="nav-greet nav-only">Felices fiestas desde Flash Tech</span>
     <span><a href="{p}feed.xml">Feed RSS</a> · <a href="/como-se-hace/">Cómo se hace</a></span>
   </div>
 </footer>
@@ -254,7 +332,7 @@ def render_chapters(secciones: list[dict[str, Any]], *, depth: int = 0, audio_hr
     n = len(secciones)
     return f"""
   <section aria-labelledby="h-caps">
-    <h2 id="h-caps">En este episodio</h2>
+    <h2 id="h-caps">En este episodio{NAV_STAR_SVG}</h2>
     <p class="h2-sub">{n} capítulos · tocá el minuto para saltar</p>
     <ol class="caps">
 {chr(10).join(items)}
@@ -291,7 +369,7 @@ def render_transcript(
   <section aria-labelledby="h-tr">
     <details class="transcript"{open_attr}>
       <summary>
-        <h2 id="h-tr">Transcripción</h2>
+        <h2 id="h-tr">Transcripción{NAV_STAR_SVG}</h2>
         <p class="h2-sub">Generada desde el guion y alineada con el audio</p>
       </summary>
       <div class="tr-tools">
@@ -329,7 +407,7 @@ def render_sources(sources: list[dict[str, str]]) -> str:
     n = len(sources)
     return f"""
   <section aria-labelledby="h-src">
-    <h2 id="h-src">Fuentes</h2>
+    <h2 id="h-src">Fuentes{NAV_STAR_SVG}</h2>
     <p class="h2-sub">{n} enlace{"s" if n != 1 else ""} verificado{"s" if n != 1 else ""} por Ada</p>
     <ol class="srcs">
 {chr(10).join(items)}
@@ -416,15 +494,39 @@ def render_hero(
     kicker_label = "Episodio de hoy" if is_today_label else "Episodio"
     kick = fecha_kicker(ep["fecha"])
     dur = duration_display(float(ep["duration_s"]))
+    # Ada navideña solo se asigna a src/srcset si .theme-navidad está activo
+    # (script síncrono tras <picture>); fuera de temporada no hay request.
+    ada_swap = f"""<script>
+(function () {{
+  if (!document.documentElement.classList.contains("theme-navidad")) return;
+  var pic = document.currentScript.previousElementSibling;
+  if (!pic || pic.tagName !== "PICTURE") return;
+  var source = pic.querySelector("source");
+  var img = pic.querySelector("img");
+  if (!source || !img) return;
+  var webp = source.getAttribute("data-navidad-srcset");
+  var png = img.getAttribute("data-navidad-src");
+  var alt = img.getAttribute("data-navidad-alt");
+  if (webp) source.setAttribute("srcset", webp);
+  if (png) {{
+    img.setAttribute("src", png);
+    img.setAttribute("width", "1521");
+    img.setAttribute("height", "2388");
+  }}
+  if (alt) img.setAttribute("alt", alt);
+}})();
+</script>"""
     return f"""
 <section class="hero">
+{_nav_luces_markup()}
   <div class="wrap">
     <div class="hero-intro m-only">
       <p class="kicker">{html_escape(kicker_label)}</p>
       <p class="kicker k2">{html_escape(kick)} · {html_escape(dur)}</p>
+      <div class="nav-tag-row nav-only">{NAV_TAG_HTML}</div>
     </div>
     <div class="hero-main">
-      <p class="kicker d-only">{html_escape(kicker_label)}<span class="sep">/</span>{html_escape(kick)}<span class="sep">/</span>{html_escape(dur)}</p>
+      <p class="kicker d-only">{html_escape(kicker_label)}<span class="sep">/</span>{html_escape(kick)}<span class="sep">/</span>{html_escape(dur)}{NAV_TAG_HTML}</p>
       <h1>{html_escape(title)}</h1>
       <p class="lead">{html_escape(lead)}</p>
       {render_player(ep, secciones, depth=depth)}
@@ -432,9 +534,10 @@ def render_hero(
     </div>
     <figure class="hero-ada">
       <picture>
-        <source srcset="{p}assets/ada_hero_pose.webp" type="image/webp">
-        <img src="{p}assets/ada_hero_pose.png" width="1461" height="2148" alt="Ada, la conductora de Flash Tech, apoyando el mentón en la mano y sonriendo a cámara">
+        <source srcset="{p}assets/ada_hero_pose.webp" type="image/webp" data-navidad-srcset="{p}assets/ada_hero_navidad.webp">
+        <img src="{p}assets/ada_hero_pose.png" width="1461" height="2148" alt="{html_escape(ADA_ALT)}" data-navidad-src="{p}assets/ada_hero_navidad.png" data-navidad-alt="{html_escape(ADA_ALT_NAVIDAD)}">
       </picture>
+      {ada_swap}
     </figure>
   </div>
 </section>

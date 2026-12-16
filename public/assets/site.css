@@ -247,3 +247,39 @@ footer a:hover{text-decoration:underline}
   .esp-hero-fig{padding:0 0 var(--s5);grid-row:1}
   .esp-hero .hero-main{grid-row:2}
 }
+
+/* ===== Tema navideño (class="theme-navidad" en <html>, temporada 8/12–8/1) ===== */
+.theme-navidad{
+  --noel:#C8372D; --noel-soft:#F2A9A0; --pino:#1F5A3A; --pino-soft:#A9C7A0;
+}
+.nav-only{display:none}
+.theme-navidad .nav-only{display:block}
+.theme-navidad svg.nav-only{display:inline-block}
+.theme-navidad span.nav-only{display:inline}
+.theme-navidad .nav-tag.nav-only{display:inline-flex}
+/* Ada con gorro: lienzo 1521×2388 vs 1461×2148; escala para igualar el cuerpo */
+.theme-navidad .hero{position:relative;isolation:isolate}
+.theme-navidad .hero .wrap{position:relative;z-index:1}
+.theme-navidad .hero-ada img{width:104.11%;max-width:none;margin-top:-16.43%;position:relative;z-index:1}
+.theme-navidad .hero-ada figcaption{z-index:2}
+/* guirnalda C9 detrás de Ada y del texto */
+.theme-navidad .nav-luces{position:absolute;top:0;left:0;width:100%;height:auto;pointer-events:none;z-index:-1;overflow:visible}
+.theme-navidad .nav-luces .b-y{filter:drop-shadow(0 0 4px rgba(246,201,69,.55))}
+.theme-navidad .nav-luces .b-g{filter:drop-shadow(0 0 4px rgba(62,154,80,.55))}
+.theme-navidad .nav-luces .b-r{filter:drop-shadow(0 0 4px rgba(217,58,43,.55))}
+.theme-navidad .nav-luces .b-o{filter:drop-shadow(0 0 4px rgba(238,138,27,.55))}
+.theme-navidad svg.nav-luces-d.nav-only{display:block}
+.theme-navidad svg.nav-luces-m.nav-only{display:none}
+.nav-tag{align-items:center;gap:6px;margin-left:12px;padding:3px 9px 3px 7px;border:1px solid var(--noel);border-radius:var(--r);color:var(--offwhite);font:500 12px/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;vertical-align:2px;white-space:nowrap}
+.nav-tag svg{width:11px;height:11px;color:var(--noel-soft)}
+.theme-navidad .nav-star{width:16px;height:16px;margin-left:10px;color:var(--noel);vertical-align:1px}
+.theme-navidad footer .nav-greet{color:var(--noel-soft);font:italic 400 15px var(--f-serif)}
+.theme-navidad footer .wrap{align-items:center}
+@media (max-width:640px){
+  .theme-navidad svg.nav-luces-d.nav-only{display:none}
+  .theme-navidad svg.nav-luces-m.nav-only{display:block}
+  .theme-navidad .hero-ada img{margin-top:-8%}
+  .nav-tag{margin-left:0}
+  .theme-navidad .hero-intro .nav-tag-row{margin-top:8px}
+  .theme-navidad footer .nav-greet{order:3}
+}
