@@ -17,6 +17,7 @@ sys.path.insert(0, str(SCRIPTS))
 
 import actualizar_feed as af  # noqa: E402
 import episode_meta as em  # noqa: E402
+import site_html as sh  # noqa: E402
 
 
 NS = {
@@ -130,7 +131,17 @@ class FeedIntegrationTests(unittest.TestCase):
             shutil.copy2(REPO / "public" / "cover.jpg", site / "cover.jpg")
             assets = site / "assets"
             assets.mkdir()
-            for name in ("logo.png", "ada_hero_pose.webp", "ada_hero_pose.png", "site.css", "site.js"):
+            for name in (
+                "logo.png",
+                "ada_hero_pose.webp",
+                "ada_hero_pose.png",
+                "ada_hero_navidad.webp",
+                "ada_hero_navidad.png",
+                "luces_d.svg",
+                "luces_m.svg",
+                "site.css",
+                "site.js",
+            ):
                 src = REPO / "public" / "assets" / name
                 if src.exists():
                     shutil.copy2(src, assets / name)
@@ -189,6 +200,19 @@ class FeedIntegrationTests(unittest.TestCase):
                 self.assertNotIn("index.html#como-se-hace", index)
                 self.assertNotIn('href="index.html"', index)
                 self.assertIn('href="/"', index)
+                # Tema navideño: markup presente, Ada navideña solo en data-* (no en src fijo)
+                self.assertIn("isNavidadSeason", index)
+                self.assertIn("theme-navidad", index)
+                self.assertIn("Felices fiestas desde Flash Tech", index)
+                self.assertIn("Edición fiestas", index)
+                self.assertIn("nav-luces", index)
+                self.assertIn('data-navidad-srcset="assets/ada_hero_navidad.webp"', index)
+                self.assertIn('data-navidad-src="assets/ada_hero_navidad.png"', index)
+                # Ada navideña solo en data-*; el src/srcset estáticos siguen en pose
+                self.assertIn('src="assets/ada_hero_pose.png"', index)
+                self.assertIn('srcset="assets/ada_hero_pose.webp"', index)
+                self.assertNotRegex(index, r'\ssrc="assets/ada_hero_navidad\.(png|webp)"')
+                self.assertNotRegex(index, r'\ssrcset="assets/ada_hero_navidad\.(png|webp)"')
 
                 page = site / "episodios" / "2026-12-12" / "index.html"
                 self.assertTrue(page.is_file())
@@ -196,6 +220,7 @@ class FeedIntegrationTests(unittest.TestCase):
                 self.assertIn("En este episodio", html)
                 self.assertIn("Transcripción", html)
                 self.assertIn("Fuentes", html)
+                self.assertIn("nav-star", html)
                 self.assertIn("Linus", html)
                 self.assertIn('href="/como-se-hace/"', html)
                 self.assertNotIn("index.html#como-se-hace", html)
@@ -233,6 +258,24 @@ class FuentesParseTests(unittest.TestCase):
         self.assertGreaterEqual(len(fuentes), 8)
         urls = {f["url"] for f in fuentes}
         self.assertTrue(any("openai.com" in u for u in urls))
+
+
+class NavidadSeasonTests(unittest.TestCase):
+    """Espejo en Python de isNavidadSeason() del script inline (sin runner JS)."""
+
+    def test_boundaries(self):
+        cases = [
+            (12, 7, False),
+            (12, 8, True),
+            (12, 31, True),
+            (1, 1, True),
+            (1, 8, True),
+            (1, 9, False),
+            (6, 15, False),
+        ]
+        for month, day, expected in cases:
+            with self.subTest(month=month, day=day):
+                self.assertEqual(sh.is_navidad_season(month, day), expected)
 
 
 if __name__ == "__main__":

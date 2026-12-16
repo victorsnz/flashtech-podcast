@@ -12,6 +12,36 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@700&family=IBM+Plex+Sans:wght@400;600&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/site.css">
+  <script>
+(function () {
+  function isNavidadSeason(month, day) {
+    return (month === 12 && day >= 8) || (month === 1 && day <= 8);
+  }
+  function argentinaMonthDay(now) {
+    var forced = null;
+    try {
+      forced = new URLSearchParams(location.search).get("navidad-fecha");
+    } catch (e) {}
+    if (forced && /^\d{4}-\d{2}-\d{2}$/.test(forced)) {
+      var p = forced.split("-");
+      return { month: +p[1], day: +p[2] };
+    }
+    var parts = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "America/Argentina/Buenos_Aires",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    }).formatToParts(now || new Date());
+    var map = {};
+    for (var i = 0; i < parts.length; i++) map[parts[i].type] = parts[i].value;
+    return { month: +map.month, day: +map.day };
+  }
+  var md = argentinaMonthDay();
+  if (isNavidadSeason(md.month, md.day)) {
+    document.documentElement.classList.add("theme-navidad");
+  }
+})();
+  </script>
 </head>
 <body class="especial">
 <header class="top">
@@ -75,7 +105,7 @@
   <div>
 
   <section aria-labelledby="h-caps">
-    <h2 id="h-caps">En este episodio</h2>
+    <h2 id="h-caps">En este episodio<svg class="nav-star nav-only" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></h2>
     <p class="h2-sub">11 capítulos · tocá el minuto para saltar</p>
     <ol class="caps">
 <li class="cap" data-chapter data-start="9.4" data-title="Flash Tech, edición especial The Game Awards 2026" aria-current="true">
@@ -173,7 +203,7 @@
   <section aria-labelledby="h-tr">
     <details class="transcript" open>
       <summary>
-        <h2 id="h-tr">Transcripción</h2>
+        <h2 id="h-tr">Transcripción<svg class="nav-star nav-only" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></h2>
         <p class="h2-sub">Generada desde el guion y alineada con el audio</p>
       </summary>
       <div class="tr-tools">
@@ -202,7 +232,7 @@
 
 
   <section aria-labelledby="h-src">
-    <h2 id="h-src">Fuentes</h2>
+    <h2 id="h-src">Fuentes<svg class="nav-star nav-only" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></h2>
     <p class="h2-sub">37 enlaces verificados por Ada</p>
     <ol class="srcs">
 <li>
@@ -425,6 +455,7 @@
 <footer>
   <div class="wrap">
     <span>Flash Tech · noticias de tecnología, con Ada</span>
+    <span class="nav-greet nav-only">Felices fiestas desde Flash Tech</span>
     <span><a href="../../feed.xml">Feed RSS</a> · <a href="/como-se-hace/">Cómo se hace</a></span>
   </div>
 </footer>

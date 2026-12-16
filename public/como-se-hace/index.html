@@ -12,6 +12,36 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@700&family=IBM+Plex+Sans:wght@400;600&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/site.css">
+  <script>
+(function () {
+  function isNavidadSeason(month, day) {
+    return (month === 12 && day >= 8) || (month === 1 && day <= 8);
+  }
+  function argentinaMonthDay(now) {
+    var forced = null;
+    try {
+      forced = new URLSearchParams(location.search).get("navidad-fecha");
+    } catch (e) {}
+    if (forced && /^\d{4}-\d{2}-\d{2}$/.test(forced)) {
+      var p = forced.split("-");
+      return { month: +p[1], day: +p[2] };
+    }
+    var parts = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "America/Argentina/Buenos_Aires",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    }).formatToParts(now || new Date());
+    var map = {};
+    for (var i = 0; i < parts.length; i++) map[parts[i].type] = parts[i].value;
+    return { month: +map.month, day: +map.day };
+  }
+  var md = argentinaMonthDay();
+  if (isNavidadSeason(md.month, md.day)) {
+    document.documentElement.classList.add("theme-navidad");
+  }
+})();
+  </script>
 </head>
 
 <body>
@@ -99,6 +129,7 @@
 <footer>
   <div class="wrap">
     <span>Flash Tech · noticias de tecnología, con Ada</span>
+    <span class="nav-greet nav-only">Felices fiestas desde Flash Tech</span>
     <span><a href="../feed.xml">Feed RSS</a> · <a href="/como-se-hace/">Cómo se hace</a></span>
   </div>
 </footer>

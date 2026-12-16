@@ -606,6 +606,10 @@ def validate() -> int:
         SITE_DIR / "assets" / "logo.png",
         SITE_DIR / "assets" / "ada_hero_pose.webp",
         SITE_DIR / "assets" / "ada_hero_pose.png",
+        SITE_DIR / "assets" / "ada_hero_navidad.webp",
+        SITE_DIR / "assets" / "ada_hero_navidad.png",
+        SITE_DIR / "assets" / "luces_d.svg",
+        SITE_DIR / "assets" / "luces_m.svg",
         SITE_DIR / "assets" / "site.css",
         SITE_DIR / "assets" / "site.js",
     ):
