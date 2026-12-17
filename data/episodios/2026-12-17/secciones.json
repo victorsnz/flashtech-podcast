@@ -44,7 +44,7 @@
     "cifra": "US$2,5 millones"
   },
   {
-    "inicio": 128.6,
+    "inicio": 126.7,
     "tipo": "noticia",
     "titular": "Google lanza Gemini Titanium",
     "fuente": "Blog de Google y post de Sundar Pichai en X",
@@ -61,7 +61,7 @@
     "cifra": "100+ zero-days"
   },
   {
-    "inicio": 174.1,
+    "inicio": 172.2,
     "tipo": "noticia",
     "titular": "Gemini Live Duplex 1 y Live 1",
     "fuente": "Blog de Google",
@@ -73,7 +73,7 @@
     ]
   },
   {
-    "inicio": 214.7,
+    "inicio": 212.8,
     "tipo": "noticia",
     "titular": "Claude en todo Microsoft 365",
     "fuente": "Sitio de Claude y cuenta de Claude en X",
@@ -89,7 +89,7 @@
     ]
   },
   {
-    "inicio": 253.6,
+    "inicio": 251.7,
     "tipo": "noticia",
     "titular": "GitHub Copilot disponible en Xcode",
     "fuente": "Changelog de GitHub",
@@ -101,7 +101,7 @@
     ]
   },
   {
-    "inicio": 284.1,
+    "inicio": 282.2,
     "tipo": "vulnerabilidades",
     "titular": "Dirty Wrap: falla grave en Linux",
     "fuente": "Lista de correo oss-sec y página de seguridad de Ubuntu",
@@ -117,7 +117,7 @@
     ]
   },
   {
-    "inicio": 333.7,
+    "inicio": 331.8,
     "tipo": "chismecito",
     "titular": "Altman y el mini auto volador",
     "fuente": "Cuenta de Sam Altman en X",
@@ -137,7 +137,7 @@
     ]
   },
   {
-    "inicio": 379.4,
+    "inicio": 374.4,
     "tipo": "efemeride",
     "titular": "Nace Kenneth Iverson, creador de APL",
     "fuente": "Computer History Museum",
@@ -150,7 +150,7 @@
     "cifra": "106 años"
   },
   {
-    "inicio": 403.9,
+    "inicio": 398.9,
     "tipo": "cierre",
     "titular": "Cierre de jueves",
     "fuente": "",
