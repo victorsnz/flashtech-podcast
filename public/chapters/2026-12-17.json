@@ -1,0 +1,74 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 7.2,
+      "title": "Saludo de apertura",
+      "toc": true
+    },
+    {
+      "startTime": 11.7,
+      "title": "Flash Tech, jueves 17 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 43.4,
+      "title": "Replit compra Cline",
+      "toc": true,
+      "url": "https://replit.com/news/replit-acquires-cline"
+    },
+    {
+      "startTime": 83.9,
+      "title": "Cognition compra Zellic y V12",
+      "toc": true,
+      "url": "https://cognition.com/blog/zellic-joining-cognition"
+    },
+    {
+      "startTime": 128.6,
+      "title": "Google lanza Gemini Titanium",
+      "toc": true,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "startTime": 174.1,
+      "title": "Gemini Live Duplex 1 y Live 1",
+      "toc": true,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "startTime": 214.7,
+      "title": "Claude en todo Microsoft 365",
+      "toc": true,
+      "url": "https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook"
+    },
+    {
+      "startTime": 253.6,
+      "title": "GitHub Copilot disponible en Xcode",
+      "toc": true,
+      "url": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+    },
+    {
+      "startTime": 284.1,
+      "title": "Dirty Wrap: falla grave en Linux",
+      "toc": true,
+      "url": "https://seclists.org/oss-sec/2026/q4/1214"
+    },
+    {
+      "startTime": 333.7,
+      "title": "Altman y el mini auto volador",
+      "toc": true,
+      "url": "https://x.com/sama/status/2133338112294302061"
+    },
+    {
+      "startTime": 379.4,
+      "title": "Nace Kenneth Iverson, creador de APL",
+      "toc": true,
+      "url": "https://www.computerhistory.org/tdih/december/17/"
+    },
+    {
+      "startTime": 403.9,
+      "title": "Cierre de jueves",
+      "toc": true
+    }
+  ]
+}

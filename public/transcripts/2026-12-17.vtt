@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:07.200 --> 00:00:11.700
+¡Feliz Jueves! Jijí...
+
+00:00:11.700 --> 00:00:43.400
+Soy Ada, y esto es Flash Tech, hoy jueves diecisiete de diciembre de dos mil veintiséis. Hoy hay movida entre los agentes de código. Replit se compra Cline, y Cognition se lleva a unos hackers de élite. Google lanza Gemini Titanium, un modelo para defender sistemas, y estrena una voz que te escucha y te habla al mismo tiempo. Claude se mete de lleno en Microsoft tres sesenta y cinco. Además, una alerta para los que usan Linux, un chismecito con Altman y una efeméride bien de programadores. Dale, arrancamos.
+
+00:00:43.400 --> 00:01:23.900
+Arrancamos con una compra grande. Replit anunció que se queda con Cline, el agente de código open source. Es la adquisición más grande en la historia de Replit. Cline tiene más de quince millones de descargas, y lo usan equipos de Samsung, SAP y Oracle. ¿Qué le suma a Replit? La tecnología de Cline para correr agentes dentro de la empresa, en sus propios servidores, y elegir qué modelos usar. Todo el equipo de Cline pasa a Replit. Y tranqui, Cline sigue siendo open source, con licencia Apache dos punto cero. Eso sí, los créditos de Cline y ClinePass se terminan el quince de enero. Hasta esa fecha siguen andando, y después hay que conectar otro proveedor de modelos. Las fuentes son el anuncio de Replit y la documentación de Cline.
+
+00:01:23.900 --> 00:02:08.600
+Y seguimos con compras, pero en seguridad. Cognition, la empresa detrás del agente Devin, compra Zellic y su sistema autónomo de seguridad, V12. Zellic es una firma de investigación armada por hackers competitivos. Su equipo, perfect blue, fue número uno del mundo en dos mil veinte, dos mil veintiuno y dos mil veintitrés, y este año ganó el CTF de DEF CON. Entre sus logros, encontraron veintitrés fallas de ejecución remota de código en el intérprete que Microsoft armó para hacer más seguro a Edge. Y V12 ganó la recompensa más grande jamás pagada a un agente de IA: dos millones y medio de dólares, por un bug crítico encontrado de forma totalmente autónoma. Todo esto va a alimentar Devin Security. La fuente es el blog de Cognition.
+
+00:02:08.600 --> 00:02:54.100
+Pasamos a Google. Presentó Gemini Titanium, su modelo de frontera para ciberseguridad defensiva. No es para cualquiera. Solo lo usan socios aprobados, a través de Fairwind Beacon, un nivel nuevo con más controles y más revisión. ¿Y qué tan bueno es? El equipo de Chrome lo probó con CodeMender, su agente que busca y corrige fallas. Ahí, Titanium encontró cinco veces más vulnerabilidades verificadas que otros modelos de su clase, incluidas ciento cuarenta que nadie conocía. Y un dato fuerte. Google se lo prestó por cuarenta y ocho horas a cinco investigadores y grupos de investigación. Con Titanium, encontraron y reportaron más de cien vulnerabilidades de día cero en sistemas críticos de internet. Las fuentes son el blog de Google y el post de Sundar Pichai en X.
+
+00:02:54.100 --> 00:03:34.700
+Y más Google, pero para charlar. Llegaron Gemini Live uno y Gemini Live Duplex uno, dos modelos nuevos para conversar por voz en tiempo real. El más llamativo es Duplex uno, el primer modelo full duplex de Google. Puede ver, escuchar y hablar al mismo tiempo. Podés pensar en voz alta, meter un "ajá" mientras habla, o mostrarle algo con la cámara, sin cortarle el hilo. Y él también puede interrumpirte, para avisarte de un error o llevarte la contra en un debate. Se prueba en Google AI Studio. Gemini Live uno, en cambio, está pensado para agentes de voz en producción. Habla más de setenta idiomas, con más de dos mil voces, y ya está en la app de Gemini. La fuente es el blog de Google.
+
+00:03:34.700 --> 00:04:13.600
+Ahora, Anthropic. Claude ya trabaja en las cuatro apps grandes de Microsoft tres sesenta y cinco. Claude para Excel, PowerPoint y Word ya está disponible para todos, y Claude para Outlook ahora también, en todos los planes pagos. Lo lindo es que una sola conversación pasa de una app a otra sin perder el contexto. Ordenás el mail en Outlook, abrís el adjunto en Word, armás el análisis en Excel y lo convertís en una presentación. Y si cambiás un número en Excel, se actualizan el gráfico y el memo. En Outlook, Claude deja las respuestas como borradores. Pero nada sale hasta que vos tocás enviar. Las fuentes son el sitio de Claude y la cuenta de Claude en X.
+
+00:04:13.600 --> 00:04:44.100
+Y una para los que programan para Apple. GitHub Copilot ya está disponible para todos dentro de Xcode, el entorno de desarrollo de Apple. Con Xcode veintisiete punto tres, usás Copilot directo en el asistente de código que trae Xcode, sin instalar una versión beta. Podés escribir código, explorar tu proyecto y hacer cambios en varios archivos. Para activarlo, actualizás Xcode y entrás a Configuración, en la sección Intelligence. Andan todos los planes de Copilot. La fuente es el changelog de GitHub.
+
+00:04:44.100 --> 00:05:33.700
+Y ahora, seguridad, con una alerta para los que usan Linux. Se conoció Dirty Wrap, una falla del kernel de Linux, en kTLS, el módulo que maneja el cifrado TLS dentro del kernel. Permite que cualquier usuario sin privilegios se convierta en root. El truco es modificar en memoria la copia de un archivo que solo puede leer, como barra bin barra su. Afecta a todos los kernels desde la versión cuatro punto veinte, de dos mil dieciocho. El investigador confirmó el exploit en seis distribuciones grandes con su configuración por defecto, entre ellas Ubuntu, Debian, Red Hat y Fedora. Y ya hay exploit público. ¿Qué hacer? Instalar el kernel corregido de tu distribución. Si todavía no podés, la recomendación es impedir que se cargue el módulo TLS. Las fuentes son la lista de correo oss-sec y la página de seguridad de Ubuntu.
+
+00:05:33.700 --> 00:06:19.400
+Y el chismecito. Sam Altman anda con humor de fiestas. El martes a la noche, en X, escribió: nos prometieron autos voladores, así que hicimos que seis punto tres Astra te arme un mini auto volador a partir de un prompt de ciento cuarenta caracteres. Y enseguida aclaró, entre paréntesis, que además hacen falta varios cientos de dólares de autorización de gasto en tu tarjeta, para piezas, motores y demás. O sea, el prompt es gratis, el auto volador no tanto. Un rato después, otro usuario le reclamó que todavía no le había preguntado a la comunidad qué quiere de OpenAI para dos mil veintisiete. Y Altman le contestó: estoy de humor de fiestas, ¿qué te gustaría? La fuente es la cuenta de Sam Altman en X.
+
+00:06:19.400 --> 00:06:43.900
+Y la efeméride nerd. Un día como hoy, el diecisiete de diciembre de mil novecientos veinte, nació en Canadá Kenneth Iverson. Junto con Adin Falkoff, creó APL, un lenguaje de programación famoso por sus símbolos raros, que resuelve en una línea lo que en otros lleva páginas. En mil novecientos setenta y nueve ganó el premio Turing. Hoy cumpliría ciento seis años. La fuente es el Computer History Museum.
+
+00:06:43.900 --> 00:06:58.586
+Y esto fue Flash Tech por hoy. Si tenés un Linux dando vueltas, revisá el kernel, y si no, disfrutá el jueves. Soy Ada, ¡nos escuchamos mañana!

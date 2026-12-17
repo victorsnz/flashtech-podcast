@@ -1,0 +1,159 @@
+[
+  {
+    "inicio": 7.2,
+    "tipo": "apertura",
+    "titular": "Saludo de apertura",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 11.7,
+    "tipo": "apertura",
+    "titular": "Flash Tech, jueves 17 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 43.4,
+    "tipo": "noticia",
+    "titular": "Replit compra Cline",
+    "fuente": "Anuncio de Replit y documentación de Cline",
+    "urls": [
+      {
+        "label": "Replit — Replit Acquires Cline to Accelerate Enterprise AI",
+        "url": "https://replit.com/news/replit-acquires-cline"
+      },
+      {
+        "label": "Cline — Cline is joining Replit",
+        "url": "https://docs.cline.bot/joining-replit"
+      }
+    ],
+    "cifra": "15 millones de descargas"
+  },
+  {
+    "inicio": 83.9,
+    "tipo": "noticia",
+    "titular": "Cognition compra Zellic y V12",
+    "fuente": "Blog de Cognition",
+    "urls": [
+      {
+        "label": "Cognition — Cognition is acquiring Zellic and V12",
+        "url": "https://cognition.com/blog/zellic-joining-cognition"
+      }
+    ],
+    "cifra": "US$2,5 millones"
+  },
+  {
+    "inicio": 128.6,
+    "tipo": "noticia",
+    "titular": "Google lanza Gemini Titanium",
+    "fuente": "Blog de Google y post de Sundar Pichai en X",
+    "urls": [
+      {
+        "label": "Google — Advancing frontier cyber defense with Gemini Titanium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      },
+      {
+        "label": "Sundar Pichai en X — Gemini Titanium",
+        "url": "https://x.com/sundarpichai/status/2133230996388827377"
+      }
+    ],
+    "cifra": "100+ zero-days"
+  },
+  {
+    "inicio": 174.1,
+    "tipo": "noticia",
+    "titular": "Gemini Live Duplex 1 y Live 1",
+    "fuente": "Blog de Google",
+    "urls": [
+      {
+        "label": "Google — Gemini Live 1 and Gemini Live Duplex 1",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+      }
+    ]
+  },
+  {
+    "inicio": 214.7,
+    "tipo": "noticia",
+    "titular": "Claude en todo Microsoft 365",
+    "fuente": "Sitio de Claude y cuenta de Claude en X",
+    "urls": [
+      {
+        "label": "Claude — Collaborate with Claude across Excel, PowerPoint, Word and Outlook",
+        "url": "https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook"
+      },
+      {
+        "label": "Claude en X — Claude for Outlook generally available",
+        "url": "https://x.com/claudeai/status/2133249367868092649"
+      }
+    ]
+  },
+  {
+    "inicio": 253.6,
+    "tipo": "noticia",
+    "titular": "GitHub Copilot disponible en Xcode",
+    "fuente": "Changelog de GitHub",
+    "urls": [
+      {
+        "label": "GitHub Changelog — GitHub Copilot is now generally available in Xcode",
+        "url": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+      }
+    ]
+  },
+  {
+    "inicio": 284.1,
+    "tipo": "vulnerabilidades",
+    "titular": "Dirty Wrap: falla grave en Linux",
+    "fuente": "Lista de correo oss-sec y página de seguridad de Ubuntu",
+    "urls": [
+      {
+        "label": "oss-sec — CVE-2026-145930 \"Dirty Wrap\"",
+        "url": "https://seclists.org/oss-sec/2026/q4/1214"
+      },
+      {
+        "label": "Ubuntu — CVE-2026-145930",
+        "url": "https://ubuntu.com/security/CVE-2026-145930"
+      }
+    ]
+  },
+  {
+    "inicio": 333.7,
+    "tipo": "chismecito",
+    "titular": "Altman y el mini auto volador",
+    "fuente": "Cuenta de Sam Altman en X",
+    "urls": [
+      {
+        "label": "Sam Altman en X — mini flying car con GPT-6.3 Astra",
+        "url": "https://x.com/sama/status/2133338112294302061"
+      },
+      {
+        "label": "Sam Altman en X — autorización de gasto para piezas",
+        "url": "https://x.com/sama/status/2133338224638742597"
+      },
+      {
+        "label": "Sam Altman en X — estoy de humor de fiestas",
+        "url": "https://x.com/sama/status/2133344816138510499"
+      }
+    ]
+  },
+  {
+    "inicio": 379.4,
+    "tipo": "efemeride",
+    "titular": "Nace Kenneth Iverson, creador de APL",
+    "fuente": "Computer History Museum",
+    "urls": [
+      {
+        "label": "Computer History Museum — December 17: APL Co-Inventor Iverson Born",
+        "url": "https://www.computerhistory.org/tdih/december/17/"
+      }
+    ],
+    "cifra": "106 años"
+  },
+  {
+    "inicio": 403.9,
+    "tipo": "cierre",
+    "titular": "Cierre de jueves",
+    "fuente": "",
+    "urls": []
+  }
+]

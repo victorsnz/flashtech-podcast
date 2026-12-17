@@ -1,0 +1,26 @@
+# Flash Tech — jueves 17 de diciembre de 2026 — Fuentes
+
+- noticia: Replit compra Cline (Anuncio de Replit y documentación de Cline)
+   - https://replit.com/news/replit-acquires-cline
+   - https://docs.cline.bot/joining-replit
+- noticia: Cognition compra Zellic y V12 (Blog de Cognition)
+   - https://cognition.com/blog/zellic-joining-cognition
+- noticia: Google lanza Gemini Titanium (Blog de Google y post de Sundar Pichai en X)
+   - https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+   - https://x.com/sundarpichai/status/2133230996388827377
+- noticia: Gemini Live Duplex 1 y Live 1 (Blog de Google)
+   - https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+- noticia: Claude en todo Microsoft 365 (Sitio de Claude y cuenta de Claude en X)
+   - https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook
+   - https://x.com/claudeai/status/2133249367868092649
+- noticia: GitHub Copilot disponible en Xcode (Changelog de GitHub)
+   - https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/
+- vulnerabilidades: Dirty Wrap, falla grave en el kernel de Linux (Lista de correo oss-sec y página de seguridad de Ubuntu)
+   - https://seclists.org/oss-sec/2026/q4/1214
+   - https://ubuntu.com/security/CVE-2026-145930
+- chismecito: Altman y el mini auto volador (Cuenta de Sam Altman en X)
+   - https://x.com/sama/status/2133338112294302061
+   - https://x.com/sama/status/2133338224638742597
+   - https://x.com/sama/status/2133344816138510499
+- efeméride: Nace Kenneth Iverson, creador de APL (Computer History Museum)
+   - https://www.computerhistory.org/tdih/december/17/

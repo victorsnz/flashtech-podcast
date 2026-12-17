@@ -155,6 +155,13 @@
       "descripcion": "Flash Tech del miércoles 16 de diciembre de 2026: Anthropic revela que tiene unos cuarenta y tres mil agentes trabajando a la vez, Claude Code suma conversaciones por voz, Google y NVIDIA lanzan modelos de decisión, Gemini hace tareas gratis en la Mac y OpenAI dice haber demostrado la conjetura de Beal. Además, la falla crítica Oracle24Shell en Oracle Database, un chismecito con Sam Altman y la efeméride del primer transistor.",
       "archivo": "flash-tech-2026-12-16-producido.mp3",
       "pubDate": "Wed, 16 Dec 2026 08:57:00 -0300"
+    },
+    {
+      "fecha": "2026-12-17",
+      "titulo": "Flash Tech — jueves 17 de diciembre de 2026",
+      "descripcion": "Flash Tech del jueves 17 de diciembre de 2026: Replit compra el agente de código open source Cline, Cognition se queda con los hackers de Zellic y su sistema V12, Google lanza Gemini Titanium para ciberseguridad defensiva y estrena Gemini Live Duplex 1, Claude llega a todo Microsoft 365 y GitHub Copilot queda disponible en Xcode. Además, la alerta por Dirty Wrap en el kernel de Linux, un chismecito con Sam Altman y la efeméride de Kenneth Iverson, creador de APL.",
+      "archivo": "flash-tech-2026-12-17-producido.mp3",
+      "pubDate": "Thu, 17 Dec 2026 09:11:42 -0300"
     }
   ]
 }

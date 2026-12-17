@@ -1,0 +1,157 @@
+[   7.2-   8.3] ¿Feliz jueves?
+[  11.7-  16.8] Soy Ada y esto es Flash Tech, hoy jueves 17 de diciembre de 2026.
+[  17.6-  19.6] Hoy hay movida entre los agentes de código.
+[  20.0-  23.6] Replit se compra Klein y Cognition se lleva unos hackers de Elite.
+[  24.1-  28.3] Google lanza Gemini Titanium, un modelo para defender sistemas y estrena una voz
+[  28.3-  30.1] que te escucha y te habla al mismo tiempo.
+[  30.6-  33.0] Cloud se mete de lleno en Microsoft 365.
+[  33.5-  37.6] Además, una alerta para los que usan Linux, un chismecito con Altman y una
+[  37.6-  39.2] efemeride bien de programadores.
+[  39.7-  40.6] Dale, arrancamos.
+[  43.4-  45.0] Arrancamos con una compra grande.
+[  45.6-  48.9] Replit anunció que se queda con Klein, el agente de código open source.
+[  49.3-  51.9] Es la adquisición más grande en la historia de Replit.
+[  52.1-  55.2] Klein tiene más de 15 millones de descargas y lo usan equipos de
+[  55.2-  56.7] Samsung, SAP y Oracle.
+[  56.7-  56.8] .
+[  56.9-  60.9] ¿Qué le suma a Replit, la tecnología de Klein para correr agentes dentro de la
+[  60.9-  64.0] empresa, en sus propios servidores, y elegir qué modelos usar?
+[  64.5-  66.5] Todo el equipo de Klein pasa a Replit.
+[  66.6-  70.4] Y tranqui, Klein sigue siendo open source con licencia Apache 2.0.
+[  70.6-  73.8] Eso sí, los créditos de Klein y Klein Pass se terminan el 15 de
+[  73.8-  74.1] enero.
+[  74.5-  77.4] Hasta esa fecha siguen andando y después hay que conectar otro
+[  77.4-  78.3] proveedor de modelos.
+[  78.7-  81.4] Las fuentes son el anuncio de Replit y la documentación de Klein.
+[  83.9-  86.3] Y seguimos con compras, pero en seguridad.
+[  87.0-  90.2] Cognition, la empresa detrás del agente Devin, compra Selic y su
+[  90.2-  92.3] sistema autónomo de seguridad V12.
+[  92.9-  95.3] Selic es una firma de investigación armada por hackers
+[  95.3-  96.0] competitivos.
+[  96.4-  99.5] Su equipo, Perfect Blue, fue número uno del mundo en 2020,
+[  99.7- 101.1] 2021 y 2023.
+[ 101.6- 103.6] Y este año ganó el CTF de DEF CON.
+[ 104.2- 107.4] Entre sus logros, encontraron 23 fallas de ejecución remota de
+[ 107.4- 110.1] código en el intérprete que Microsoft armó para hacer más
+[ 110.1- 110.8] seguro a Edge.
+[ 111.3- 115.9] Ich bin el gran fueres y gané la recompensa más grande jamás
+[ 115.9- 119.4] pagada a un agente de IA, 2 millones y medio de dólares
+[ 119.4- 122.6] por un book crítico encontrado de forma totalmente autónoma.
+[ 122.8- 124.5] Todo esto va a alimentar Devin Security.
+[ 124.9- 126.9] La fuente es el blog de Cognition.
+[ 128.6- 129.4] Pasamos a Google.
+[ 129.7- 132.5] Presentó Gemini Titanium, su modelo de frontera para
+[ 132.5- 133.9] ciberseguridad defensiva.
+[ 134.3- 135.1] No es para cualquiera.
+[ 135.4- 138.0] Solo lo usan socios aprobados a través de Firebrand
+[ 138.8- 141.4] un nivel nuevo con más controles y más revisión.
+[ 141.8- 142.6] ¿Y qué tan bueno es?
+[ 143.1- 145.4] El equipo de Chrome lo probó con Code Mender,
+[ 145.7- 148.0] su agente que busca y corrige fallas.
+[ 148.2- 151.3] Ahí, Titanium encontró 5 veces más vulnerabilidades
+[ 151.3- 153.5] verificadas que otros modelos de su clase,
+[ 154.0- 156.2] incluidas 140 que nadie conocía.
+[ 156.7- 160.4] Y un dato fuerte, Google se lo prestó por 48 horas a 5
+[ 160.4- 162.0] investigadores y grupos de investigación.
+[ 162.5- 165.1] Con Titanium, encontraron y reportaron más de 100
+[ 165.1- 167.8] vulnerabilidades de día cero en sistemas críticos de
+[ 167.8- 168.1] internet.
+[ 168.6- 171.0] Las fuentes son el blog de Google y el post de Sundar
+[ 171.0- 171.7] Pichai en X.
+[ 174.1- 175.9] Y más Google, pero para charlar.
+[ 176.2- 179.4] Llegaron Gemini Live 1 y Gemini Live Duplex 1,
+[ 179.8- 181.9] dos modelos nuevos para conversar por voz en tiempo
+[ 181.9- 182.2] real.
+[ 182.7- 184.1] El más llamativo es Duplex 1,
+[ 184.3- 186.3] el primer modelo full duplex de Google.
+[ 186.7- 188.9] Puede ver, escuchar y hablar al mismo tiempo.
+[ 189.3- 192.3] Podés pensar en voz alta, meter un ajá mientras habla,
+[ 192.3- 195.1] o mostrarle algo con la cámara, sin cortarle el hilo.
+[ 195.5- 197.7] Y él también puede interrumpirte para avisarte de
+[ 197.7- 199.7] un error o llevarte la contra en un debate.
+[ 200.2- 201.9] Se prueba en Google AI Studio.
+[ 202.5- 205.1] Gemini Live 1, en cambio, está pensado para agentes de
+[ 205.1- 205.9] voz en producción.
+[ 206.4- 209.2] Habla más de 70 idiomas, con más de 2,000 voces,
+[ 209.2- 210.6] y ya está en la app de Gemini.
+[ 211.0- 212.2] Es el blog de Google.
+[ 214.7- 215.6] Ahora, Anthropic.
+[ 216.1- 219.2] Cloud ya trabaja en las 4 apps grandes de Microsoft 365.
+[ 219.7- 223.7] Cloud para Excel, PowerPoint y Word ya está disponible para
+[ 223.7- 224.0] todos.
+[ 224.4- 226.3] Y Cloud para Outlook ahora también,
+[ 226.5- 227.7] en todos los planes pagos.
+[ 228.3- 231.1] Lo lindo es que una sola conversación pasa de una app a
+[ 231.1- 232.4] otra sin perder el contexto.
+[ 232.8- 235.5] Ordenás el mail en Outlook, abrís el adjunto en Word,
+[ 235.7- 238.0] armas el análisis en Excel y lo convertís en una
+[ 238.0- 238.4] presentación.
+[ 239.0- 240.4] Y si cambias un número en Excel,
+[ 240.6- 242.2] se actualizan el gráfico y el memo.
+[ 242.9- 245.4] En Outlook, Cloud deja las respuestas como borradores,
+[ 245.5- 247.7] pero nada sale hasta que vos tocas enviar.
+[ 248.5- 250.9] La fuente es en el sitio de Cloud y la cuenta de Cloud en X.
+[ 253.6- 255.4] Y una para los que programan para Apple.
+[ 255.9- 258.6] GitHub Copilot ya está disponible para todos dentro de
+[ 258.6- 260.5] Xcode, el entorno de desarrollo de Apple.
+[ 261.0- 264.4] Con Xcode 20.3, usas Copilot directo en el asistente de
+[ 264.4- 267.0] código que trae Xcode, sin instalar una versión beta.
+[ 267.7- 270.4] Podés escribir código, explorar tu proyecto y hacer
+[ 270.4- 271.6] cambios en varios archivos.
+[ 272.3- 274.6] Para activarlo, actualizás Xcode y entras a
+[ 274.6- 276.5] configuración, en la sección Intelligence.
+[ 277.0- 278.5] Andan todos los planes de Copilot.
+[ 279.2- 280.7] La fuente es el changelog de GitHub.
+[ 284.1- 286.6] Y ahora seguridad, con una alerta para los que usan
+[ 286.6- 287.0] Linux.
+[ 287.6- 290.9] Se conoció Dirty Wrap, una falla del kernel de Linux en
+[ 290.9- 294.4] KTLS, el módulo que maneja el cifrado TLS dentro del
+[ 294.4- 294.8] kernel.
+[ 295.9- 298.2] Permite que cualquier usuario sin privilegios se
+[ 298.2- 299.1] convierta en root.
+[ 299.8- 301.8] El truco es modificar en memoria la copia de un
+[ 301.8- 304.6] archivo que solo puede leer, como barra bin barra su.
+[ 305.3- 309.0] Afecta a todos los kernels desde la versión 4.20 de 2018.
+[ 309.9- 312.1] El investigador confirmó el exploit en seis distribuciones
+[ 312.1- 314.1] grandes, con su configuración por defecto.
+[ 314.3- 316.9] Entre ellas Ubuntu, Debian, Red Hat y Fedora.
+[ 317.4- 318.6] Y ya hay exploit público.
+[ 319.3- 319.8] ¿Qué hacer?
+[ 320.1- 322.1] Instalar el kernel corregido de tu distribución.
+[ 322.5- 324.8] Si todavía no podés, la recomendación es impedir que
+[ 324.8- 326.1] se cargue el módulo TLS.
+[ 327.1- 329.8] La fuente son la lista de correo os-sec y la página
+[ 329.8- 330.7] de seguridad de Ubuntu.
+[ 333.7- 335.1] Y el chismecito.
+[ 335.8- 336.8] ¡Feliz jueves!
+[ 338.6- 340.9] Sam Altman anda con humor de fiestas.
+[ 341.2- 343.4] El martes a la noche en X escribió,
+[ 343.7- 345.1] nos prometieron autos voladores,
+[ 345.4- 348.3] así que hicimos que 20.3 Astra te arme un mini
+[ 348.3- 351.7] autovolador a partir de un prompt de 140 caracteres.
+[ 352.0- 353.9] Y enseguida aclaró, entre paréntesis,
+[ 354.0- 356.1] que además hacen falta varios cientos de dólares
+[ 356.1- 358.1] de autorización de gasto en tu tarjeta,
+[ 358.3- 360.0] para piezas, motores y demás.
+[ 360.0- 362.1] O sea, el prompt es gratis.
+[ 362.2- 363.8] El autovolador, no tanto.
+[ 364.4- 366.9] Un rato después, otro usuario le reclamó que todavía
+[ 366.9- 369.1] no le había preguntado a la comunidad qué quiere
+[ 369.1- 370.9] de OpenAI para 2027.
+[ 371.4- 373.9] Y Altman le contestó, estoy de humor de fiestas.
+[ 374.0- 374.5] ¿Qué te gustaría?
+[ 375.0- 377.0] La fuente es la cuenta de Sam Altman en X.
+[ 379.4- 380.6] Y la efeméride nerd.
+[ 380.9- 384.2] Un día como hoy, el 17 de diciembre de 1920,
+[ 384.7- 386.5] nació en Canadá Kenneth Iverson.
+[ 386.5- 388.9] Junto con Adín Falcov, creó APL.
+[ 389.1- 391.7] Un lenguaje de programación famoso por sus símbolos raros
+[ 391.7- 395.1] que resuelve en una línea lo que en otros lleva páginas.
+[ 395.5- 397.5] En 1979 ganó el premio Turing.
+[ 397.8- 399.3] Hoy cumpliría 106 años.
+[ 399.6- 401.5] La fuente es el Computer History Museum.
+[ 403.9- 405.4] Y esto fue Flash Tech por hoy.
+[ 405.7- 408.0] Si tenés un Linux dando vueltas, revisa el kernel.
+[ 408.3- 409.7] Y si no, disfruta el jueves.
+[ 410.0- 411.5] Soy Ada, nos escuchamos mañana.
+[ 416.9- 418.3] Subtítulos realizados por la comunidad de Amara.org

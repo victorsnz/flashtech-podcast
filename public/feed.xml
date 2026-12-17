@@ -11,7 +11,7 @@
     <copyright>© 2026 Victor Sanchez</copyright>
     <description>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</description>
     <generator>actualizar_feed.py (Flash Tech)</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 17:37:23 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:28:35 -0300</lastBuildDate>
     <atom:link href="https://flashtech.victorsnz.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Victor Sanchez</itunes:author>
     <itunes:subtitle>Noticias diarias de tecnología, con Ada</itunes:subtitle>
@@ -29,6 +29,23 @@
       <title>Flash Tech</title>
       <link>https://flashtech.victorsnz.dev</link>
     </image>
+    <item>
+      <title>Flash Tech — jueves 17 de diciembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-17/</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-17:episodio</guid>
+      <pubDate>Thu, 17 Dec 2026 09:11:42 -0300</pubDate>
+      <description>Flash Tech del jueves 17 de diciembre de 2026: Replit compra el agente de código open source Cline, Cognition se queda con los hackers de Zellic y su sistema V12, Google lanza Gemini Titanium para ciberseguridad defensiva y estrena Gemini Live Duplex 1, Claude llega a todo Microsoft 365 y GitHub Copilot queda disponible en Xcode. Además, la alerta por Dirty Wrap en el kernel de Linux, un chismecito con Sam Altman y la efeméride de Kenneth Iverson, creador de APL.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-12-17-producido.mp3" length="10233722" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — jueves 17 de diciembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>Flash Tech del jueves 17 de diciembre de 2026: Replit compra el agente de código open source Cline, Cognition se queda con los hackers de Zellic y su sistema V12, Google lanza Gemini Titanium para ciberseguridad defensiva y estrena Gemini Live Duplex 1, Claude llega a todo Microsoft 365 y GitHub Copilot queda disponible en Xcode. Además, la alerta por Dirty Wrap en el kernel de Linux, un chismecito con Sam Altman y la efeméride de Kenneth Iverson, creador de APL.</itunes:summary>
+      <itunes:duration>00:06:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-17.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-17.vtt" type="text/vtt" language="es"/>
+    </item>
     <item>
       <title>Flash Tech — miércoles 16 de diciembre de 2026</title>
       <link>https://flashtech.victorsnz.dev/episodios/2026-12-16/</link>
