@@ -162,6 +162,13 @@
       "descripcion": "Flash Tech del jueves 17 de diciembre de 2026: Replit compra el agente de código open source Cline, Cognition se queda con los hackers de Zellic y su sistema V12, Google lanza Gemini Titanium para ciberseguridad defensiva y estrena Gemini Live Duplex 1, Claude llega a todo Microsoft 365 y GitHub Copilot queda disponible en Xcode. Además, la alerta por Dirty Wrap en el kernel de Linux, un chismecito con Sam Altman y la efeméride de Kenneth Iverson, creador de APL.",
       "archivo": "flash-tech-2026-12-17-producido.mp3",
       "pubDate": "Thu, 17 Dec 2026 09:11:42 -0300"
+    },
+    {
+      "fecha": "2026-12-18",
+      "titulo": "Flash Tech — viernes 18 de diciembre de 2026",
+      "descripcion": "Google presenta su nuevo agente proactivo de Gemini, Anthropic suma dictado Quick Write y traducción en vivo a Claude, y Google Antigravity renueva su control remoto entre máquinas. Además, salen TypeScript 7.1 estable y OpenCode 2.6 reescrito en Rust sin Electron, alerta crítica en JSON.parse() de Node.js 26 (CVE-2026-143945), la hoja de ruta de Grok contada por Elon Musk y los 39 años de Perl 1.0.",
+      "archivo": "flash-tech-2026-12-18-producido.mp3",
+      "pubDate": "Fri, 18 Dec 2026 08:56:49 -0300"
     }
   ]
 }

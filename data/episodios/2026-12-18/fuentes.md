@@ -1,0 +1,22 @@
+# Flash Tech — viernes 18 de diciembre de 2026 — Fuentes
+
+- noticia: Google lanza agente proactivo de Gemini (Blog oficial de Google)
+  - https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
+- noticia: Claude suma Quick Write y traducción (Blog oficial de Claude (Anthropic))
+  - https://claude.com/resources/articles/talk-instead-of-type
+- noticia: Google Antigravity renueva Remote Control (Cuenta oficial de Google Antigravity en X)
+  - https://x.com/antigravity/status/2133725794681725145
+  - https://x.com/antigravity/status/2133725822980616416
+- noticia: Sale TypeScript 7.1 estable (Blog oficial de TypeScript y cuenta en X)
+  - https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/
+  - https://x.com/typescript/status/2133681672910725348
+- noticia: OpenCode 2.6 cambia Electron por Rust (Changelog oficial de OpenCode en GitHub)
+  - https://opencode.ai/changelog
+  - https://raw.githubusercontent.com/anomalyco/opencode/v2.6.3/CHANGELOG.md
+- vulnerabilidades: Falla crítica en JSON.parse de Node.js (Aviso oficial de seguridad de Node.js)
+  - https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability
+  - https://nvd.nist.gov/vuln/detail/cve-2026-143945
+- chismecito: Elon Musk sincera la ruta de Grok (Post de Elon Musk en X)
+  - https://x.com/elonmusk/status/2133743338071212488
+- efeméride: Aniversario de Perl 1.0 (1987) (Archivo de WIRED)
+  - https://www.wired.com/2007/12/dec-18-1987-perl-simplifies-the-labyrinth-that-is-programming-language/

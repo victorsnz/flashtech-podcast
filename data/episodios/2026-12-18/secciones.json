@@ -1,0 +1,136 @@
+[
+  {
+    "inicio": 6.6,
+    "tipo": "apertura",
+    "titular": "Flash Tech, viernes 18 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 39.8,
+    "tipo": "noticia",
+    "titular": "Google lanza agente proactivo de Gemini",
+    "fuente": "Blog oficial de Google",
+    "urls": [
+      {
+        "label": "Google — Meet the new Gemini agent, built to stay steps ahead",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+      }
+    ],
+    "cifra": "+70 idiomas en Live"
+  },
+  {
+    "inicio": 81.6,
+    "tipo": "noticia",
+    "titular": "Claude suma Quick Write y traducción",
+    "fuente": "Blog oficial de Claude (Anthropic)",
+    "urls": [
+      {
+        "label": "Claude — Talk instead of type with Claude in more apps and languages",
+        "url": "https://claude.com/resources/articles/talk-instead-of-type"
+      }
+    ],
+    "cifra": "60 idiomas de dictado"
+  },
+  {
+    "inicio": 129.3,
+    "tipo": "noticia",
+    "titular": "Google Antigravity renueva Remote Control",
+    "fuente": "Cuenta oficial de Google Antigravity en X",
+    "urls": [
+      {
+        "label": "Antigravity en X — Five new remote updates",
+        "url": "https://x.com/antigravity/status/2133725794681725145"
+      },
+      {
+        "label": "Antigravity en X — Remote Control in the sidebar",
+        "url": "https://x.com/antigravity/status/2133725822980616416"
+      }
+    ],
+    "cifra": "5 novedades"
+  },
+  {
+    "inicio": 168.6,
+    "tipo": "noticia",
+    "titular": "Sale TypeScript 7.1 estable",
+    "fuente": "Blog oficial de TypeScript y cuenta en X",
+    "urls": [
+      {
+        "label": "Microsoft TypeScript — Announcing TypeScript 7.1",
+        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/"
+      },
+      {
+        "label": "@typescript en X — TypeScript 7.1 benchmarks",
+        "url": "https://x.com/typescript/status/2133681672910725348"
+      }
+    ],
+    "cifra": "25% menos tiempo y memoria"
+  },
+  {
+    "inicio": 223.3,
+    "tipo": "noticia",
+    "titular": "OpenCode 2.6 cambia Electron por Rust",
+    "fuente": "Changelog oficial de OpenCode en GitHub",
+    "urls": [
+      {
+        "label": "OpenCode — Changelog oficial",
+        "url": "https://opencode.ai/changelog"
+      },
+      {
+        "label": "GitHub — anomalyco/opencode v2.6.0–2.6.3 CHANGELOG.md",
+        "url": "https://raw.githubusercontent.com/anomalyco/opencode/v2.6.3/CHANGELOG.md"
+      }
+    ],
+    "cifra": "Hasta 100x más rápido"
+  },
+  {
+    "inicio": 264.1,
+    "tipo": "vulnerabilidades",
+    "titular": "Falla crítica en JSON.parse de Node.js",
+    "fuente": "Aviso oficial de seguridad de Node.js",
+    "urls": [
+      {
+        "label": "Node.js — Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+        "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+      },
+      {
+        "label": "NVD — CVE-2026-143945",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-143945"
+      }
+    ],
+    "cifra": "Node.js 26.15.1"
+  },
+  {
+    "inicio": 311.6,
+    "tipo": "chismecito",
+    "titular": "Elon Musk sincera la ruta de Grok",
+    "fuente": "Post de Elon Musk en X",
+    "urls": [
+      {
+        "label": "@elonmusk en X — Hoja de ruta de Grok 4.8, 4.9 y 3.6T",
+        "url": "https://x.com/elonmusk/status/2133743338071212488"
+      }
+    ],
+    "cifra": "3,6T parámetros"
+  },
+  {
+    "inicio": 356,
+    "tipo": "efemeride",
+    "titular": "Aniversario de Perl 1.0 (1987)",
+    "fuente": "Archivo de WIRED",
+    "urls": [
+      {
+        "label": "WIRED — Dec. 18, 1987: Perl Simplifies the Labyrinth That Is Programming Language",
+        "url": "https://www.wired.com/2007/12/dec-18-1987-perl-simplifies-the-labyrinth-that-is-programming-language/"
+      }
+    ],
+    "cifra": "39 años"
+  },
+  {
+    "inicio": 385.8,
+    "tipo": "cierre",
+    "titular": "Cierre",
+    "fuente": "",
+    "urls": []
+  }
+]

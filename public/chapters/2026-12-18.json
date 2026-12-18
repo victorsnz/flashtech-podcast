@@ -1,0 +1,63 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.6,
+      "title": "Flash Tech, viernes 18 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 39.8,
+      "title": "Google lanza agente proactivo de Gemini",
+      "toc": true,
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    },
+    {
+      "startTime": 81.6,
+      "title": "Claude suma Quick Write y traducción",
+      "toc": true,
+      "url": "https://claude.com/resources/articles/talk-instead-of-type"
+    },
+    {
+      "startTime": 129.3,
+      "title": "Google Antigravity renueva Remote Control",
+      "toc": true,
+      "url": "https://x.com/antigravity/status/2133725794681725145"
+    },
+    {
+      "startTime": 168.6,
+      "title": "Sale TypeScript 7.1 estable",
+      "toc": true,
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/"
+    },
+    {
+      "startTime": 223.3,
+      "title": "OpenCode 2.6 cambia Electron por Rust",
+      "toc": true,
+      "url": "https://opencode.ai/changelog"
+    },
+    {
+      "startTime": 264.1,
+      "title": "Falla crítica en JSON.parse de Node.js",
+      "toc": true,
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+    },
+    {
+      "startTime": 311.6,
+      "title": "Elon Musk sincera la ruta de Grok",
+      "toc": true,
+      "url": "https://x.com/elonmusk/status/2133743338071212488"
+    },
+    {
+      "startTime": 356.0,
+      "title": "Aniversario de Perl 1.0 (1987)",
+      "toc": true,
+      "url": "https://www.wired.com/2007/12/dec-18-1987-perl-simplifies-the-labyrinth-that-is-programming-language/"
+    },
+    {
+      "startTime": 385.8,
+      "title": "Cierre",
+      "toc": true
+    }
+  ]
+}

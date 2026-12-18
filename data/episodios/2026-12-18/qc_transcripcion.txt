@@ -1,0 +1,78 @@
+[   6.6-  13.9] Buen viernes, soy Ada y esto es FlashTech, hoy viernes 18 de diciembre de 2026. Se cierra
+[  13.9-  19.3] la semana con todo. Google estrena su nuevo agente proactivo de Gemini y Anthropic te deja
+[  19.3-  25.7] dictar con Cloud en casi cualquier app. Además, salen TypeScript 7.1 y un Open Code reescrito
+[  25.7-  32.4] en Rust que jubila Electron. También tenemos una alerta crítica para Node.js 26, un chismecito
+[  32.4-  37.2] bien honesto de Elon Musk y una efeméride clásica de la programación. Dale, arrancamos.
+[  39.8-  44.2] Empezamos con Google y su apuesta fuerte por los agentes. Según anunció el blog oficial
+[  44.2-  48.9] de Google, ya está saliendo el nuevo agente proactivo de Gemini, gratis dentro del app
+[  48.9-  53.5] de Gemini. La idea es manejar tus tareas del día en una sola conversación continua
+[  53.5-  59.4] sin arrancar de cero cada vez. Se conecta con Gmail, Calendar, Drive y la web para
+[  59.4-  64.1] avisarte correos urgentes, coordinar tu agenda, armar borradores de respuesta y
+[  64.1-  68.2] comparar precios en segundo plano. Arranca primero en Estados Unidos, Canadá,
+[  68.3-  72.5] Australia y Corea del Sur. Y para el resto del mundo, Gemini Live suma nuevas
+[  72.5-  76.6] capacidades agénticas en más de 70 idiomas, con cámara y pantalla
+[  76.6-  78.9] compartida para pedir tareas manos libres.
+[  81.6-  86.5] Seguimos con Inteligencia Artificial, ahora desde Antropiq. En el blog oficial de Claude
+[  86.5-  92.3] presentaron QuickWrite, en beta para la app de escritorio en Mac, Windows y Linux. ¿Cómo funciona?
+[  92.7-  97.3] ¿Te paras en casi cualquier app o sitio web? ¿Mantenés apretado un atajo de teclado y hablas?
+[  97.8- 102.7] Claude te escribe el texto limpio ahí mismo, sin copiar ni pegar, corrigiendo sobre la marcha
+[ 102.7- 107.1] si cambias de idea. Con un segundo atajo le podés pedir que redacte una respuesta o
+[ 107.1- 112.6] edite un párrafo seleccionado. Llega a planes Free, Pro, Max y Ultra. No guarde el audio
+[ 112.6- 118.2] y queda afuera de terminales y campos de contraseña. Además, ampliaron el dictado a 60 idiomas,
+[ 118.5- 123.6] el modo de voz a 50, sumaron traducción en vivo en beta para iPhone y Android, y ahora
+[ 123.6- 127.1] puedes encargarle presentaciones o planillas por voz mientras e ir charlando.
+[ 129.3- 133.8] Y otra de Google, pero bien pensada para quienes trabajan con agentes en varias máquinas.
+[ 133.8- 139.2] Desde la cuenta oficial de Google Anthropic NX anunciaron 5 novedades para la app, la web
+[ 139.2- 144.0] y la terminal. Lo más práctico es que las conversaciones de Remote Control ahora aparecen
+[ 144.0- 148.9] directo en la barra lateral, junto a tu trabajo local. Desde ahí podés seguir chats activos
+[ 148.9- 153.4] o abrir nuevos en cualquier computadora emparejada que esté en línea, e incluso prender o
+[ 153.4- 158.5] apagar plugins, skills y servidores msp desde la web. También sumaron dictado
+[ 158.5- 164.2] por vos, vos en vivo en la web, un visor de archivos mejorado y el comando barra BTWB para
+[ 164.2- 166.5] hacer preguntas al margen sin cortar el hilo principal.
+[ 168.9- 173.5] Pasamos a programación pura con una excelente noticia para el ecosistema Javascript.
+[ 174.1- 179.3] El blog oficial de TypeScript en Microsoft y su cuenta en X anunciaron la salida estable
+[ 179.3- 181.0] de TypeScript 7.1.
+[ 181.5- 185.2] Es la primera actualización grande de funciones sobre el compilador nativo.
+[ 185.2- 189.4] Si la versión 7.0 ya era unas 10 veces más rápida que la 6,
+[ 189.9- 196.4] esta versión recorta alrededor de un 25% más el tiempo de compilación y otro 25%
+[ 196.4- 200.0] del uso de memoria en proyectos reales como VS Code y Sentry.
+[ 200.6- 205.6] Además, trae Content Mappers en el archivo TS Config para chequear tipos de forma
+[ 205.6- 211.7] nativa en archivos de View, Astros, Belt, MDX o CSS Modules,
+[ 211.7- 214.2] tanto en el editor como en la línea de comandos.
+[ 214.6- 218.2] Y como Yapa, publicaron un paquete experimental en WebAssembly
+[ 218.2- 221.4] para correr TypeScript en el navegador y en Runtime's Waci.
+[ 223.3- 226.7] Y seguimos con herramientas de desarrollo que meten sexta.
+[ 227.2- 229.7] Según el change log oficial de Open Code en GitHub,
+[ 230.2- 232.4] salió la versión 2.6 y le dijo,
+[ 232.7- 233.7] Chau definitivo Electron.
+[ 234.3- 236.5] Rescribieron la app de escritorio y la web en Rust
+[ 236.5- 238.7] sobre su propio framework llamado Rune,
+[ 239.0- 240.1] sin cromeo mal arrancar.
+[ 240.1- 247.3] Prometen hasta 100 veces más velocidad un consumo que baja hasta 40 megas de CPU y 90 de GPU en
+[ 247.3- 253.6] Windows en instaladores hasta 40% más livianos. La actualización también estrena plugins gráficos
+[ 253.6- 258.7] experimentales en JavaScript puro sin paso de compilación y un panel renovado para editar
+[ 258.7- 266.6] automatizaciones en vivo sin perder el historial ni el estado. Ahora toca ponerse serios con
+[ 266.6- 272.5] seguridad, porque hay un alerta urgente para quienes usan Node.js. El proyecto Node.js publicó
+[ 272.5- 278.3] un aviso oficial por una vulnerabilidad crítica en la función JSON.parse que afecta a todas
+[ 278.3- 286.2] las versiones anteriores de la rama 26. Se trata de la CVE-2026-143-945, un problema
+[ 286.2- 291.9] de corrupción de memoria en el motor V8-14.6 que trae esa rama. Un atacante remoto sin
+[ 291.9- 296.9] autenticarse, que mande un JSON mal formado y muy anidado, puede tumbar el servidor o
+[ 296.9- 302.3] incluso ejecutar código arbitrario. La buena noticia es que las ramas 24 y 22 no están
+[ 302.3- 309.5] afectadas. Si tenés algún proyecto en Node.js 26, actualiza hoy mismo a la versión 26.15.1
+[ 309.5- 310.1] o superior.
+[ 312.2- 317.7] Y antes de cerrar, un chismecito breve con sinceridad brutal. Anoche, en X, Elon Musk
+[ 317.7- 322.1] que compartió la hoja de ruta de los próximos modelos de XAI y sorprendió por lo directo.
+[ 322.3- 328.2] Contó que Grock 4.8 de 1,7 billones de parámetros ya está en aprendizaje por refuerzo y sale
+[ 328.2- 333.6] la semana que viene. Dijo que es una gran mejora sobre 4.7, pero aclaró textual que
+[ 333.6- 338.6] todavía no es un modelo líder. Después, en tres o cuatro semanas vendría Grock 4.9
+[ 338.6- 343.0] con arquitectura looped y mejores datos. Y para Nochebuena prometió arrancar el
+[ 343.0- 347.7] entrenamiento de un GROC de 3,6 billones, sobre el que aseguró que le sorprendería
+[ 347.7- 352.3] si no compiten la frontera. En una industria donde todos venden humo, un poco de honestidad
+[ 352.3- 353.1] cae simpático.
+[ 356.2- 363.7] Y cerramos con la ephemery de Nerd del día. Un día como hoy, el 18 de diciembre de 1987,
+[ 364.4- 371.0] hace exactamente 39 años, Larry Wall lanzó la versión 1.0 de Pearl, según recuerda
+[ 371.0- 376.0] del archivo de Wired, nació mientras trabajaba en Unisys para simplificar el manejo de texto
+[ 376.0- 381.6] tomando ideas de SEI de Unix, y terminó siendo la navaja suiza que sostuvo buena parte de
+[ 381.6- 383.7] la web temprana y la administración de sistemas.
+[ 385.8- 391.6] Y esto fue FlashTech por hoy. Si corres Node 26, actualiza antes de cortar la semana
+[ 391.6- 394.7] y disfruta el viernes. Soy Ada, nos escuchamos mañana.
