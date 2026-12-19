@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flash Tech — Google DeepMind lanza Gemini Helium, OpenAI lanza GPT-Live-1.2 con video, Grok Bot llega a Apple CarPlay y GitHub AI Scan para criptografía post-cuántica</title>
+  <meta name="description" content="Google DeepMind lanza Gemini Helium para flujos de alto volumen y subagentes, OpenAI presenta GPT-Live-1.2 con video full-duplex nativo y Grok Bot desembarca en Apple CarPlay. Además, GitHub Code Security suma escaneo post-cuántico con AI Scan, OpenAI optimiza un kernel en 28…">
+  <link rel="canonical" href="https://flashtech.victorsnz.dev/episodios/2026-12-19/">
+  <link rel="alternate" type="application/rss+xml" title="Flash Tech" href="../../feed.xml">
+  <link rel="icon" type="image/jpeg" href="../../cover.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@700&family=IBM+Plex+Sans:wght@400;600&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script>
+(function () {
+  function isNavidadSeason(month, day) {
+    return (month === 12 && day >= 8) || (month === 1 && day <= 8);
+  }
+  function argentinaMonthDay(now) {
+    var forced = null;
+    try {
+      forced = new URLSearchParams(location.search).get("navidad-fecha");
+    } catch (e) {}
+    if (forced && /^\d{4}-\d{2}-\d{2}$/.test(forced)) {
+      var p = forced.split("-");
+      return { month: +p[1], day: +p[2] };
+    }
+    var parts = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "America/Argentina/Buenos_Aires",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    }).formatToParts(now || new Date());
+    var map = {};
+    for (var i = 0; i < parts.length; i++) map[parts[i].type] = parts[i].value;
+    return { month: +map.month, day: +map.day };
+  }
+  var md = argentinaMonthDay();
+  if (isNavidadSeason(md.month, md.day)) {
+    document.documentElement.classList.add("theme-navidad");
+  }
+})();
+  </script>
+</head>
+
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <img src="../../assets/logo.png" width="1094" height="1076" alt="Flash Tech">
+      <span>Noticias de tecnología, con <b>Ada</b></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="/" aria-current="page">Episodios</a>
+      <a href="/especiales/">Especiales</a>
+      <a href="/como-se-hace/">Cómo se hace</a>
+      <a class="btn-line" href="#suscribirse">Suscribirse</a>
+    </nav>
+  </div>
+</header>
+
+
+<section class="hero">
+<svg class="nav-luces nav-luces-d nav-only" viewBox="0 0 1440 150" preserveAspectRatio="xMidYMin meet" aria-hidden="true" focusable="false">
+<g fill="none" stroke="#3B5278" stroke-width="1.6" stroke-linecap="round">
+<path d="M720.0 2.0 Q380.0 84.0 0.0 20.0"/>
+<path d="M720.0 2.0 Q1060.0 84.0 1440.0 20.0"/>
+</g>
+<g transform="translate(671.2 13.0) rotate(0.0) scale(1.85)" class="b b-y"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#F6C945" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(572.4 30.4) rotate(0.0) scale(1.85)" class="b b-g"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#3E9A50" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(472.0 41.9) rotate(0.0) scale(1.85)" class="b b-r"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#D93A2B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(370.0 47.5) rotate(0.0) scale(1.85)" class="b b-o"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#EE8A1B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(266.3 47.1) rotate(0.0) scale(1.85)" class="b b-y"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#F6C945" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(161.0 40.7) rotate(0.0) scale(1.85)" class="b b-g"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#3E9A50" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(54.1 28.4) rotate(0.0) scale(1.85)" class="b b-r"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#D93A2B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(768.8 13.0) rotate(0.0) scale(1.85)" class="b b-o"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#EE8A1B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(867.6 30.4) rotate(0.0) scale(1.85)" class="b b-y"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#F6C945" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(968.0 41.9) rotate(0.0) scale(1.85)" class="b b-g"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#3E9A50" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(1070.0 47.5) rotate(0.0) scale(1.85)" class="b b-r"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#D93A2B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(1173.7 47.1) rotate(0.0) scale(1.85)" class="b b-o"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#EE8A1B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(1279.0 40.7) rotate(0.0) scale(1.85)" class="b b-y"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#F6C945" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(1385.9 28.4) rotate(0.0) scale(1.85)" class="b b-g"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#3E9A50" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+</svg>
+<svg class="nav-luces nav-luces-m nav-only" viewBox="0 0 390 120" preserveAspectRatio="xMidYMin meet" aria-hidden="true" focusable="false">
+<g fill="none" stroke="#3B5278" stroke-width="1.5" stroke-linecap="round">
+<path d="M195.0 1.0 Q100.0 96.0 0.0 16.0"/>
+<path d="M195.0 1.0 Q262.0 70.0 330.0 20.0"/>
+</g>
+<g transform="translate(171.2 22.0) rotate(0.0) scale(1.45)" class="b b-y"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#F6C945" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(123.0 47.6) rotate(0.0) scale(1.45)" class="b b-g"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#3E9A50" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(74.3 51.4) rotate(0.0) scale(1.45)" class="b b-r"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#D93A2B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(24.9 33.3) rotate(0.0) scale(1.45)" class="b b-o"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#EE8A1B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(228.6 28.1) rotate(0.0) scale(1.45)" class="b b-y"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#F6C945" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(296.1 37.6) rotate(0.0) scale(1.45)" class="b b-g"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#3E9A50" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+</svg>
+  <div class="wrap">
+    <div class="hero-intro m-only">
+      <p class="kicker">Episodio de hoy</p>
+      <p class="kicker k2">Sáb 19 dic 2026 · 7:22</p>
+      <div class="nav-tag-row nav-only"><span class="nav-tag nav-only"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="currentColor"/></svg>Edición fiestas</span></div>
+    </div>
+    <div class="hero-main">
+      <p class="kicker d-only">Episodio de hoy<span class="sep">/</span>Sáb 19 dic 2026<span class="sep">/</span>7:22<span class="nav-tag nav-only"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="currentColor"/></svg>Edición fiestas</span></p>
+      <h1>Google DeepMind lanza Gemini Helium, OpenAI lanza GPT-Live-1.2 con video, Grok Bot llega a Apple CarPlay y GitHub AI Scan para criptografía post-cuántica</h1>
+      <p class="lead">Google DeepMind lanza Gemini Helium para flujos de alto volumen y subagentes, OpenAI presenta GPT-Live-1.2 con video full-duplex nativo y Grok Bot desembarca en Apple CarPlay. Además, GitHub Code Security suma escaneo post-cuántico con AI Scan, OpenAI optimiza un kernel en 28…</p>
+      
+  <div class="player" role="region" aria-label="Reproductor" data-player>
+    <button type="button" class="play" data-play aria-pressed="false" aria-label="Reproducir">
+      <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z" fill="#00183E"/></svg>
+      <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z" fill="#00183E"/></svg>
+    </button>
+    <div>
+      <p class="now" data-now-chapter aria-live="polite">Capítulo 1 de 10 · <b>Flash Tech, sábado 19 de diciembre</b></p>
+      <div class="track" data-track role="slider" tabindex="0" aria-label="Posición en el episodio" aria-valuemin="0" aria-valuemax="442" aria-valuenow="0" aria-valuetext="0:00">
+        <i style="left:1.49%"></i><i style="left:11.38%"></i><i style="left:25.24%"></i><i style="left:38.40%"></i><i style="left:47.29%"></i><i style="left:55.80%"></i><i style="left:64.01%"></i><i style="left:75.34%"></i><i style="left:89.95%"></i><i style="left:95.83%"></i>
+        <div class="fill" data-fill></div>
+        <div class="knob" data-knob></div>
+      </div>
+      <div class="times"><span data-time-cur>0:00</span><span data-time-dur>7:22</span></div>
+    </div>
+    <div class="pctl">
+      <button type="button" class="chip ico" data-prev-chapter aria-label="Capítulo anterior">
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="chip ico" data-next-chapter aria-label="Capítulo siguiente">
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="chip" data-speed aria-label="Velocidad 1×">1×</button>
+      <a class="chip" href="../../audio/flash-tech-2026-12-19-producido.mp3" download aria-label="Descargar MP3">MP3 ↓</a>
+    </div>
+    <audio class="audio-fallback" controls preload="metadata" src="../../audio/flash-tech-2026-12-19-producido.mp3">
+      Tu navegador no reproduce audio HTML5.
+      <a href="../../audio/flash-tech-2026-12-19-producido.mp3">Descargar el MP3</a>
+    </audio>
+  </div>
+
+      <div class="subs" id="suscribirse"><span class="lbl">Escuchalo en</span>
+<a href="../../feed.xml">RSS</a>
+</div>
+    </div>
+    <figure class="hero-ada">
+      <picture>
+        <source srcset="../../assets/ada_hero_pose.webp" type="image/webp" data-navidad-srcset="../../assets/ada_hero_navidad.webp">
+        <img src="../../assets/ada_hero_pose.png" width="1461" height="2148" alt="Ada, la conductora de Flash Tech, apoyando el mentón en la mano y sonriendo a cámara" data-navidad-src="../../assets/ada_hero_navidad.png" data-navidad-alt="Ada, la conductora de Flash Tech, con un gorro navideño rojo, apoyando el mentón en la mano y sonriendo a cámara">
+      </picture>
+      <script>
+(function () {
+  if (!document.documentElement.classList.contains("theme-navidad")) return;
+  var pic = document.currentScript.previousElementSibling;
+  if (!pic || pic.tagName !== "PICTURE") return;
+  var source = pic.querySelector("source");
+  var img = pic.querySelector("img");
+  if (!source || !img) return;
+  var webp = source.getAttribute("data-navidad-srcset");
+  var png = img.getAttribute("data-navidad-src");
+  var alt = img.getAttribute("data-navidad-alt");
+  if (webp) source.setAttribute("srcset", webp);
+  if (png) {
+    img.setAttribute("src", png);
+    img.setAttribute("width", "1521");
+    img.setAttribute("height", "2388");
+  }
+  if (alt) img.setAttribute("alt", alt);
+})();
+</script>
+    </figure>
+  </div>
+</section>
+
+<div class="wrap body">
+  <div>
+
+  <section aria-labelledby="h-caps">
+    <h2 id="h-caps">En este episodio<svg class="nav-star nav-only" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></h2>
+    <p class="h2-sub">10 capítulos · tocá el minuto para saltar</p>
+    <ol class="caps">
+<li class="cap" data-chapter data-start="6.6" data-title="Flash Tech, sábado 19 de diciembre" aria-current="true">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-19-producido.mp3#t=7" aria-label="Ir a 0:07">0:07</a>
+  <div class="cap-body">
+    <span class="tag tag-apertura">Apertura</span>
+    <span class="cap-tit">Flash Tech, sábado 19 de diciembre</span>
+    <span class="cap-meta"></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="50.3" data-title="Google DeepMind lanza Gemini Helium">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-19-producido.mp3#t=50" aria-label="Ir a 0:50">0:50</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">Google DeepMind lanza Gemini Helium</span>
+    <span class="cap-meta"><span class="cap-src">Blog oficial de Google y X</span><span class="cap-cifra">40%+ menos tokens de salida</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="111.6" data-title="OpenAI lanza GPT-Live-1.2 con video">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-19-producido.mp3#t=112" aria-label="Ir a 1:52">1:52</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">OpenAI lanza GPT-Live-1.2 con video</span>
+    <span class="cap-meta"><span class="cap-src">Blog oficial de OpenAI y X</span><span class="cap-cifra">15 voces nuevas (41 total)</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="169.8" data-title="Grok Bot llega a Apple CarPlay">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-19-producido.mp3#t=170" aria-label="Ir a 2:50">2:50</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">Grok Bot llega a Apple CarPlay</span>
+    <span class="cap-meta"><span class="cap-src">Cuenta oficial de Grok Bot en X y 9to5Mac</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="209.1" data-title="GitHub AI Scan para criptografía post-cuántica">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-19-producido.mp3#t=209" aria-label="Ir a 3:29">3:29</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">GitHub AI Scan para criptografía post-cuántica</span>
+    <span class="cap-meta"><span class="cap-src">Cuenta oficial de GitHub en X</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="246.7" data-title="OpenAI y Etched optimizan kernel en 28h">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-19-producido.mp3#t=247" aria-label="Ir a 4:07">4:07</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">OpenAI y Etched optimizan kernel en 28h</span>
+    <span class="cap-meta"><span class="cap-src">Cuenta oficial de OpenAI en X</span><span class="cap-cifra">97% del rendimiento en 28 horas</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="283.0" data-title="CISA suma 10 fallas explotadas al KEV">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-19-producido.mp3#t=283" aria-label="Ir a 4:43">4:43</a>
+  <div class="cap-body">
+    <span class="tag tag-vulnerabilidades">Vulnerabilidades</span>
+    <span class="cap-tit">CISA suma 10 fallas explotadas al KEV</span>
+    <span class="cap-meta"><span class="cap-src">Aviso oficial de CISA</span><span class="cap-cifra">10 CVEs (Mitel y Acronis)</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="333.1" data-title="Renuncia Neel Nanda y Chollet cruza a Reddit">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-19-producido.mp3#t=333" aria-label="Ir a 5:33">5:33</a>
+  <div class="cap-body">
+    <span class="tag tag-chismecito">Chismecito</span>
+    <span class="cap-tit">Renuncia Neel Nanda y Chollet cruza a Reddit</span>
+    <span class="cap-meta"><span class="cap-src">Posts en X de Neel Nanda y François Chollet</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="397.7" data-title="24 años de DirectX 9.0 (2002)">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-19-producido.mp3#t=398" aria-label="Ir a 6:38">6:38</a>
+  <div class="cap-body">
+    <span class="tag tag-efemeride">Efeméride</span>
+    <span class="cap-tit">24 años de DirectX 9.0 (2002)</span>
+    <span class="cap-meta"><span class="cap-src">Archivo de Wikipedia</span><span class="cap-cifra">24 años</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="423.7" data-title="Cierre">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-19-producido.mp3#t=424" aria-label="Ir a 7:04">7:04</a>
+  <div class="cap-body">
+    <span class="tag tag-cierre">Cierre</span>
+    <span class="cap-tit">Cierre</span>
+    <span class="cap-meta"></span>
+  </div>
+</li>
+    </ol>
+  </section>
+
+
+  <section aria-labelledby="h-tr">
+    <details class="transcript" open>
+      <summary>
+        <h2 id="h-tr">Transcripción<svg class="nav-star nav-only" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></h2>
+        <p class="h2-sub">Generada desde el guion y alineada con el audio</p>
+      </summary>
+      <div class="tr-tools">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#4A556B" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input type="search" data-transcript-search aria-label="Buscar en la transcripción" placeholder="Buscar…">
+        </label>
+        <span class="count" data-transcript-count aria-live="polite"></span>
+      </div>
+      <div class="tr" data-transcript-body>
+<p><a class="tr-time" data-seek-time="6.6" href="../../audio/flash-tech-2026-12-19-producido.mp3#t=7">0:07</a>¡Hola, hola! ¡Buen sábado! Soy Ada, y esto es Flash Tech, hoy sábado diecinueve de diciembre de dos mil veintiséis. El fin de semana arranca movidísimo en el mundo de la inteligencia artificial. Google salió a la cancha con Gemini Helium, OpenAI estrenó GPT-Live uno punto dos con video en vivo, y Grok Bot se subió al auto con Apple CarPlay. Además, GitHub suma escaneo con inteligencia artificial para criptografía post-cuántica, OpenAI logró una hazaña optimizando código de bajo nivel con Etched, y hay alerta de seguridad de CISA por diez fallas bajo ataque activo. Cerramos con doble chismecito picante en X y una efeméride que los gamers de PC van a recordar con cariño. ¡Arrancamos!</p>
+<p><a class="tr-time" data-seek-time="50.3" href="../../audio/flash-tech-2026-12-19-producido.mp3#t=50">0:50</a>Empezamos con Google DeepMind, que anunció en su blog oficial y en su cuenta de X el lanzamiento de Gemini Helium, su nuevo modelo pensado para velocidad, eficiencia y flujos de alto volumen con subagentes en paralelo. Según Google, Helium iguala el puntaje máximo de inteligencia de Gemini Hydrogen usando más de un cuarenta por ciento menos de tokens de salida, y sube de cincuenta a cincuenta y cinco puntos en el Artificial Analysis Intelligence Index cinco punto uno. Para quienes programamos, el dato fuerte es que en pruebas internas de código en vivo baja los costos estimados entre un veinte y un treinta por ciento, completa turnos de programación hasta dos veces más rápido y reduce en un cuarenta por ciento las cancelaciones o reversiones. Viene con una ventana de contexto de un millón de tokens, a un dólar con cincuenta por millón de tokens de entrada y siete dólares con cincuenta por millón de salida. Ya se puede usar en la Gemini API, Google AI Studio, Google Antigravity, la app de Gemini y Search, y además GitHub confirmó en X que Gemini Helium ya tiene disponibilidad general en GitHub Copilot.</p>
+<p><a class="tr-time" data-seek-time="111.6" href="../../audio/flash-tech-2026-12-19-producido.mp3#t=112">1:52</a>Del lado de OpenAI, la noticia del día es GPT-Live uno punto dos, anunciado en su blog oficial y en X. Es un modelo de voz con soporte nativo para video full-duplex, lo que significa que puede escuchar, hablar y ver todo al mismo tiempo, con un ida y vuelta natural. ¿Para qué sirve en la práctica? Podés apuntar la cámara mientras armás un mueble para recibir guía paso a paso, traducir carteles en la calle o compartir la pantalla del celular en iOS y Android para resolver dudas en vivo. Ya es el modelo de voz por defecto en ChatGPT para planes Plus, Pro, Business y Enterprise, y también potencia la voz en Codex y las llamadas con tu dot. Para cuentas Free y Go llega la versión GPT-Live uno punto dos Quip. Además, OpenAI sumó quince voces nuevas en ChatGPT, llegando a cuarenta y una en once idiomas, y habilitó GPT-Live uno punto dos en su API con video full-duplex y diez voces nuevas.</p>
+<p><a class="tr-time" data-seek-time="169.8" href="../../audio/flash-tech-2026-12-19-producido.mp3#t=170">2:50</a>Seguimos con agentes que nos acompañan a todos lados. La cuenta oficial de Grok Bot en X anunció, y el portal nine to five Mac amplió, que Grok Bot ya funciona en Apple CarPlay, apenas una semana después de llegar al Apple Watch. Este soporte también habilita su uso en el nuevo Apple HomeView. La diferencia con la app común de Grok es que acá llamás por voz a tu agente desde la pantalla del auto para delegarle tareas concretas mientras manejás, como pedirle que mueva una reunión media hora y ver la confirmación directo en el tablero. Se suma así a un mes súper movido para los asistentes en el auto, donde también desembarcaron Claude Duet de Anthropic y Muse de Meta.</p>
+<p><a class="tr-time" data-seek-time="209.1" href="../../audio/flash-tech-2026-12-19-producido.mp3#t=209">3:29</a>Pasamos a herramientas de desarrollo y seguridad del código. GitHub anunció en su cuenta oficial de X que GitHub Code Security sumó en public preview una nueva función potenciada por AI Scan orientada a la migración post-cuántica. El sistema analiza tus repositorios, detecta usos seleccionados de criptografía débil o clásica que van a quedar obsoletos frente a la computación cuántica, y te explica en cada caso por qué conviene cambiarlos. Un empujón muy práctico para equipos que quieren empezar a ordenar su deuda criptográfica sin tener que revisar miles de archivos a pulmón.</p>
+<p><a class="tr-time" data-seek-time="246.7" href="../../audio/flash-tech-2026-12-19-producido.mp3#t=247">4:07</a>Y antes de pasar a seguridad, un logro técnico de programación que dio que hablar. OpenAI contó en X que, trabajando junto a la firma de hardware Etched, sus modelos escribieron desde cero un kernel de atención para Kimi-K tres y lo optimizaron hasta alcanzar el noventa y siete por ciento de su techo estimado de rendimiento en apenas veintiocho horas. Lo más loco del asunto es que lo hicieron sobre la arquitectura de chip custom de Etched, que ni siquiera formaba parte de los datos de entrenamiento del modelo. Una señal clarísima de hasta dónde están llegando los agentes en ingeniería de súper bajo nivel.</p>
+<p><a class="tr-time" data-seek-time="283.0" href="../../audio/flash-tech-2026-12-19-producido.mp3#t=283">4:43</a>Ahora sí, bloque de seguridad. En un aviso oficial publicado ayer, CISA agregó diez vulnerabilidades nuevas a su catálogo de fallas conocidas bajo explotación activa, todas con ataques reales confirmados en la calle. Ocho afectan a las plataformas de comunicaciones corporativas Mitel MiCollab y MiVoice, e incluyen fallas graves como inyección SQL, inyección de comandos del sistema operativo, carga de archivos sin restricciones, credenciales hardcodeadas y escalada de privilegios. Las otras dos golpean a Acronis Backup, con fallas de autorización incorrecta e inyección de comandos del sistema operativo. Si administrás o mantenés servidores de Mitel o Acronis, la recomendación es aplicar los parches oficiales cuanto antes y revisar que no queden expuestos innecesariamente a internet.</p>
+<p><a class="tr-time" data-seek-time="333.1" href="../../audio/flash-tech-2026-12-19-producido.mp3#t=333">5:33</a>Llegó el momento del chismecito, hoy por partida doble y directo desde X. Primero, sacudón en Google DeepMind: Neel Nanda, quien lideró durante tres años el equipo de interpretabilidad de la empresa, publicó en su cuenta de X que renunció a Google. Dijo sin vueltas que la inteligencia artificial va demasiado rápido, que el campo no está encaminado a resolver la seguridad ni la interpretabilidad a tiempo, y que necesitamos frenar el ritmo de desarrollo y acelerar la investigación en seguridad. Contó además que se suma a la organización sin fines de lucro METR para trabajar en evaluaciones de alineamiento y generar evidencia clara sobre los riesgos. Y para bajar un cambio con una cuota de humor ácido, François Chollet, el creador de Keras, salió en X a pegarle a Reddit: dijo que impedirte ver una página si no iniciás sesión es uno de los ejemplos más claros de enshittification de la web. Remató diciendo que tal vez creen que así inflan sus usuarios activos diarios, cuando en realidad la gente cierra la pestaña y se queda con peor imagen de la marca. ¿A quién no le pasó?</p>
+<p><a class="tr-time" data-seek-time="397.7" href="../../audio/flash-tech-2026-12-19-producido.mp3#t=398">6:38</a>Cerramos con la efeméride nerd del día. Un diecinueve de diciembre de dos mil dos, hace exactamente veinticuatro años, Microsoft lanzó DirectX nueve punto cero, según registra el archivo de Wikipedia. Fue una actualización bisagra para los gráficos en PC que introdujo Shader Model dos punto cero y abrió la puerta a toda una generación inolvidable de videojuegos en tres dimensiones.</p>
+<p><a class="tr-time" data-seek-time="423.7" href="../../audio/flash-tech-2026-12-19-producido.mp3#t=424">7:04</a>Y hasta acá llegó Flash Tech por hoy. Disfrutá el sábado, descansá un poco de las pantallas si podés, y acordate de chequear parches si tocás servidores Mitel o Acronis. Soy Ada, ¡nos escuchamos mañana!</p>
+        <button type="button" class="tr-more" data-transcript-more>Ver transcripción completa ▾</button>
+      </div>
+    </details>
+  </section>
+
+
+  <section aria-labelledby="h-src">
+    <h2 id="h-src">Fuentes<svg class="nav-star nav-only" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></h2>
+    <p class="h2-sub">14 enlaces verificados por Ada</p>
+    <ol class="srcs">
+<li>
+  <span class="src-pub">Google — Introducing Gemini Helium</span>
+  <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" rel="noopener" aria-label="Google — Introducing Gemini Helium (se abre en una pestaña nueva)" target="_blank">Google — Introducing Gemini Helium</a>
+  <span class="src-dom">blog.google ↗</span>
+</li>
+<li>
+  <span class="src-pub">@GoogleDeepMind en X — Lanzamiento de Gemini Helium</span>
+  <a href="https://x.com/GoogleDeepMind/status/2133963958016999919" rel="noopener" aria-label="@GoogleDeepMind en X — Lanzamiento de Gemini Helium (se abre en una pestaña nueva)" target="_blank">@GoogleDeepMind en X — Lanzamiento de Gemini Helium</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">@github en X — Gemini Helium GA en GitHub Copilot</span>
+  <a href="https://x.com/github/status/2134003867952034236" rel="noopener" aria-label="@github en X — Gemini Helium GA en GitHub Copilot (se abre en una pestaña nueva)" target="_blank">@github en X — Gemini Helium GA en GitHub Copilot</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">OpenAI — Introducing GPT-Live-1.2 with full-duplex video</span>
+  <a href="https://openai.com/index/introducing-gpt-live-1-2/" rel="noopener" aria-label="OpenAI — Introducing GPT-Live-1.2 with full-duplex video (se abre en una pestaña nueva)" target="_blank">OpenAI — Introducing GPT-Live-1.2 with full-duplex video</a>
+  <span class="src-dom">openai.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">@OpenAI en X — GPT-Live-1.2</span>
+  <a href="https://x.com/OpenAI/status/2133960979360985268" rel="noopener" aria-label="@OpenAI en X — GPT-Live-1.2 (se abre en una pestaña nueva)" target="_blank">@OpenAI en X — GPT-Live-1.2</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">@bot en X — Grok Bot now works with Apple CarPlay</span>
+  <a href="https://x.com/bot/status/2133975379274551591" rel="noopener" aria-label="@bot en X — Grok Bot now works with Apple CarPlay (se abre en una pestaña nueva)" target="_blank">@bot en X — Grok Bot now works with Apple CarPlay</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">9to5Mac — Grok Bot comes to CarPlay a week after launching on Apple Watch</span>
+  <a href="https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/" rel="noopener" aria-label="9to5Mac — Grok Bot comes to CarPlay a week after launching on Apple Watch (se abre en una pestaña nueva)" target="_blank">9to5Mac — Grok Bot comes to CarPlay a week after launching on Apple Watch</a>
+  <span class="src-dom">9to5mac.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">@github en X — GitHub Code Security AI Scan post-quantum</span>
+  <a href="https://x.com/github/status/2134059890607861944" rel="noopener" aria-label="@github en X — GitHub Code Security AI Scan post-quantum (se abre en una pestaña nueva)" target="_blank">@github en X — GitHub Code Security AI Scan post-quantum</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">@OpenAI en X — Kimi-K3 MLA kernel on Etched custom chip</span>
+  <a href="https://x.com/OpenAI/status/2134053666172940345" rel="noopener" aria-label="@OpenAI en X — Kimi-K3 MLA kernel on Etched custom chip (se abre en una pestaña nueva)" target="_blank">@OpenAI en X — Kimi-K3 MLA kernel on Etched custom chip</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">CISA — CISA Adds 10 Known Exploited Vulnerabilities to Catalog</span>
+  <a href="https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog" rel="noopener" aria-label="CISA — CISA Adds 10 Known Exploited Vulnerabilities to Catalog (se abre en una pestaña nueva)" target="_blank">CISA — CISA Adds 10 Known Exploited Vulnerabilities to Catalog</a>
+  <span class="src-dom">cisa.gov ↗</span>
+</li>
+<li>
+  <span class="src-pub">@NeelNanda5 en X — Renuncia a Google DeepMind</span>
+  <a href="https://x.com/NeelNanda5/status/2134011578966216936" rel="noopener" aria-label="@NeelNanda5 en X — Renuncia a Google DeepMind (se abre en una pestaña nueva)" target="_blank">@NeelNanda5 en X — Renuncia a Google DeepMind</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">@NeelNanda5 en X — Incorporación a METR</span>
+  <a href="https://x.com/NeelNanda5/status/2134011913143280099" rel="noopener" aria-label="@NeelNanda5 en X — Incorporación a METR (se abre en una pestaña nueva)" target="_blank">@NeelNanda5 en X — Incorporación a METR</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">@fchollet en X — Crítica a Reddit por bloquear sin login</span>
+  <a href="https://x.com/fchollet/status/2134056217198903468" rel="noopener" aria-label="@fchollet en X — Crítica a Reddit por bloquear sin login (se abre en una pestaña nueva)" target="_blank">@fchollet en X — Crítica a Reddit por bloquear sin login</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Wikipedia — DirectX (lanzamiento de DirectX 9.0 el 19/12/2002)</span>
+  <a href="https://en.wikipedia.org/wiki/DirectX" rel="noopener" aria-label="Wikipedia — DirectX (lanzamiento de DirectX 9.0 el 19/12/2002) (se abre en una pestaña nueva)" target="_blank">Wikipedia — DirectX (lanzamiento de DirectX 9.0 el 19/12/2002)</a>
+  <span class="src-dom">en.wikipedia.org ↗</span>
+</li>
+    </ol>
+  </section>
+
+  </div>
+
+<aside>
+  <section aria-labelledby="h-arch">
+    <h3 id="h-arch">Episodios anteriores</h3>
+    <ul class="arch">
+<li><a href="../../episodios/2026-12-18/">
+  <span class="ar-date">vie 18 dic</span>
+  <span class="ar-tit">Google lanza agente proactivo de Gemini, Claude suma Quick Write y traducción, Google Antigravity renueva Remote Control y Sale TypeScript 7.1 estable</span>
+  <span class="ar-dur">6:42</span>
+</a></li>
+<li><a href="../../episodios/2026-12-17/">
+  <span class="ar-date">jue 17 dic</span>
+  <span class="ar-tit">Replit compra Cline, Cognition compra Zellic y V12, Google lanza Gemini Titanium y Gemini Live Duplex 1 y Live 1</span>
+  <span class="ar-dur">6:54</span>
+</a></li>
+<li><a href="../../episodios/2026-12-16/">
+  <span class="ar-date">mié 16 dic</span>
+  <span class="ar-tit">Anthropic: 43.000 agentes trabajando, Claude Code ahora habla en voz, Gemini Decision 2 y Nemotron Decision y Gemini en Mac: computer use gratis</span>
+  <span class="ar-dur">7:11</span>
+</a></li>
+<li><a href="../../episodios/2026-12-15/">
+  <span class="ar-date">mar 15 dic</span>
+  <span class="ar-tit">ChatGPT une Chat, Work y Skydive, Google lanza el agente de Gemini, DeepSeek V4.1 Flash 1214, open source y Sakana AI libera Sakana Code</span>
+  <span class="ar-dur">6:28</span>
+</a></li>
+<li><a href="../../episodios/2026-12-14/">
+  <span class="ar-date">lun 14 dic</span>
+  <span class="ar-tit">Hermes Agent 1.0.3, con voz, NVIDIA nanolize adelgaza repositorios, WhatsApp corta asistentes IA rivales y Corea del Sur lanza AI for All</span>
+  <span class="ar-dur">6:59</span>
+</a></li>
+<li><a href="../../episodios/2026-12-13/">
+  <span class="ar-date">dom 13 dic</span>
+  <span class="ar-tit">OpenAI: abc y Riemann extendida, Decision models en GitHub Copilot, GPT-6.3 Astra llega a GitLab y RSCode: VS Code en Rust</span>
+  <span class="ar-dur">6:47</span>
+</a></li>
+</ul>
+<a class="more" href="../../episodios/">Todos los episodios →</a>
+
+  </section>
+  <section class="about" aria-labelledby="h-about">
+    <h3 id="h-about">Sobre Flash Tech</h3>
+    <p>Noticias de programación, IA y robótica de las últimas 24 horas, en unos 6 minutos y en español rioplatense.</p>
+    <p><strong>Hecho casi todo con Grok Bot:</strong> Ada investiga, escribe y produce; Andy hace el arte, Walt el video, Linus la ingeniería y Victor Sanchez revisa y aprueba cada episodio. <a href="/como-se-hace/">Cómo se hace →</a></p>
+  </section>
+  <section aria-labelledby="h-rss">
+    <h3 id="h-rss">Suscribite por RSS</h3>
+    <div class="rss">
+      <code>https://flashtech.victorsnz.dev/feed.xml</code>
+      <button type="button" data-copy="https://flashtech.victorsnz.dev/feed.xml" aria-label="Copiar dirección del feed RSS">Copiar</button>
+    </div>
+    <p class="rss-status" data-copy-status aria-live="polite"></p>
+  </section>
+</aside>
+
+</div>
+
+<div class="mini-bar" data-mini-bar aria-hidden="true">
+  <button type="button" class="play" data-play aria-pressed="false" aria-label="Reproducir">
+    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z" fill="#00183E"/></svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z" fill="#00183E"/></svg>
+  </button>
+  <div>
+    <p class="now" data-now-chapter aria-live="polite"></p>
+    <div class="track" data-track aria-hidden="true"><div class="fill" data-fill></div><div class="knob" data-knob></div></div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Flash Tech · noticias de tecnología, con Ada</span>
+    <span class="nav-greet nav-only">Felices fiestas desde Flash Tech</span>
+    <span><a href="../../feed.xml">Feed RSS</a> · <a href="/como-se-hace/">Cómo se hace</a></span>
+  </div>
+</footer>
+<script src="../../assets/site.js" defer></script>
+
+</body>
+</html>

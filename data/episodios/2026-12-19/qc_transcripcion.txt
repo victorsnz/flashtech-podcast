@@ -1,0 +1,80 @@
+[   6.6-  13.0] Hola, hola, buen sábado. Soy Ada y esto es FlashTech. Hoy, sábado 19 de diciembre
+[  13.0-  18.3] de 2026. El fin de semana arranca movidísimo en el mundo de la inteligencia artificial.
+[  18.9-  24.8] Google salió a la cancha con Gemini Helium, OpenAI, estrenó GPT Live 1.2 con video en
+[  25.0-  30.8] vivo, y Grogbot se subió al auto con Apple CarPlay. Además, GitHub suma escaneo con inteligencia
+[  30.8-  36.2] artificial para criptografía posquántica. OpenAI logró una saña optimizando código de bajo
+[  36.2-  41.5] nivel con Itch, y hay alerta de seguridad de CISA por 10 fallas bajo ataque activo. Cerramos
+[  41.5-  46.2] con doble chismesito picante en X y una efemeri de que los gamers de PC van a recordar con
+[  46.2-  46.6] cariño.
+[  46.6-  53.9] Arrancamos. Empezamos con Google DeepMind, que anunció en su blog oficial y en su cuenta
+[  53.9-  59.3] de X el lanzamiento de Gemini Helium, su nuevo modelo pensado para velocidad, eficiencia
+[  59.3-  64.3] y flujos de alto volumen con subagentes en paralelo. Según Google, Helium iguala al
+[  64.3-  69.1] puntaje máximo de inteligencia de Gemini Hydrogen, usando más de un 40% menos de
+[  69.1-  74.2] tokens de salida, y sube de 50 a 55 puntos en el Artificial Analysis Intelligence
+[  74.2-  79.2] GenSyndex 5.1. Para quienes programamos, el dato fuerte es que en pruebas internas de
+[  79.2-  84.9] código en vivo, baja los costos estimados entre un 20 y un 30%, completa turnos de programación
+[  84.9-  90.3] hasta dos veces más rápido, y reduce en un 40% las cancelaciones o reversiones. Viene
+[  90.3-  94.4] con una ventana de contexto de un millón de tokens, a un dólar con 50 por millón
+[  94.4-  98.6] de tokens de entrada, y siete dólares con 50 por millón de salida. Ya se puede
+[  98.6- 104.4] usar en la Gemini API, Google AI Studio, Google Antigravity, la app de Gemini eSarch, y además
+[ 104.4- 109.4] GitHub confirmó en X que Gemini Helium ya tiene disponibilidad general en GitHub Copilot.
+[ 111.6- 118.6] Del lado de OpenAI, la noticia del día es GPT Live 1.2, anunciado en su blog oficial
+[ 118.6- 123.7] y en X. Es un modelo de voz con soporte nativo para video full duplex, lo que significa
+[ 123.7- 128.6] que puede escuchar, hablar y ver todo al mismo tiempo, con unida y vuelta natural.
+[ 129.3- 134.0] ¿Para qué sirven la práctica? Puedes apuntar la cámara mientras armás un mueble para recibir
+[ 134.0- 140.1] guía paso a paso, traducir carteles en la calle o compartir la pantalla del celular en iOS y Android
+[ 140.1- 145.7] para resolver dudas en vivo. Ya es el modelo de voz por defecto en chat GPT para planes plus,
+[ 146.0- 150.9] pro, business y enterprise, y también potencia la voz en codex y las llamadas con tu dots.
+[ 150.9- 158.1] Para cuentas free y go, llega la versión GPT Live 1.2 Qwip. Además, OpenAI sumó 15
+[ 158.1- 165.1] voces nuevas en chat GPT, llegando a 41 en 11 idiomas, y habilitó GPT Live 1.2 en su API
+[ 165.1- 172.3] con video full duplex y 10 voces nuevas. Seguimos con agentes que nos acompañan a todos lados.
+[ 172.8- 177.5] La cuenta oficial de Grog Bot en X anunció, y el portal 9 to 5 Mac amplió,
+[ 177.5- 182.6] que Grog Bot ya funciona en Apple CarPlay, apenas una semana después de llegar al Apple Watch.
+[ 183.1- 186.1] Este soporte también habilita su uso en el nuevo Apple Home View.
+[ 186.7- 191.8] La diferencia con la app común de Grog es que acá llamás por voz a tu agente desde la pantalla
+[ 191.8- 196.3] del auto para delegarle tareas concretas mientras manejas, como pedirle que mueva una
+[ 196.3- 200.9] reunión media hora y ver la confirmación directa en el tablero. Se suma así a un
+[ 200.9- 204.7] mes supermovido para los asistentes en el auto, donde también desembarcaron
+[ 204.7- 207.1] Cloud GT de Anthropic y Muse de Meta.
+[ 209.1- 212.6] Pasamos a herramientas de desarrollo y seguridad del código.
+[ 213.4- 219.1] GitHub anunció en su cuenta oficial de X que GitHub Code Security sumó en Public Preview
+[ 219.1- 224.2] una nueva función potenciada por iScan, orientada a la migración postcuántica.
+[ 224.9- 229.9] El sistema analiza tus repositorios, detecta usos seleccionados de criptografía débil o
+[ 229.9- 234.7] clásica, que van a quedar obsoletos frente a la computación cuántica, y te explica en
+[ 234.7- 239.3] cada caso por qué conviene cambiarlos. Un empujón muy práctico para equipos que
+[ 239.3- 244.7] quieran empezar a ordenar su deuda criptográfica sin tener que revisar miles de archivos a pulmón.
+[ 246.7- 251.2] Y antes de pasar a seguridad, un logro técnico de program and que dio que hablar.
+[ 251.9- 255.8] OpenAI contó en X que trabajando junto a la firma de hardware etched,
+[ 255.8- 261.2] sus modelos escribieron desde cero un kernel de atención para química 3 y lo optimizaron
+[ 261.2- 266.8] hasta alcanzar el 97% de su techo estimado de rendimiento en apenas 28 horas.
+[ 267.5- 271.5] Lo más loco del asunto es que lo hicieron sobre la arquitectura de chip custom de etched,
+[ 271.7- 274.8] que ni siquiera formaba parte de los datos de entrenamiento del modelo.
+[ 275.3- 280.4] Una señal clarísima de hasta dónde están llegando los agentes en ingeniería de superbajo nivel.
+[ 283.0- 287.7] Ahora sí, bloque de seguridad. En un aviso oficial publicado ayer,
+[ 288.2- 292.6] CISA agregó 10 vulnerabilidades nuevas a su catálogo de fallas conocidas bajo
+[ 292.6- 296.3] explotación activa, todas con ataques reales confirmados en la calle.
+[ 297.0- 300.7] Ocho afectan a las plataformas de comunicaciones corporativas, Mitel,
+[ 300.9- 305.3] My Collab y My Voice e incluyen fallas graves como inyecciones SQL,
+[ 305.9- 310.1] inyección de comandos del sistema operativo, carga de archivos sin restricciones,
+[ 310.1- 315.4] credenciales hardcodeadas y escalada de privilegios. Las otras dos golpean a
+[ 315.4- 319.8] Acronis Backup, con fallas de autorización incorrecta e inyección de comandos del sistema
+[ 319.8- 325.7] operativo. Si administras o mantenés servidores de Mitel o Acronis, la recomendación es aplicar
+[ 325.7- 330.9] los parches oficiales cuanto antes y revisar que no queden expuestos innecesariamente a Internet.
+[ 333.1- 338.7] Llegó el momento del chismecito, hoy por partida doble y directo desde X. Primero,
+[ 338.7- 344.5] sacudó en Google DeepMind. Neil Nanda, quien lideró durante tres años el equipo de interpretabilidad
+[ 344.5- 349.8] de la empresa, publicó en su cuenta de X que renunció a Google. Dijo sin vueltas que la
+[ 349.8- 354.4] inteligencia artificial va demasiado rápido, que el campo no está encaminado a resolver la
+[ 354.4- 360.0] seguridad ni la interpretabilidad a tiempo y que necesitamos frenar el ritmo de desarrollo y
+[ 360.0- 364.5] acelerar la investigación en seguridad. Contó además que se suma a la organización Sin
+[ 364.5- 369.7] fines de lucro Metr para trabajar en evaluaciones de alineamiento y generar evidencia clara sobre
+[ 369.7- 375.4] los riesgos. Y para bajar un cambio con una cuota de humor ácido, François Jolet, el creador de
+[ 375.4- 381.0] Keras, salió en X a pegarle a Reddit. Dijo que impedirte ver una página sino iniciar sesión
+[ 381.0- 387.5] es uno de los ejemplos más claros de enjetificación de la web. Remató diciendo que, tal vez creen
+[ 387.5- 392.1] que así inflan sus usuarios activos diarios, cuando en realidad la gente cierra la pestaña
+[ 392.1- 395.3] y se queda con peor imagen de la marca. ¿A quién no le pasó?
+[ 397.7- 404.6] Cerramos con la ephemery de Nerd del día. Un 19 de diciembre de 2002, hace exactamente 24 años,
+[ 405.1- 411.8] Microsoft lanzó DirectX 9.0, según registra el archivo de Wikipedia. Fue una actualización
+[ 411.8- 417.6] visagra para los gráficos en PC que introdujo Shader Model 2.0 y abrió la puerta a toda
+[ 417.6- 421.0] una generación inolvidable de videojuegos en tres dimensiones.
+[ 423.7- 428.9] Y hasta acá llegó FlashTech por hoy. Disfruta el sábado, descansa un poco de las pantallas y
+[ 428.9- 434.9] podés. Y acordate de chequear parches si toca a servidores Meetel o Acronis. Soy Lada, nos escuchamos mañana.

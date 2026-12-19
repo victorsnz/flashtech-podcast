@@ -1,0 +1,24 @@
+# Flash Tech — sábado 19 de diciembre de 2026 — Fuentes
+
+- noticia: Google DeepMind lanza Gemini Helium (Blog oficial de Google y X)
+  - https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+  - https://x.com/GoogleDeepMind/status/2133963958016999919
+  - https://x.com/github/status/2134003867952034236
+- noticia: OpenAI lanza GPT-Live-1.2 con video (Blog oficial de OpenAI y X)
+  - https://openai.com/index/introducing-gpt-live-1-2/
+  - https://x.com/OpenAI/status/2133960979360985268
+- noticia: Grok Bot llega a Apple CarPlay (Cuenta oficial de Grok Bot en X y 9to5Mac)
+  - https://x.com/bot/status/2133975379274551591
+  - https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/
+- noticia: GitHub AI Scan para criptografía post-cuántica (Cuenta oficial de GitHub en X)
+  - https://x.com/github/status/2134059890607861944
+- noticia: OpenAI y Etched optimizan kernel en 28h (Cuenta oficial de OpenAI en X)
+  - https://x.com/OpenAI/status/2134053666172940345
+- vulnerabilidades: CISA suma 10 fallas explotadas al KEV (Aviso oficial de CISA)
+  - https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog
+- chismecito: Renuncia Neel Nanda y Chollet cruza a Reddit (Posts en X de Neel Nanda y François Chollet)
+  - https://x.com/NeelNanda5/status/2134011578966216936
+  - https://x.com/NeelNanda5/status/2134011913143280099
+  - https://x.com/fchollet/status/2134056217198903468
+- efemeride: 24 años de DirectX 9.0 (2002) (Archivo de Wikipedia)
+  - https://en.wikipedia.org/wiki/DirectX

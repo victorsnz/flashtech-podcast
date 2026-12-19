@@ -169,6 +169,13 @@
       "descripcion": "Google presenta su nuevo agente proactivo de Gemini, Anthropic suma dictado Quick Write y traducción en vivo a Claude, y Google Antigravity renueva su control remoto entre máquinas. Además, salen TypeScript 7.1 estable y OpenCode 2.6 reescrito en Rust sin Electron, alerta crítica en JSON.parse() de Node.js 26 (CVE-2026-143945), la hoja de ruta de Grok contada por Elon Musk y los 39 años de Perl 1.0.",
       "archivo": "flash-tech-2026-12-18-producido.mp3",
       "pubDate": "Fri, 18 Dec 2026 08:56:49 -0300"
+    },
+    {
+      "fecha": "2026-12-19",
+      "titulo": "Flash Tech — sábado 19 de diciembre de 2026",
+      "descripcion": "Google DeepMind lanza Gemini Helium para flujos de alto volumen y subagentes, OpenAI presenta GPT-Live-1.2 con video full-duplex nativo y Grok Bot desembarca en Apple CarPlay. Además, GitHub Code Security suma escaneo post-cuántico con AI Scan, OpenAI optimiza un kernel en 28 horas sobre chips de Etched, alerta de CISA por 10 fallas explotadas en Mitel y Acronis, la renuncia de Neel Nanda a DeepMind, la crítica de François Chollet a Reddit y los 24 años de DirectX 9.0.",
+      "archivo": "flash-tech-2026-12-19-producido.mp3",
+      "pubDate": "Sat, 19 Dec 2026 08:58:15 -0300"
     }
   ]
 }

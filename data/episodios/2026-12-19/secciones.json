@@ -1,0 +1,141 @@
+[
+  {
+    "inicio": 6.6,
+    "tipo": "apertura",
+    "titular": "Flash Tech, sábado 19 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 50.3,
+    "tipo": "noticia",
+    "titular": "Google DeepMind lanza Gemini Helium",
+    "fuente": "Blog oficial de Google y X",
+    "urls": [
+      {
+        "label": "Google — Introducing Gemini Helium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      },
+      {
+        "label": "@GoogleDeepMind en X — Lanzamiento de Gemini Helium",
+        "url": "https://x.com/GoogleDeepMind/status/2133963958016999919"
+      },
+      {
+        "label": "@github en X — Gemini Helium GA en GitHub Copilot",
+        "url": "https://x.com/github/status/2134003867952034236"
+      }
+    ],
+    "cifra": "40%+ menos tokens de salida"
+  },
+  {
+    "inicio": 111.6,
+    "tipo": "noticia",
+    "titular": "OpenAI lanza GPT-Live-1.2 con video",
+    "fuente": "Blog oficial de OpenAI y X",
+    "urls": [
+      {
+        "label": "OpenAI — Introducing GPT-Live-1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+      },
+      {
+        "label": "@OpenAI en X — GPT-Live-1.2",
+        "url": "https://x.com/OpenAI/status/2133960979360985268"
+      }
+    ],
+    "cifra": "15 voces nuevas (41 total)"
+  },
+  {
+    "inicio": 169.8,
+    "tipo": "noticia",
+    "titular": "Grok Bot llega a Apple CarPlay",
+    "fuente": "Cuenta oficial de Grok Bot en X y 9to5Mac",
+    "urls": [
+      {
+        "label": "@bot en X — Grok Bot now works with Apple CarPlay",
+        "url": "https://x.com/bot/status/2133975379274551591"
+      },
+      {
+        "label": "9to5Mac — Grok Bot comes to CarPlay a week after launching on Apple Watch",
+        "url": "https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/"
+      }
+    ]
+  },
+  {
+    "inicio": 209.1,
+    "tipo": "noticia",
+    "titular": "GitHub AI Scan para criptografía post-cuántica",
+    "fuente": "Cuenta oficial de GitHub en X",
+    "urls": [
+      {
+        "label": "@github en X — GitHub Code Security AI Scan post-quantum",
+        "url": "https://x.com/github/status/2134059890607861944"
+      }
+    ]
+  },
+  {
+    "inicio": 246.7,
+    "tipo": "noticia",
+    "titular": "OpenAI y Etched optimizan kernel en 28h",
+    "fuente": "Cuenta oficial de OpenAI en X",
+    "urls": [
+      {
+        "label": "@OpenAI en X — Kimi-K3 MLA kernel on Etched custom chip",
+        "url": "https://x.com/OpenAI/status/2134053666172940345"
+      }
+    ],
+    "cifra": "97% del rendimiento en 28 horas"
+  },
+  {
+    "inicio": 283,
+    "tipo": "vulnerabilidades",
+    "titular": "CISA suma 10 fallas explotadas al KEV",
+    "fuente": "Aviso oficial de CISA",
+    "urls": [
+      {
+        "label": "CISA — CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+      }
+    ],
+    "cifra": "10 CVEs (Mitel y Acronis)"
+  },
+  {
+    "inicio": 333.1,
+    "tipo": "chismecito",
+    "titular": "Renuncia Neel Nanda y Chollet cruza a Reddit",
+    "fuente": "Posts en X de Neel Nanda y François Chollet",
+    "urls": [
+      {
+        "label": "@NeelNanda5 en X — Renuncia a Google DeepMind",
+        "url": "https://x.com/NeelNanda5/status/2134011578966216936"
+      },
+      {
+        "label": "@NeelNanda5 en X — Incorporación a METR",
+        "url": "https://x.com/NeelNanda5/status/2134011913143280099"
+      },
+      {
+        "label": "@fchollet en X — Crítica a Reddit por bloquear sin login",
+        "url": "https://x.com/fchollet/status/2134056217198903468"
+      }
+    ]
+  },
+  {
+    "inicio": 397.7,
+    "tipo": "efemeride",
+    "titular": "24 años de DirectX 9.0 (2002)",
+    "fuente": "Archivo de Wikipedia",
+    "urls": [
+      {
+        "label": "Wikipedia — DirectX (lanzamiento de DirectX 9.0 el 19/12/2002)",
+        "url": "https://en.wikipedia.org/wiki/DirectX"
+      }
+    ],
+    "cifra": "24 años"
+  },
+  {
+    "inicio": 423.7,
+    "tipo": "cierre",
+    "titular": "Cierre",
+    "fuente": "",
+    "urls": []
+  }
+]

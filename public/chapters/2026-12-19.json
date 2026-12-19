@@ -1,0 +1,63 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.6,
+      "title": "Flash Tech, sábado 19 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 50.3,
+      "title": "Google DeepMind lanza Gemini Helium",
+      "toc": true,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "startTime": 111.6,
+      "title": "OpenAI lanza GPT-Live-1.2 con video",
+      "toc": true,
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+      "startTime": 169.8,
+      "title": "Grok Bot llega a Apple CarPlay",
+      "toc": true,
+      "url": "https://x.com/bot/status/2133975379274551591"
+    },
+    {
+      "startTime": 209.1,
+      "title": "GitHub AI Scan para criptografía post-cuántica",
+      "toc": true,
+      "url": "https://x.com/github/status/2134059890607861944"
+    },
+    {
+      "startTime": 246.7,
+      "title": "OpenAI y Etched optimizan kernel en 28h",
+      "toc": true,
+      "url": "https://x.com/OpenAI/status/2134053666172940345"
+    },
+    {
+      "startTime": 283.0,
+      "title": "CISA suma 10 fallas explotadas al KEV",
+      "toc": true,
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "startTime": 333.1,
+      "title": "Renuncia Neel Nanda y Chollet cruza a Reddit",
+      "toc": true,
+      "url": "https://x.com/NeelNanda5/status/2134011578966216936"
+    },
+    {
+      "startTime": 397.7,
+      "title": "24 años de DirectX 9.0 (2002)",
+      "toc": true,
+      "url": "https://en.wikipedia.org/wiki/DirectX"
+    },
+    {
+      "startTime": 423.7,
+      "title": "Cierre",
+      "toc": true
+    }
+  ]
+}
