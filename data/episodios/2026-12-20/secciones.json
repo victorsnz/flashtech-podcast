@@ -1,0 +1,137 @@
+[
+  {
+    "inicio": 6.6,
+    "tipo": "apertura",
+    "titular": "Flash Tech, domingo 20 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 42.3,
+    "tipo": "noticia",
+    "titular": "OpenAI afirma prueba de Birch y Swinnerton-Dyer",
+    "fuente": "Sam Altman y Greg Brockman en X, y AI Chat Daily",
+    "urls": [
+      {
+        "label": "@sama en X — Birch and Swinnerton-Dyer rank conjecture",
+        "url": "https://x.com/sama/status/2134459705598894566"
+      },
+      {
+        "label": "alphaXiv — Preprint (896 páginas)",
+        "url": "https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture"
+      },
+      {
+        "label": "AI Chat Daily — OpenAI claims AI model proved Birch and Swinnerton-Dyer rank conjecture",
+        "url": "https://www.aichatdaily.com/ai-models/openai-claims-ai-model-proved-birch-swinnerton-dyer-rank"
+      }
+    ],
+    "cifra": "896 páginas y ~23.600 archivos Lean"
+  },
+  {
+    "inicio": 99.9,
+    "tipo": "noticia",
+    "titular": "Anthropic bloquea pretraining LLM en próximo Opus",
+    "fuente": "Blog oficial de Anthropic y Sam McCandlish en X",
+    "urls": [
+      {
+        "label": "Anthropic — Expanding our safeguards on AI research",
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      },
+      {
+        "label": "@Sam_McCandlish en X — Anuncio de bloqueos en el próximo Opus",
+        "url": "https://x.com/Sam_McCandlish/status/2134118897267728668"
+      }
+    ]
+  },
+  {
+    "inicio": 156.7,
+    "tipo": "noticia",
+    "titular": "Grok Bot lanza programa de referidos",
+    "fuente": "Cuenta oficial de Grok Bot en X",
+    "urls": [
+      {
+        "label": "@bot en X — Give your friends 2 free weeks of Grok Bot",
+        "url": "https://x.com/bot/status/2134352582831165901"
+      }
+    ],
+    "cifra": "Hasta US$500/mes en créditos"
+  },
+  {
+    "inicio": 181.5,
+    "tipo": "noticia",
+    "titular": "SciPy 2.0.0rc1 y Rollup 5.1.0 en GitHub",
+    "fuente": "Lanzamientos oficiales en GitHub",
+    "urls": [
+      {
+        "label": "GitHub — SciPy v2.0.0rc1",
+        "url": "https://github.com/scipy/scipy/releases/tag/v2.0.0rc1"
+      },
+      {
+        "label": "GitHub — Rollup v5.1.0",
+        "url": "https://github.com/rollup/rollup/releases/tag/v5.1.0"
+      }
+    ]
+  },
+  {
+    "inicio": 222.1,
+    "tipo": "noticia",
+    "titular": "Pull requests roban secretos en 9 repositorios",
+    "fuente": "SafeDep",
+    "urls": [
+      {
+        "label": "SafeDep — Fork Pull Requests Stole Gemini CLI's API Key and Ran Code in Supabase, MUI and Six More",
+        "url": "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase"
+      }
+    ],
+    "cifra": "9 proyectos open source"
+  },
+  {
+    "inicio": 281.6,
+    "tipo": "vulnerabilidades",
+    "titular": "Falsos parches en Codex y Claude Code",
+    "fuente": "BleepingComputer",
+    "urls": [
+      {
+        "label": "BleepingComputer — Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+        "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+      },
+      {
+        "label": "@BleepinComputer en X — Alerta de campaña en GitHub",
+        "url": "https://x.com/BleepinComputer/status/2134309479617376616"
+      }
+    ],
+    "cifra": "50 comentarios en 45 repositorios"
+  },
+  {
+    "inicio": 341.8,
+    "tipo": "chismecito",
+    "titular": "Elon Musk sobre límites de Grok Bot",
+    "fuente": "Post de Elon Musk en X",
+    "urls": [
+      {
+        "label": "@elonmusk en X — Grok Bot usage limits",
+        "url": "https://x.com/elonmusk/status/2134430783687499789"
+      }
+    ]
+  },
+  {
+    "inicio": 381.7,
+    "tipo": "efemeride",
+    "titular": "30 años de Apple comprando NeXT (1996)",
+    "fuente": "Wikipedia",
+    "urls": [
+      {
+        "label": "Wikipedia — NeXT (anuncio de adquisición el 20/12/1996)",
+        "url": "https://en.wikipedia.org/wiki/NeXT"
+      }
+    ],
+    "cifra": "30 años"
+  },
+  {
+    "inicio": 419.3,
+    "tipo": "cierre",
+    "titular": "Cierre",
+    "fuente": "",
+    "urls": []
+  }
+]

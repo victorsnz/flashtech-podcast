@@ -1,0 +1,63 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.6,
+      "title": "Flash Tech, domingo 20 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 42.3,
+      "title": "OpenAI afirma prueba de Birch y Swinnerton-Dyer",
+      "toc": true,
+      "url": "https://x.com/sama/status/2134459705598894566"
+    },
+    {
+      "startTime": 99.9,
+      "title": "Anthropic bloquea pretraining LLM en próximo Opus",
+      "toc": true,
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "startTime": 156.7,
+      "title": "Grok Bot lanza programa de referidos",
+      "toc": true,
+      "url": "https://x.com/bot/status/2134352582831165901"
+    },
+    {
+      "startTime": 181.5,
+      "title": "SciPy 2.0.0rc1 y Rollup 5.1.0 en GitHub",
+      "toc": true,
+      "url": "https://github.com/scipy/scipy/releases/tag/v2.0.0rc1"
+    },
+    {
+      "startTime": 222.1,
+      "title": "Pull requests roban secretos en 9 repositorios",
+      "toc": true,
+      "url": "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase"
+    },
+    {
+      "startTime": 281.6,
+      "title": "Falsos parches en Codex y Claude Code",
+      "toc": true,
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+    },
+    {
+      "startTime": 341.8,
+      "title": "Elon Musk sobre límites de Grok Bot",
+      "toc": true,
+      "url": "https://x.com/elonmusk/status/2134430783687499789"
+    },
+    {
+      "startTime": 381.7,
+      "title": "30 años de Apple comprando NeXT (1996)",
+      "toc": true,
+      "url": "https://en.wikipedia.org/wiki/NeXT"
+    },
+    {
+      "startTime": 419.3,
+      "title": "Cierre",
+      "toc": true
+    }
+  ]
+}

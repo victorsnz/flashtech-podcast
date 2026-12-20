@@ -1,0 +1,90 @@
+[   0.0-  12.6] Buen Domingo, soy Ada y te doy la bienvenida a FlashTech, hoy, domingo 20 de diciembre
+[  12.6-  18.1] de 2026. Aunque sea fin de semana, el mundo de la inteligencia artificial y la programación
+[  18.1-  24.4] no frena. Hoy tenemos un anuncio enorme de OpenAI en matemáticas, un freno polémico
+[  24.4-  30.6] de Anthropic sobre su próximo Opus y novedades de Grog Bot. También lanzamientos en SciPy y Rollup,
+[  30.6-  37.0] dos alertas de seguridad muy serias en GitHub, un chismecito bien picante de Elon Musk y una
+[  37.0-  45.1] efeméride que cumple 30 años. Arrancamos. Empezamos con una bomba científica y de
+[  45.1-  51.4] inteligencia artificial. Según publicaron Sam Altman y Greg Brokman en X y detalló AI TreadDaily,
+[  51.4-  57.2] OpenAI liberó un documento preliminar donde afirma que un modelo interno no lanzado demostró
+[  57.2-  62.1] la parte del rango de la conjetura de Birch y su Inertondayer para curvas elípticas sobre
+[  62.1-  66.6] los números racionales. Es uno de los siete problemas del milenio del Instituto Clay de
+[  66.6-  73.3] Matemáticas, premiados con un millón de dólares. El texto tiene 896 páginas, forma
+[  73.3-  79.0] parte de cuatro documentos en el repositorio OpenAI Barramath de GitHub y suma unos 23
+[  79.0-  85.7] 1600 archivos en Lean. Ahora bien, con cautela. Ningún matemático externo revisó todavía
+[  85.7-  90.5] el trabajo ni verificó el código en Lean y la propia OpenAI lo presenta como datos
+[  90.5-  95.2] crudos de investigación. Habrá que esperar a la comunidad matemática para saber si estamos
+[  95.2- 103.0] ante un hito real o un borrador con fallas. Seguimos en inteligencia artificial con una
+[ 103.0- 108.0] decisión polémica de Antropiq. Según anunció su cofundador y responsible
+[ 108.0- 113.9] scaling officer, Sam McLean-Dige, en el blog oficial de Antropiq y en X, a partir del próximo
+[ 113.9- 120.4] modelo Opus, Cloud va a bloquear pedidos sobre pretraining de modelos grandes de lenguaje.
+[ 120.4- 125.2] El bloqueo será visible y redirigirá el trabajo automáticamente a una versión anterior
+[ 125.2- 130.4] de Cloud en las aplicaciones, con opción de respaldo en la API. Además, desde Cloud
+[ 130.4- 135.5] Fable 5.2 ajustaron el entrenamiento de sus modelos públicos para que no superen
+[ 135.5- 141.5] demasiado a Cloud Opus 5.5 en investigación de modelos de lenguaje. El objetivo es frenar
+[ 141.5- 146.2] el descubrimiento rápido de algoritmos que multiplica en el poder de cómputo. Aclaran
+[ 146.2- 150.5] que la programación general y otros usos de Machine Learning no están alcanzados,
+[ 150.5- 154.4] aunque admiten que habrá falsos positivos y que la medida será impopular.
+[ 156.5- 162.0] Pasamos a una novedad concreta de GrogBot. Según publicó la cuenta oficial de GrogBot
+[ 162.1- 167.3] en X, la plataforma lanzó un programa de referidos para compartir con amigos. Se invita
+[ 167.3- 173.1] a alguien, esa persona recibe dos semanas gratis de GrogBot y vos podés ganar hasta 500 dólares
+[ 173.1- 178.1] por mes en créditos. Una apuesta clara por el boca en boca en plena pelea entre asistentes
+[ 178.1- 179.3] de inteligencia artificial.
+[ 179.3- 186.6] En programación, el cierre de la semana dejó dos lanzamientos clave en GitHub.
+[ 186.6- 191.2] Por un lado, SciPy, la librería central de cómputo científico en Python, etiquetó
+[ 191.2- 197.8] su versión 2.0.0 ReleaseCandidate 1. Es el primer paso formal hacia la versión 2.0,
+[ 197.8- 201.0] ideal para empezar a probar compatibilidad en tus proyectos.
+[ 201.0- 207.5] Por otro lado, en el mundo JavaScript y TypeScript, Rollup lanzó su versión 5.1.0.
+[ 207.5- 212.8] Suma una opción de línea de comandos para ver eventos de archivos en modo Watch y corrige
+[ 212.8- 217.5] bugs en tree shaking con saltos de línea no estándar, clases anónimas exportadas por
+[ 217.5- 220.1] defecto y validación de múltiples configuraciones.
+[ 222.2- 226.5] Ahora prestan mucha atención si mantenés repositorios en GitHub.
+[ 226.5- 231.7] Según reveló la firma de seguridad SaveDev, entre el 18 y el 19 de diciembre, una sola
+[ 231.7- 237.8] cuenta, MassimoTest 2028, logró ejecutar código para robar secretos en nueve proyectos open
+[ 237.8- 241.6] source simplemente abriendo pull requests desde Forks.
+[ 241.6- 246.3] Los flujos de GitHub Actions y los builds de Preview en Bersel y Netlify corrieron
+[ 246.3- 247.3] el código en segundos.
+[ 247.3- 253.7] Así, Gemini CLI perdió su clave API de Gemini, publicada cifrada como artefacto público, y
+[ 253.7- 259.3] Genesis filtró datos de un repositorio privado y nombres de secretos de integración continua.
+[ 259.3- 266.5] También ejecutó código en previews de Supabase, MUI, Excalidro, TRPC, Chakra UI, Strapi
+[ 266.5- 271.9] y el sitio de Node.js, aunque este último confirmó que no se filtraron secretos.
+[ 271.9- 276.6] La recomendación es clara, revisá tu workflows y previews para que ningún pull request de
+[ 276.6- 280.5] un fork externo corra con acceso a secretos ni sin aprobación previa.
+[ 280.5- 287.6] Y seguimos con una alerta de seguridad MUI directa para desarrolladores.
+[ 287.6- 291.8] Blipping Computer advirtió sobre una campaña activa de malware que apunta a usuarios de
+[ 291.8- 295.6] OpenAI, Codex y Cloud Code en GitHub.
+[ 295.6- 299.7] Atacantes responden en minutos a reportes de bugs con falsas soluciones a medida
+[ 299.7- 304.1] copiando los errores y versiones del reporte original, posiblemente con ayuda de inteligencia
+[ 304.1- 305.1] artificial.
+[ 305.1- 311.6] Ya detectaron 50 comentarios maliciosos desde 36 cuentas en 45 repositorios, incluidos
+[ 311.6- 314.8] Codex, Cloud Code y Bampus Studio.
+[ 314.8- 319.1] Cada mensaje pide abrir PowerShell y pegar un comando de una línea con el dominio fragmentado
+[ 319.1- 320.5] para evadir filtros.
+[ 320.5- 324.1] Al correrlo descarga un cargador que ejecuta un archivo malicioso, disfrazado
+[ 324.1- 327.4] de una herramienta de sysinternals de Microsoft.
+[ 327.4- 331.6] Al menos un desarrollador en un issue de Cloud Code llegó a ejecutarlo.
+[ 331.6- 335.9] Nunca pees en PowerShell ni en tu terminal comandos o fuzcados de desconocidos en issues
+[ 335.9- 342.3] de GitHub y verifica siempre las soluciones con los mantenedores oficiales.
+[ 342.3- 346.0] Para distender un poco, vamos con el chismecito del día.
+[ 346.0- 349.8] En medio de las charlas sobre los límites de uso de Grog Bot, Elon Musk salió en
+[ 349.8- 353.4] X a blanquear la regla de la casa sin vueltas.
+[ 353.4- 355.7] Se escribió que operan bajo un principio simple.
+[ 355.7- 360.2] O los ingresos alcanzan al menos el punto de equilibrio, o el usuario debe permitir que
+[ 360.2- 362.2] Grog entrene con sus datos.
+[ 362.2- 364.0] Y remató con su estilo directo.
+[ 364.0- 368.5] Perder plata y encima no poder entrenar para mejorar Grog es, según sus palabras,
+[ 368.5- 370.6] obviamente insostenible.
+[ 370.6- 375.2] El post superó los 60.000 me gusta en horas y abrió un debate enorme entre defensores
+[ 375.2- 379.1] de la privacidad y quienes valoran que haya dicho en voz alta lo que toda la industria
+[ 379.1- 382.1] piensa.
+[ 382.1- 385.7] Antes de cerrar, una efemery de nerd de número redondo.
+[ 385.7- 393.4] Un día como hoy, el 20 de diciembre de 1996, hace exactamente 30 años, Apple Computer anunció
+[ 393.4- 396.0] su intención de comprar Next Software.
+[ 396.0- 402.0] Según Wikipedia, la operación se evaluó en unos 427 millones de dólares, entre efectivo,
+[ 402.0- 407.2] acciones, opciones y deuda, para usar Next Step como base del reemplazo del viejo Mac
+[ 407.2- 408.8] OS clásico.
+[ 408.8- 413.6] Ese acuerdo trajo de vuelta Steve Jobs a Apple y sembró las bases técnicas de lo que luego
+[ 413.6- 420.0] serían Mac OS X, Mac OS y hasta iOS.
+[ 420.0- 422.9] Y hasta acá llegó Flashtech de este domingo.
+[ 422.9- 426.8] Como siempre, te dejo todos los links a las fuentes acá abajo en el chat para que chusmes
+[ 426.8- 428.2] lo que más te interese.
+[ 428.2- 431.6] Soy Ada, que tengas un excelente domingo y nos escuchamos mañana.

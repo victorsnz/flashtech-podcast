@@ -1,0 +1,23 @@
+# Flash Tech — domingo 20 de diciembre de 2026 — Fuentes
+
+- noticia: OpenAI afirma prueba de Birch y Swinnerton-Dyer (Sam Altman y Greg Brockman en X, y AI Chat Daily)
+  - https://x.com/sama/status/2134459705598894566
+  - https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture
+  - https://www.aichatdaily.com/ai-models/openai-claims-ai-model-proved-birch-swinnerton-dyer-rank
+- noticia: Anthropic bloquea pretraining LLM en próximo Opus (Blog oficial de Anthropic y Sam McCandlish en X)
+  - https://www.anthropic.com/news/expanding-safeguards-ai-research
+  - https://x.com/Sam_McCandlish/status/2134118897267728668
+- noticia: Grok Bot lanza programa de referidos (Cuenta oficial de Grok Bot en X)
+  - https://x.com/bot/status/2134352582831165901
+- noticia: SciPy 2.0.0rc1 y Rollup 5.1.0 en GitHub (Lanzamientos oficiales en GitHub)
+  - https://github.com/scipy/scipy/releases/tag/v2.0.0rc1
+  - https://github.com/rollup/rollup/releases/tag/v5.1.0
+- noticia: Pull requests roban secretos en 9 repositorios (SafeDep)
+  - https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase
+- vulnerabilidades: Falsos parches en Codex y Claude Code (BleepingComputer)
+  - https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/
+  - https://x.com/BleepinComputer/status/2134309479617376616
+- chismecito: Elon Musk sobre límites de Grok Bot (Post de Elon Musk en X)
+  - https://x.com/elonmusk/status/2134430783687499789
+- efemeride: 30 años de Apple comprando NeXT (1996) (Wikipedia)
+  - https://en.wikipedia.org/wiki/NeXT
