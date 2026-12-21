@@ -1,0 +1,26 @@
+# Flash Tech — lunes 21 de diciembre de 2026 — Fuentes
+
+- noticia: OpenAI apaga EIM1 por agentes autónomos (CNN Business)
+  - https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk
+- noticia: Google Antigravity abre Remote Agents gratis (Varun Mohan en X y 9to5Google)
+  - https://x.com/_mohansolo/status/2134686491343569189
+  - https://9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents/
+- noticia: Claude escribe el 100% de Claude Code (Transcripción de Lex Fridman #507 y Lex Fridman en X)
+  - https://lexfridman.com/boris-cherny-katelyn-lesse-transcript/
+  - https://x.com/lexfridman/status/2134763065577017570
+- noticia: Grok Bot suma transferencia bot-a-bot en iOS (Elon Musk y Mike P en X)
+  - https://x.com/elonmusk/status/2134817823499456965
+  - https://x.com/mikepat711/status/2134762784470536219
+  - https://x.com/elonmusk/status/2134671113447731499
+- noticia: Datasette Lite llega como Web Component (Blog de Simon Willison y Simon Willison en X)
+  - https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/
+  - https://x.com/simonw/status/2134789843771420990
+- vulnerabilidades: Falla crítica en Keycloak (CVE-2026-127227) (BleepingComputer y NVD)
+  - https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-127227
+- chismecito: Microsoft defiende C# frente a Rust (Scott Hanselman en X y Windows Latest)
+  - https://x.com/shanselman/status/2134542837966619131
+  - https://www.windowslatest.com/2026/12/21/a-ton-of-the-planet-runs-c-counters-a-microsoft-vp-but-rust-gets-the-big-rewrites-and-teams-and-outlook-are-still-web-apps-on-windows/
+- efemeride: 58 años del Apollo 8 y la Apollo Guidance Computer (Computer History Museum y NASA)
+  - https://www.computerhistory.org/tdih/december/21/
+  - https://www.nasa.gov/missions/apollo/apollo-8-mission-details/

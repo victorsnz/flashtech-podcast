@@ -1,0 +1,63 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.8,
+      "title": "Flash Tech, lunes 21 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 30.0,
+      "title": "OpenAI apaga EIM1 por agentes autónomos",
+      "toc": true,
+      "url": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk"
+    },
+    {
+      "startTime": 85.1,
+      "title": "Google Antigravity abre Remote Agents gratis",
+      "toc": true,
+      "url": "https://x.com/_mohansolo/status/2134686491343569189"
+    },
+    {
+      "startTime": 137.9,
+      "title": "Claude escribe el 100% de Claude Code",
+      "toc": true,
+      "url": "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript/"
+    },
+    {
+      "startTime": 183.2,
+      "title": "Grok Bot suma transferencia bot-a-bot iOS",
+      "toc": true,
+      "url": "https://x.com/elonmusk/status/2134817823499456965"
+    },
+    {
+      "startTime": 224.7,
+      "title": "Datasette Lite llega como Web Component",
+      "toc": true,
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+    },
+    {
+      "startTime": 263.3,
+      "title": "Falla crítica en Keycloak (CVE-2026-127227)",
+      "toc": true,
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+    },
+    {
+      "startTime": 328.7,
+      "title": "Microsoft defiende C# frente a Rust",
+      "toc": true,
+      "url": "https://x.com/shanselman/status/2134542837966619131"
+    },
+    {
+      "startTime": 392.5,
+      "title": "58 años del Apollo 8 y la AGC",
+      "toc": true,
+      "url": "https://www.computerhistory.org/tdih/december/21/"
+    },
+    {
+      "startTime": 435.8,
+      "title": "Cierre",
+      "toc": true
+    }
+  ]
+}

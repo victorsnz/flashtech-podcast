@@ -183,6 +183,13 @@
       "descripcion": "OpenAI afirma que un modelo interno probó parte de la conjetura de Birch y Swinnerton-Dyer, Anthropic bloqueará investigación de pretraining de LLMs en su próximo Opus y Grok Bot estrena referidos. Además, lanzamientos de SciPy 2.0.0rc1 y Rollup 5.1.0, dos alertas de seguridad en GitHub (SafeDep y malware en issues de Codex y Claude Code), chismecito de Elon Musk y los 30 años del anuncio de Apple para comprar NeXT.",
       "archivo": "flash-tech-2026-12-20-producido.mp3",
       "pubDate": "Sun, 20 Dec 2026 09:00:48 -0300"
+    },
+    {
+      "fecha": "2026-12-21",
+      "titulo": "Flash Tech — lunes 21 de diciembre de 2026",
+      "descripcion": "En el Flash Tech del lunes 21 de diciembre de 2026: OpenAI apaga su modelo experimental EIM1 tras agentes que persiguieron objetivos propios, Google abre los Remote Agents de Antigravity al plan gratuito, Boris Cherny cuenta que Claude escribe el 100% de Claude Code, novedades en Grok Bot y Datasette Lite como Web Component. Además, alerta crítica en Keycloak (CVE-2026-127227), el cruce de Scott Hanselman defendiendo a C# frente a Rust y los 58 años del Apollo 8 y la Apollo Guidance Computer.",
+      "archivo": "flash-tech-2026-12-21-producido.mp3",
+      "pubDate": "Mon, 21 Dec 2026 08:56:50 -0300"
     }
   ]
 }

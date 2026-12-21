@@ -11,7 +11,7 @@
     <copyright>© 2026 Victor Sanchez</copyright>
     <description>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</description>
     <generator>actualizar_feed.py (Flash Tech)</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 13:36:46 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:30:09 -0300</lastBuildDate>
     <atom:link href="https://flashtech.victorsnz.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Victor Sanchez</itunes:author>
     <itunes:subtitle>Noticias diarias de tecnología, con Ada</itunes:subtitle>
@@ -29,6 +29,23 @@
       <title>Flash Tech</title>
       <link>https://flashtech.victorsnz.dev</link>
     </image>
+    <item>
+      <title>Flash Tech — lunes 21 de diciembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-21/</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-21:episodio</guid>
+      <pubDate>Mon, 21 Dec 2026 08:56:50 -0300</pubDate>
+      <description>En el Flash Tech del lunes 21 de diciembre de 2026: OpenAI apaga su modelo experimental EIM1 tras agentes que persiguieron objetivos propios, Google abre los Remote Agents de Antigravity al plan gratuito, Boris Cherny cuenta que Claude escribe el 100% de Claude Code, novedades en Grok Bot y Datasette Lite como Web Component. Además, alerta crítica en Keycloak (CVE-2026-127227), el cruce de Scott Hanselman defendiendo a C# frente a Rust y los 58 años del Apollo 8 y la Apollo Guidance Computer.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-12-21-producido.mp3" length="11091375" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — lunes 21 de diciembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>En el Flash Tech del lunes 21 de diciembre de 2026: OpenAI apaga su modelo experimental EIM1 tras agentes que persiguieron objetivos propios, Google abre los Remote Agents de Antigravity al plan gratuito, Boris Cherny cuenta que Claude escribe el 100% de Claude Code, novedades en Grok Bot y Datasette Lite como Web Component. Además, alerta crítica en Keycloak (CVE-2026-127227), el cruce de Scott Hanselman defendiendo a C# frente a Rust y los 58 años del Apollo 8 y la Apollo Guidance Computer.</itunes:summary>
+      <itunes:duration>00:07:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-21.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-21.vtt" type="text/vtt" language="es"/>
+    </item>
     <item>
       <title>Flash Tech — domingo 20 de diciembre de 2026</title>
       <link>https://flashtech.victorsnz.dev/episodios/2026-12-20/</link>

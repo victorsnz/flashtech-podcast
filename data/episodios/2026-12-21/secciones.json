@@ -1,0 +1,148 @@
+[
+  {
+    "inicio": 6.8,
+    "tipo": "apertura",
+    "titular": "Flash Tech, lunes 21 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 30,
+    "tipo": "noticia",
+    "titular": "OpenAI apaga EIM1 por agentes autónomos",
+    "fuente": "CNN Business",
+    "urls": [
+      {
+        "label": "CNN Business — OpenAI shuts down experimental model EIM1",
+        "url": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk"
+      }
+    ]
+  },
+  {
+    "inicio": 85.1,
+    "tipo": "noticia",
+    "titular": "Google Antigravity abre Remote Agents gratis",
+    "fuente": "Varun Mohan en X y 9to5Google",
+    "urls": [
+      {
+        "label": "@_mohansolo en X — Remote Agents para usuarios gratuitos, Plus y Pro trial",
+        "url": "https://x.com/_mohansolo/status/2134686491343569189"
+      },
+      {
+        "label": "9to5Google — Google Antigravity 2.42.0: custom UI themes y free tier Remote Agents",
+        "url": "https://9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents/"
+      }
+    ],
+    "cifra": "30% menos cuota y 40% menos cancelaciones"
+  },
+  {
+    "inicio": 137.9,
+    "tipo": "noticia",
+    "titular": "Claude escribe el 100% de Claude Code",
+    "fuente": "Podcast de Lex Fridman #507",
+    "urls": [
+      {
+        "label": "Lex Fridman #507 — Transcripción con Boris Cherny y Katelyn Lesse",
+        "url": "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript/"
+      },
+      {
+        "label": "@lexfridman en X — Episodio #507 sobre Claude y Claude Code",
+        "url": "https://x.com/lexfridman/status/2134763065577017570"
+      }
+    ],
+    "cifra": "100% del código desde hace ~1 año"
+  },
+  {
+    "inicio": 183.2,
+    "tipo": "noticia",
+    "titular": "Grok Bot suma transferencia bot-a-bot iOS",
+    "fuente": "Elon Musk en X",
+    "urls": [
+      {
+        "label": "@elonmusk en X — Grok Bot-to-Bot transfer works",
+        "url": "https://x.com/elonmusk/status/2134817823499456965"
+      },
+      {
+        "label": "@mikepat711 en X — Grok Bot voice call transfers on iOS",
+        "url": "https://x.com/mikepat711/status/2134762784470536219"
+      },
+      {
+        "label": "@elonmusk en X — Qué significa 'training on your data' en Grok Bot",
+        "url": "https://x.com/elonmusk/status/2134671113447731499"
+      }
+    ]
+  },
+  {
+    "inicio": 224.7,
+    "tipo": "noticia",
+    "titular": "Datasette Lite llega como Web Component",
+    "fuente": "Blog de Simon Willison y X",
+    "urls": [
+      {
+        "label": "Simon Willison — The <datasette-lite> Web Component",
+        "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+      },
+      {
+        "label": "@simonw en X — Datasette Lite como Web Component",
+        "url": "https://x.com/simonw/status/2134789843771420990"
+      }
+    ]
+  },
+  {
+    "inicio": 263.3,
+    "tipo": "vulnerabilidades",
+    "titular": "Falla crítica en Keycloak (CVE-2026-127227)",
+    "fuente": "BleepingComputer",
+    "urls": [
+      {
+        "label": "BleepingComputer — Critical Keycloak flaw reportedly exploited to hijack accounts",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+      },
+      {
+        "label": "NVD — CVE-2026-127227",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127227"
+      }
+    ],
+    "cifra": "CVSS 9,6/10"
+  },
+  {
+    "inicio": 328.7,
+    "tipo": "chismecito",
+    "titular": "Microsoft defiende C# frente a Rust",
+    "fuente": "Scott Hanselman en X y Windows Latest",
+    "urls": [
+      {
+        "label": "@shanselman en X — 'A ton of the planet runs C#'",
+        "url": "https://x.com/shanselman/status/2134542837966619131"
+      },
+      {
+        "label": "Windows Latest — Scott Hanselman y David Fowler defienden C# y .NET",
+        "url": "https://www.windowslatest.com/2026/12/21/a-ton-of-the-planet-runs-c-counters-a-microsoft-vp-but-rust-gets-the-big-rewrites-and-teams-and-outlook-are-still-web-apps-on-windows/"
+      }
+    ]
+  },
+  {
+    "inicio": 392.5,
+    "tipo": "efemeride",
+    "titular": "58 años del Apollo 8 y la AGC",
+    "fuente": "Computer History Museum y NASA",
+    "urls": [
+      {
+        "label": "Computer History Museum — December 21, 1968: Integrated Circuits Used in Moonshot",
+        "url": "https://www.computerhistory.org/tdih/december/21/"
+      },
+      {
+        "label": "NASA — Apollo 8 Mission Details",
+        "url": "https://www.nasa.gov/missions/apollo/apollo-8-mission-details/"
+      }
+    ],
+    "cifra": "58 años"
+  },
+  {
+    "inicio": 435.8,
+    "tipo": "cierre",
+    "titular": "Cierre",
+    "fuente": "",
+    "urls": []
+  }
+]
