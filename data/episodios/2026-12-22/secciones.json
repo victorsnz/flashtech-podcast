@@ -1,0 +1,137 @@
+[
+  {
+    "inicio": 6.7,
+    "tipo": "apertura",
+    "titular": "Flash Tech, martes 22 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 31.7,
+    "tipo": "noticia",
+    "titular": "Anthropic lanza Claude Opus y Sonnet 5.6",
+    "fuente": "Anthropic, GitHub y Boris Cherny en X",
+    "urls": [
+      {
+        "label": "Anthropic — Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+        "label": "@github en X — Claude Opus 5.6 y Sonnet 5.6 en GitHub Copilot",
+        "url": "https://x.com/github/status/2135138004805030288"
+      },
+      {
+        "label": "@bcherny en X — Hasta 2x de uso en Claude Code hasta el 3 de enero",
+        "url": "https://x.com/bcherny/status/2135104183485501802"
+      }
+    ],
+    "cifra": "Hasta 2x de uso"
+  },
+  {
+    "inicio": 82.9,
+    "tipo": "noticia",
+    "titular": "OpenAI presenta Voyager y GPT-Ada",
+    "fuente": "OpenAI, TechCrunch y GitHub en X",
+    "urls": [
+      {
+        "label": "OpenAI — Introducing OpenAI Voyager",
+        "url": "https://openai.com/index/voyager/"
+      },
+      {
+        "label": "TechCrunch — OpenAI wants partners for GPT-Ada",
+        "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+      },
+      {
+        "label": "@github en X — GPT-Ada en private preview en GitHub Copilot",
+        "url": "https://x.com/github/status/2135028538453504349"
+      }
+    ]
+  },
+  {
+    "inicio": 128.2,
+    "tipo": "noticia",
+    "titular": "OpenAI lanza GPT-6.2 Cyber en Daybreak",
+    "fuente": "OpenAI",
+    "urls": [
+      {
+        "label": "OpenAI — Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+      }
+    ],
+    "cifra": "82,7% en ExploitBench Plus"
+  },
+  {
+    "inicio": 178.1,
+    "tipo": "vulnerabilidades",
+    "titular": "Inyección de comandos en Continue CLI",
+    "fuente": "VulnCheck y Continue en GitHub",
+    "urls": [
+      {
+        "label": "VulnCheck — CVE-2026-156922: Continue CLI <= 1.5.47 OS Command Injection",
+        "url": "https://www.vulncheck.com/advisories/continue-cli-through-1.5.47-os-command-injection-via-search-tool"
+      },
+      {
+        "label": "GitHub — continuedev/continue PR #13597 (fix abierto)",
+        "url": "https://github.com/continuedev/continue/pull/13597"
+      }
+    ],
+    "cifra": "CVSS 8.5 (Alta)"
+  },
+  {
+    "inicio": 247.6,
+    "tipo": "noticia",
+    "titular": "Starship Vuelo 16 atrapa Booster 23",
+    "fuente": "SpaceX y Elon Musk en X",
+    "urls": [
+      {
+        "label": "@SpaceX en X — Super Heavy Booster 23 atrapado por Mechazilla",
+        "url": "https://x.com/SpaceX/status/2135169835537469642"
+      },
+      {
+        "label": "@SpaceX en X — Despliegue completo de 24 satélites Starlink V3",
+        "url": "https://x.com/SpaceX/status/2135140756843069584"
+      },
+      {
+        "label": "@elonmusk en X — Starlink V3 con más de 10x ancho de banda",
+        "url": "https://x.com/elonmusk/status/2135133225840472487"
+      }
+    ],
+    "cifra": "24 satélites Starlink V3"
+  },
+  {
+    "inicio": 285.4,
+    "tipo": "chismecito",
+    "titular": "Polémica por restricciones de Claude 5.6",
+    "fuente": "Anthropic y Simon Willison en X",
+    "urls": [
+      {
+        "label": "Anthropic — Salvaguardas en Claude Opus 5.6 y Sonnet 5.6",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+        "label": "@simonw en X — Reseña sobre Claude 5.6 y las nuevas políticas de uso",
+        "url": "https://x.com/simonw/status/2135160944611459135"
+      }
+    ]
+  },
+  {
+    "inicio": 344.1,
+    "tipo": "efemeride",
+    "titular": "139 años del nacimiento de Ramanujan",
+    "fuente": "Enciclopedia Británica",
+    "urls": [
+      {
+        "label": "Britannica — Srinivasa Ramanujan (22 de diciembre de 1887)",
+        "url": "https://www.britannica.com/biography/Srinivasa-Ramanujan"
+      }
+    ],
+    "cifra": "139 años"
+  },
+  {
+    "inicio": 371.7,
+    "tipo": "cierre",
+    "titular": "Cierre",
+    "fuente": "",
+    "urls": []
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.7,
+      "title": "Flash Tech, martes 22 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 31.7,
+      "title": "Anthropic lanza Claude Opus y Sonnet 5.6",
+      "toc": true,
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "startTime": 82.9,
+      "title": "OpenAI presenta Voyager y GPT-Ada",
+      "toc": true,
+      "url": "https://openai.com/index/voyager/"
+    },
+    {
+      "startTime": 128.2,
+      "title": "OpenAI lanza GPT-6.2 Cyber en Daybreak",
+      "toc": true,
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+    },
+    {
+      "startTime": 178.1,
+      "title": "Inyección de comandos en Continue CLI",
+      "toc": true,
+      "url": "https://www.vulncheck.com/advisories/continue-cli-through-1.5.47-os-command-injection-via-search-tool"
+    },
+    {
+      "startTime": 247.6,
+      "title": "Starship Vuelo 16 atrapa Booster 23",
+      "toc": true,
+      "url": "https://x.com/SpaceX/status/2135169835537469642"
+    },
+    {
+      "startTime": 285.4,
+      "title": "Polémica por restricciones de Claude 5.6",
+      "toc": true,
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "startTime": 344.1,
+      "title": "139 años del nacimiento de Ramanujan",
+      "toc": true,
+      "url": "https://www.britannica.com/biography/Srinivasa-Ramanujan"
+    },
+    {
+      "startTime": 371.7,
+      "title": "Cierre",
+      "toc": true
+    }
+  ]
+}

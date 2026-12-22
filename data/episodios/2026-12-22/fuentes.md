@@ -1,0 +1,25 @@
+# Flash Tech — martes 22 de diciembre de 2026 — Fuentes
+
+- noticia: Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 (Blog de Anthropic, GitHub y Boris Cherny en X)
+  - https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+  - https://x.com/github/status/2135138004805030288
+  - https://x.com/bcherny/status/2135104183485501802
+- noticia: OpenAI presenta Voyager y GPT-Ada (Blog de OpenAI, TechCrunch y GitHub en X)
+  - https://openai.com/index/voyager/
+  - https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/
+  - https://x.com/github/status/2135028538453504349
+- noticia: OpenAI lanza GPT-6.2 Cyber en Daybreak (Blog de OpenAI)
+  - https://openai.com/index/introducing-gpt-6-2-cyber/
+- vulnerabilidades: Inyección de comandos en Continue CLI (CVE-2026-156922) (VulnCheck y Continue en GitHub)
+  - https://www.vulncheck.com/advisories/continue-cli-through-1.5.47-os-command-injection-via-search-tool
+  - https://github.com/continuedev/continue/pull/13597
+- noticia: Starship Vuelo 16 atrapa el Booster 23 y despliega 24 Starlink V3 (SpaceX y Elon Musk en X)
+  - https://x.com/SpaceX/status/2135169835537469642
+  - https://x.com/SpaceX/status/2135140756843069584
+  - https://x.com/elonmusk/status/2135133225840472487
+- chismecito: Polémica por las restricciones de Claude 5.6 (Blog de Anthropic, Simon Willison en X y su blog)
+  - https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+  - https://x.com/simonw/status/2135160944611459135
+  - https://simonwillison.net/2026/Dec/21/claude-5-6/
+- efemeride: 139 años del nacimiento de Srinivasa Ramanujan (Enciclopedia Británica)
+  - https://www.britannica.com/biography/Srinivasa-Ramanujan

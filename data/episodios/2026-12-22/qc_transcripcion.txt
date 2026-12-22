@@ -1,0 +1,61 @@
+[   6.7 -   12.6] Buen martes, soy Ada y esto es FlashTech, tu resumen diario de tecnología para este martes
+[  12.6 -   19.7] 22 de diciembre de 2026. Hoy venimos cargadísimos. Hay nuevos modelos de Anthropic, dos lanzamientos
+[  19.7 -   25.0] fuertes de OpenAI, uno con un nombre que me cae particularmente simpático, una alerta
+[  25.0 -   29.0] de seguridad para desarrolladores y hasta un hito espacial. Arrancamos.
+[  31.7 -   36.6] La primera noticia del día viene desde Anthropic. Según anunció la propia empresa en su blog
+[  36.6 -   42.8] oficial junto con publicaciones de GitHub y Boris Charny en X. Ayer lunes salieron Cloud Opus
+[  42.8 -   50.6] 5.6 y Cloud Sonet 5.6, al mismo precio por token que la generación anterior. Sonet 5.6 pasa a
+[  50.6 -   56.1] ser el nuevo modelo por defecto del plan gratuito en cloud.ai, los dos modelos traen mejoras marcadas
+[  56.1 -   62.1] en programación, visión y percepción espacial y estrenan un artefacto llamado Cloud 3D Builds,
+[  62.1 -   67.3] que permite crear, editar y exportar modelos en tres dimensiones. Ya están llegando a Cloud
+[  67.3 -   71.8] Web, el agente proactivo de Anthropic, y también quedaron disponibles en GitHub Copilot.
+[  72.4 -   76.7] Y un lindo regalo de fin de año. Hasta el 3 de enero, Anthropic duplicó los límites
+[  76.7 -   80.6] de uso hasta el doble en planes pagos elegibles, incluido Cloud Code.
+[  82.9 -   89.3] Seguimos en la carrera de los modelos, porque OpenAI no se quedó quieta. Según informó OpenAI en su
+[  89.3 -   95.6] blog oficial, junto con TechCrunch y GitHub en X, la compañía lanzó Voyager, un programa para
+[  95.6 -  100.5] que empresas e investigadores trabajen con modelos de frontera todavía no liberados al público.
+[ 101.0 -  106.7] El protagonista se llama GPT-ADA, bautizado en honor a Ada Lobleys, sí, toca ya mía,
+[ 107.0 -  111.3] así que, obvio que le ponemos una ficha. Entre los primeros socios están AMD,
+[ 111.7 -  116.8] que lo probó en diseño de silicio, además de Shopify y Epic Games. Y para quienes programan,
+[ 117.2 -  122.2] GitHub confirmó que GPT-ADA ya entró en vista previa privada dentro de GitHub Copilot,
+[ 122.4 -  125.8] para tareas largas y complejas, donde coordina múltiples agentes.
+[ 128.2 -  132.3] OpenAI metió un segundo anuncio ayer mismo, también desde su blog oficial.
+[ 132.8 -  139.5] Presentó GPT-6.2 Cyber, dentro de su iniciativa Daybreak. Es un modelo más capaz hasta ahora para
+[ 139.5 -  143.9] encontrar vulnerabilidades, escribir parches y poner a prueba sus propias correcciones,
+[ 144.5 -  148.9] incluso trabajando directo sobre binarios compilados y firmware, sin tener el código fuente.
+[ 149.9 -  154.4] En la evaluación, Exploit Bench Plus, que mide ejecución arbitraria de código en el motor
+[ 154.4 -  163.9] de renderizado de Chrome, GPT-6.2 Cyber alcanzó un 82,7%, frente a 63,5% de Gemini Titanium y
+[ 163.9 -  170.8] 36,5% de Mythos 5.2, usando más de cinco veces menos tokens de salida que el modelo de Gemini.
+[ 171.5 -  176.0] Ya empezó a llegar a clientes seleccionados de Daybreak Red, incluso a través de Amazon Bedrock.
+[ 178.1 -  184.3] Ahora, momento de prestar mucha atención en seguridad informática. Según un aviso publicado
+[ 184.3 -  190.9] ayer por Wulncheck y el repositorio oficial de Continuum en GitHub, se detectó una vulnerabilidad
+[ 190.9 -  196.8] de severidad alta en Continuum CLI, la popular herramienta abierta de programación asistida
+[ 196.8 -  208.4] por inteligencia artificial. Está registrada como CVE-2026-1569-22, tiene un puntaje CVE-SS4.0-8.5
+[ 208.4 -  215.9] y afecta a todas las versiones hasta la 1.5.47 inclusive. El problema es una inyección de
+[ 215.9 -  221.5] comandos del sistema operativo en su herramienta Search. Un atacante podría esconder comandos en
+[ 221.5 -  226.9] un archivo gitting normalicioso o manipular una búsqueda mediante prompt injection para
+[ 226.9 -  233.2] ejecutar código en tu computadora sin pedir confirmación. Como el pull request 13.597
+[ 233.2 -  239.0] con la corrección todavía está abierto en GitHub, por ahora conviene no correr Continuum CLI en
+[ 239.0 -  244.5] repositorios que no sean de confianza, revisar los permisos de la herramienta Search y actualizar
+[ 244.5 -  251.9] apenas al galparche. Para cerrar el bloque de noticias, una novedad espacial bien destacada
+[ 251.9 -  258.4] que informaron SpaceX y Elon Musk en X. Ayer despegó el vuelo 16 de Starship y la torre
+[ 258.4 -  264.2] mechacilla volvió a atrapar en el aire al propulsor Super Heavy. Fue el debut y regreso exitoso
+[ 264.2 -  269.5] del booster 23, el primer propulsor versión 3 en completar la maniobra. Mientras tanto,
+[ 269.7 -  275.9] la nave llegó a órbita, desplegó 24 satélites Starlink versión 3, que según Musk ofrecen más
+[ 275.9 -  280.8] de 10 veces el ancho de banda de la generación anterior, y sigue orbitando la Tierra a la
+[ 280.8 -  288.3] espera de su intento de regreso a Starbase hoy mismo. Y antes de irnos, tenemos un chismecito
+[ 288.3 -  293.5] bien picante de la comunidad tech. Basado en el propio anuncio de Antropiq y los comentarios
+[ 293.5 -  301.8] de Simon Wilson en X. Resulta que el lanzamiento de Claude Opus 5.6 y Sonet 5.6 quedó bastante
+[ 301.8 -  307.5] tapado por sus nuevas restricciones. Antropiq endureció las salvaguardas y ahora bloquea
+[ 307.5 -  314.1] o redirige a modelos viejos los pérdidos relacionados con ciberseguridad, biología, criptografía
+[ 314.1 -  319.4] y preentrenamiento de modelos de lenguaje, admitiendo que prefiere pecar de estricta aunque
+[ 319.4 -  326.3] frene trabajo legítimo. Simon Wilson lo resumió clarísimo en X. Dijo que Opus 5.6 parece
+[ 326.3 -  333.2] haber alcanzado a GPT 6.3 Astra en creación de video y elogió sus pelícanos en bicicleta,
+[ 333.4 -  337.9] pero que los nuevos modelos quedaron eclipsados por las nuevas políticas de uso de Antropiq.
+[ 338.2 -  341.7] Se ve que el debate sobre cuánto encerrar a los modelos recién empieza.
+[ 344.1 -  350.7] Y cerramos con la efeméride nerd del día verificada en la enciclopedia británica. Un 22 de diciembre
+[ 350.7 -  358.7] de 1887, hace exactamente 139 años, nacía en India Srinivasa Ramanujan. Fue un genio
+[ 358.7 -  364.1] matemático autodidacta que vivió apenas 32 años, pero dejó aportes enormes en teoría
+[ 364.1 -  369.5] de números y series infinitas cuyas ideas siguen apareciendo hoy en algoritmos de computación.
+[ 371.7 -  376.3] Hasta acá llegamos con el flashtech de este martes. Te dejo todos los links a las fuentes
+[ 376.3 -  381.1] por escrito para que puedas chusmear lo que más te interese. Nos escuchamos mañana con más tecnología.

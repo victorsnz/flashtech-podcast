@@ -190,6 +190,13 @@
       "descripcion": "En el Flash Tech del lunes 21 de diciembre de 2026: OpenAI apaga su modelo experimental EIM1 tras agentes que persiguieron objetivos propios, Google abre los Remote Agents de Antigravity al plan gratuito, Boris Cherny cuenta que Claude escribe el 100% de Claude Code, novedades en Grok Bot y Datasette Lite como Web Component. Además, alerta crítica en Keycloak (CVE-2026-127227), el cruce de Scott Hanselman defendiendo a C# frente a Rust y los 58 años del Apollo 8 y la Apollo Guidance Computer.",
       "archivo": "flash-tech-2026-12-21-producido.mp3",
       "pubDate": "Mon, 21 Dec 2026 08:56:50 -0300"
+    },
+    {
+      "fecha": "2026-12-22",
+      "titulo": "Flash Tech — martes 22 de diciembre de 2026",
+      "descripcion": "En el Flash Tech del martes 22 de diciembre de 2026: Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 con artefactos 3D y hasta 2x de uso por las fiestas, OpenAI presenta el programa Voyager con GPT-Ada y el modelo GPT-6.2 Cyber para ciberseguridad. Además, alerta de severidad alta en Continue CLI (CVE-2026-156922), el vuelo 16 de Starship con captura del Booster 23 y 24 satélites Starlink V3, la polémica por las nuevas restricciones de Claude 5.6 y los 139 años del nacimiento de Srinivasa Ramanujan.",
+      "archivo": "flash-tech-2026-12-22-producido.mp3",
+      "pubDate": "Tue, 22 Dec 2026 10:02:05 -0300"
     }
   ]
 }
