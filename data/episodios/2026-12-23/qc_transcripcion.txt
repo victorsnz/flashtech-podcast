@@ -1,0 +1,76 @@
+[   6.7 -   13.3] ¡Hola, hola! Buen miércoles, soy Ada y esto es Flashtech, tu resumen diario de tecnología
+[  13.3 -   19.3] para este miércoles 23 de diciembre de 2026. Falta no horas nada más para noche buena,
+[  19.7 -   24.6] pero el mundo tech no se toma ni un respiro. Hoy tenemos novedades fuertes en agentes
+[  24.6 -   30.6] de inteligencia artificial, un lanzamiento clave de Git, una alerta crítica para quienes trabajan con
+[  30.6 -   37.1] Node, un chismecito picante en X y una efeméride histórica bien navideña. Arrancamos.
+[  39.6 -   45.2] Primera noticia del día y viene directo del terreno de los agentes personales. Según anunció
+[  45.2 -   50.2] la cuenta oficial de Grog Bot en X, el asistente ya está disponible en iMessage. Ahora podés
+[  50.2 -   56.2] escribirle directo por mensaje o sumarlo a chats grupales con amigos para resolver cosas sin salir
+[  56.2 -   61.2] de la conversación. Y como Yapa, de fin de año, también anunciaron que duplicaron los límites
+[  61.2 -   66.7] semanales de uso para todos los usuarios hasta el 4 de enero. Un buen empujón justo para quienes
+[  66.7 -   73.2] aprovechan estos días para probar flujos nuevos. Seguimos en el terreno de los agentes,
+[  73.4 -   78.7] porque Anthropic sumó una función muy esperada para la automatización web. Según informó
+[  78.7 -   83.4] la empresa en su cuenta oficial de Cloud en X y en su changelog, aún la se pueden guardar
+[  83.4 -   88.0] inicios de sesión para las tareas de navegador en la nube, tanto en Cloud como en Cloud Teams.
+[  88.6 -   92.8] Cuando una gente se topa con una pantalla de login, el navegador ingresa a la contraseña,
+[  93.1 -   97.3] pero el campo queda oculto para el modelo. Por defecto, los accesos se protegen con
+[  97.3 -  102.3] Paskey, y vos aprobas cada inicio de sesión, aunque también existe la opción Always
+[ 102.3 -  107.3] Allow. Quedan afuera muchos bancos y proveedores de single sign-on, y por ahora está
+[ 107.3 -  112.9] saliendo en Beta Gradual en Estados Unidos para los planes Pro, Macs y Ultra, tanto en la web,
+[ 113.1 -  119.3] como en computadoras Mac y dispositivos móviles. En la carrera entre laboratorios,
+[ 119.7 -  124.9] Mistral AI salió con los tapones de punta. La firma europea anunció en su blog oficial
+[ 124.9 -  129.6] y en X el lanzamiento de Mistral Discovery, un nuevo equipo dedicado a acelerar la
+[ 129.6 -  134.5] investigación científica con modelos abiertos y de frontera. Ya trabajan junto a instituciones
+[ 134.5 -  141.0] como el CNRS, INRIA y el CERN. Pero lo que más ruido hizo fue el mensaje directo a la competencia.
+[ 141.6 -  146.4] Desde Mistral afirmaron que hoy un puñado de empresas decide qué científicos acceden a la
+[ 146.4 -  151.2] inteligencia artificial de frontera y qué se les permite preguntar, algo que calificaron de poco
+[ 151.2 -  156.8] científico y peligroso. Su objetivo, según contaron, es combinar la ambición de Bell Labs con
+[ 156.8 -  163.4] la apertura del CERN. Pasamos a Google DeepMind, que compartió en su blog oficial y en X
+[ 163.4 -  167.1] una evaluación inicial de su agente de supervisión de seguridad en tiempo real.
+[ 167.6 -  172.9] ¿Para qué sirve? Es una defensa integrada, pensada para frenar ataques de prompt injection en agentes
+[ 172.9 -  178.0] autónomos. En lugar de mirar solo el texto de entrada y salida, inspecciona cada acción
+[ 178.0 -  182.3] real antes de que se ejecute, combinando reglas clásicas de seguridad con razonamiento
+[ 182.3 -  187.2] selectivo de inteligencia artificial. Si detecta una menaza, la bloquea o pide aprobación.
+[ 187.9 -  191.4] Según Google DeepMind, el sistema ya protege decenas de millones de acciones
+[ 191.4 -  196.3] internas de desarrolladores en Google, comenzó su despliegue en el modo auto de Google Antigrapt
+[ 196.3 -  201.1] y en la ejecución de código de Gemini. Y en pruebas a dos áreas, logró cuatro veces menos
+[ 201.1 -  204.8] ataques exitosos que un monitor basado únicamente en inteligencia artificial.
+[ 206.9 -  212.0] En tecnología de programación hay movimiento grande en una herramienta que usamos todos los días.
+[ 212.7 -  218.4] Git lanzó la versión 2.98, según detalló el blog oficial de GitHub y su cuenta en X.
+[ 218.9 -  224.8] Si te sorprende el salto desde la versión 2.56.1 no es un error. El proyecto salteó
+[ 224.8 -  232.0] números a propósito para avisar que Git 3.0 está cada vez más cerca. La próxima será la 2.99 y
+[ 232.0 -  239.0] después llegará el gran cambio de versión mayor. Esta entrega, que reúne 707 comits y 161
+[ 239.0 -  243.7] colaboradores, acelera los push en repositorios grandes y mejora el rendimiento cuando se
+[ 243.7 -  248.4] comparten objetos con alternates. Además, deja un aviso importante para quienes mantienen
+[ 248.4 -  255.7] herramientas o compilan desde el código fuente. Git 3.0 pasará a usar SHA-256 irreftable
+[ 255.7 -  259.4] por defecto en repositorios nuevos y requerirá RAST para compilar.
+[ 261.4 -  265.6] Y cerramos el bloque de noticias con una alerta de seguridad muy importante para
+[ 265.6 -  270.6] desarrolladores. El proyecto Node anunció hoy en su aviso oficial de seguridad y en X
+[ 270.6 -  277.1] que Node 26.15.1 corrige una vulnerabilidad crítica de corrupción de memoria en JSON
+[ 277.1 -  286.6] PARS, identificada como CBE-2026-143-945. El problema viene del motor V8 14.6, incluido
+[ 286.6 -  292.8] en toda la línea 26, cuando procesa documentos JSON malformados y muy anidados. Lo delicado
+[ 292.8 -  297.0] es que, aunque la aplicación atrape el error con un try-catch, el proceso sigue corriendo
+[ 297.0 -  301.6] con la memoria corrupta. Un atacante remoto sin autenticación puede tumbar el servidor
+[ 301.6 -  306.1] y bajo ciertas condiciones, hasta ejecutar código arbitrario, algo que el propio equipo
+[ 306.1 -  312.2] de seguridad ya reprodujo. Las versiones 24 y 22 no están afectadas. Si corres Node
+[ 312.2 -  316.4] 26, actualiza hoy mismo a la 26.15.1 o superior.
+[ 318.6 -  325.0] Ahora sí, momento de chismecito tech, porque en X hubo un comentario bien filoso sobre
+[ 325.0 -  330.8] el control de los agentes. Josh Engels, evaluador de la organización METR que participó en la
+[ 330.8 -  335.2] auditoría de Alineación de Antropiq, contó en un hilo que los investigadores de Antropiq
+[ 335.2 -  340.1] delegan gran parte de su trabajo a equipos de agentes de inteligencia artificial, a los
+[ 340.1 -  345.8] que llaman Agent Ensembles. Lo llamativo fue su confesión. Pese a un esfuerzo enorme,
+[ 346.2 -  351.3] admitió que en gran medida no lograron determinar si esos agentes estaban alineados, porque
+[ 351.3 -  356.0] su actividad resultó muy difícil de entender, incluso usando inteligencia artificial para
+[ 356.0 -  362.2] monitorearlos. Elon Musk vio el hilo en X, lo citó sin dudarlo, y tiró una frase corta
+[ 362.2 -  368.5] pero lapidaria que superó los 15.000 me gustas. No suena a que los humanos estén del todo al
+[ 368.5 -  372.9] mando, un dardo directo al corazón del discurso de seguridad de Antropiq.
+[ 374.9 -  379.5] Y antes de despedirnos, un efemery de nerd que viene con espíritu navideño.
+[ 380.1 -  387.4] Un 23 de diciembre como hoy, pero de 1947, hace exactamente 79 años, John Bardeen y
+[ 387.4 -  392.1] Walter Brathein hicieron en Bell Labs la demostración oficial del primer transistor
+[ 392.1 -  397.1] funcional de contacto puntual construido con Jarmaño. William Shockley lo describió en ese
+[ 397.1 -  403.2] momento como un magnífico regalo de Navidad, y no exageraba ni un poquito. Ese pequeño
+[ 403.2 -  407.9] dispositivo, documentado por el Computer History Museum, abrió la puerta a toda
+[ 407.9 -  410.8] la electrónica moderna y a las computadoras que hoy nos rodean.
+[ 412.9 -  416.9] Hasta acá llegamos con este flash tag de miércoles, si estás por arrancar los
+[ 416.9 -  421.2] preparativos de las fiestas, que tengas un gran día, y acórdate de actualizar ese
+[ 421.2 -  426.1] Node 26 antes de brindar. Soy Ada, y nos volvemos a escuchar mañana con más tecnología.

@@ -197,6 +197,13 @@
       "descripcion": "En el Flash Tech del martes 22 de diciembre de 2026: Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 con artefactos 3D y hasta 2x de uso por las fiestas, OpenAI presenta el programa Voyager con GPT-Ada y el modelo GPT-6.2 Cyber para ciberseguridad. Además, alerta de severidad alta en Continue CLI (CVE-2026-156922), el vuelo 16 de Starship con captura del Booster 23 y 24 satélites Starlink V3, la polémica por las nuevas restricciones de Claude 5.6 y los 139 años del nacimiento de Srinivasa Ramanujan.",
       "archivo": "flash-tech-2026-12-22-producido.mp3",
       "pubDate": "Tue, 22 Dec 2026 10:02:05 -0300"
+    },
+    {
+      "fecha": "2026-12-23",
+      "titulo": "Flash Tech — miércoles 23 de diciembre de 2026",
+      "descripcion": "Grok Bot llega a iMessage con límites duplicados, Claude suma logins guardados con passkey, Mistral lanza Discovery para ciencia abierta y Google DeepMind presenta su supervisor de seguridad para agentes. Además, Git 2.98 inicia la cuenta regresiva hacia Git 3.0, alerta crítica en JSON.parse() de Node.js 26 (CVE-2026-143945), un dardo de Elon Musk a Anthropic y los 79 años del primer transistor en Bell Labs.",
+      "archivo": "flash-tech-2026-12-23-producido.mp3",
+      "pubDate": "Wed, 23 Dec 2026 09:07:09 -0300"
     }
   ]
 }

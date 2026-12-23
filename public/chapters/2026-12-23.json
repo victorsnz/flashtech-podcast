@@ -1,0 +1,63 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.7,
+      "title": "Flash Tech, miércoles 23 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 39.6,
+      "title": "Grok Bot llega a iMessage",
+      "toc": true,
+      "url": "https://x.com/bot/status/2135437161763844393"
+    },
+    {
+      "startTime": 71.4,
+      "title": "Claude guarda logins con passkey",
+      "toc": true,
+      "url": "https://x.com/claudeai/status/2135407515081064800"
+    },
+    {
+      "startTime": 117.3,
+      "title": "Mistral AI lanza Mistral Discovery",
+      "toc": true,
+      "url": "https://mistral.ai/news/mistral-discovery/"
+    },
+    {
+      "startTime": 160.0,
+      "title": "DeepMind vigila agentes en tiempo real",
+      "toc": true,
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "startTime": 206.9,
+      "title": "Git 2.98 prepara Git 3.0",
+      "toc": true,
+      "url": "https://github.blog/open-source/git/highlights-from-git-2-98/"
+    },
+    {
+      "startTime": 261.4,
+      "title": "Falla crítica en Node.js 26",
+      "toc": true,
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+    },
+    {
+      "startTime": 318.6,
+      "title": "Musk apunta a los agentes de Anthropic",
+      "toc": true,
+      "url": "https://x.com/elonmusk/status/2135562065960137127"
+    },
+    {
+      "startTime": 374.8,
+      "title": "79 años del primer transistor",
+      "toc": true,
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+    },
+    {
+      "startTime": 412.9,
+      "title": "Cierre de Flash Tech",
+      "toc": true
+    }
+  ]
+}
