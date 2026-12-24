@@ -1,0 +1,69 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.8,
+      "title": "Flash Tech, jueves 24 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 36.3,
+      "title": "Altman propone agencia federal de IA",
+      "toc": true,
+      "url": "https://x.com/sama/status/2135841878721589325"
+    },
+    {
+      "startTime": 95.4,
+      "title": "OpenAI muestra Animating Worlds con GPT-Ada",
+      "toc": true,
+      "url": "https://openai.com/index/animating-worlds/"
+    },
+    {
+      "startTime": 140.0,
+      "title": "Anthropic formaliza topología cuántica en Lean",
+      "toc": true,
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+    },
+    {
+      "startTime": 188.5,
+      "title": "Claude renueva sus widgets móviles",
+      "toc": true,
+      "url": "https://x.com/claudeai/status/2135828725987987575"
+    },
+    {
+      "startTime": 222.5,
+      "title": "Boris Cherny actualiza su guía de Claude Code",
+      "toc": true,
+      "url": "https://x.com/bcherny/status/2135821781680509089"
+    },
+    {
+      "startTime": 270.5,
+      "title": "OpenAI lanza Agents SDK 0.30.0 Python",
+      "toc": true,
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0"
+    },
+    {
+      "startTime": 309.7,
+      "title": "CISA suma cuatro fallas activas al KEV",
+      "toc": true,
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "startTime": 355.1,
+      "title": "Cruce en X por código con IA",
+      "toc": true,
+      "url": "https://x.com/valyala/status/2135641799796384028"
+    },
+    {
+      "startTime": 413.8,
+      "title": "80 años de Andrew Chi-Chih Yao",
+      "toc": true,
+      "url": "https://www.britannica.com/biography/Andrew-Chi-Chih-Yao"
+    },
+    {
+      "startTime": 444.2,
+      "title": "Cierre de Flash Tech",
+      "toc": true
+    }
+  ]
+}

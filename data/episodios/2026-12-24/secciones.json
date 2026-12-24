@@ -1,0 +1,148 @@
+[
+  {
+    "inicio": 6.8,
+    "tipo": "apertura",
+    "titular": "Flash Tech, jueves 24 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 36.3,
+    "tipo": "noticia",
+    "titular": "Altman propone agencia federal de IA",
+    "fuente": "Sam Altman en X",
+    "urls": [
+      {
+        "label": "Post oficial de Sam Altman en X",
+        "url": "https://x.com/sama/status/2135841878721589325"
+      }
+    ]
+  },
+  {
+    "inicio": 95.4,
+    "tipo": "noticia",
+    "titular": "OpenAI muestra Animating Worlds con GPT-Ada",
+    "fuente": "Blog oficial de OpenAI y X",
+    "urls": [
+      {
+        "label": "Animating Worlds — OpenAI",
+        "url": "https://openai.com/index/animating-worlds/"
+      },
+      {
+        "label": "Publicación de @OpenAI en X",
+        "url": "https://x.com/OpenAI/status/2135793003688288338"
+      }
+    ]
+  },
+  {
+    "inicio": 140,
+    "tipo": "noticia",
+    "titular": "Anthropic formaliza topología cuántica en Lean",
+    "fuente": "Blog oficial de Anthropic y X",
+    "cifra": "15.661 líneas",
+    "urls": [
+      {
+        "label": "Tools for building a golden library for all of mathematics — Anthropic",
+        "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+      },
+      {
+        "label": "Publicación de @AnthropicAI en X",
+        "url": "https://x.com/AnthropicAI/status/2135847190467641383"
+      }
+    ]
+  },
+  {
+    "inicio": 188.5,
+    "tipo": "noticia",
+    "titular": "Claude renueva sus widgets móviles",
+    "fuente": "Claude en X",
+    "urls": [
+      {
+        "label": "Anuncio de @claudeai en X",
+        "url": "https://x.com/claudeai/status/2135828725987987575"
+      }
+    ]
+  },
+  {
+    "inicio": 222.5,
+    "tipo": "noticia",
+    "titular": "Boris Cherny actualiza su guía de Claude Code",
+    "fuente": "Boris Cherny en X",
+    "cifra": "+60.000 likes",
+    "urls": [
+      {
+        "label": "Hilo oficial de @bcherny en X",
+        "url": "https://x.com/bcherny/status/2135821781680509089"
+      }
+    ]
+  },
+  {
+    "inicio": 270.5,
+    "tipo": "noticia",
+    "titular": "OpenAI lanza Agents SDK 0.30.0 Python",
+    "fuente": "GitHub oficial de OpenAI",
+    "urls": [
+      {
+        "label": "Release v0.30.0 — openai/openai-agents-python",
+        "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0"
+      }
+    ]
+  },
+  {
+    "inicio": 309.7,
+    "tipo": "vulnerabilidades",
+    "titular": "CISA suma cuatro fallas activas al KEV",
+    "fuente": "Boletín oficial de CISA",
+    "cifra": "4 CVEs",
+    "urls": [
+      {
+        "label": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+      }
+    ]
+  },
+  {
+    "inicio": 355.1,
+    "tipo": "chismecito",
+    "titular": "Cruce en X por código con IA",
+    "fuente": "Posts originales en X",
+    "urls": [
+      {
+        "label": "Post de Aliaksandr Valialkin (@valyala) en X",
+        "url": "https://x.com/valyala/status/2135641799796384028"
+      },
+      {
+        "label": "Respuesta de @valyala en X",
+        "url": "https://x.com/valyala/status/2136007404253053259"
+      },
+      {
+        "label": "Respuesta de Theo Browne (@theo) en X",
+        "url": "https://x.com/theo/status/2136044442339652049"
+      }
+    ]
+  },
+  {
+    "inicio": 413.8,
+    "tipo": "efemeride",
+    "titular": "80 años de Andrew Chi-Chih Yao",
+    "fuente": "Enciclopedia Británica y ACM",
+    "cifra": "80 años",
+    "urls": [
+      {
+        "label": "Andrew Chi-Chih Yao — Encyclopædia Britannica",
+        "url": "https://www.britannica.com/biography/Andrew-Chi-Chih-Yao"
+      },
+      {
+        "label": "Andrew C. Yao — A.M. Turing Award (ACM)",
+        "url": "https://amturing.acm.org/award_winners/yao_1611524.cfm"
+      }
+    ]
+  },
+  {
+    "inicio": 444.2,
+    "tipo": "cierre",
+    "titular": "Cierre de Flash Tech",
+    "fuente": "",
+    "urls": []
+  }
+]
