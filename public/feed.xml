@@ -11,7 +11,7 @@
     <copyright>© 2026 Victor Sanchez</copyright>
     <description>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</description>
     <generator>actualizar_feed.py (Flash Tech)</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 09:06:24 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:15:50 -0300</lastBuildDate>
     <atom:link href="https://flashtech.victorsnz.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Victor Sanchez</itunes:author>
     <itunes:subtitle>Noticias diarias de tecnología, con Ada</itunes:subtitle>
@@ -29,6 +29,23 @@
       <title>Flash Tech</title>
       <link>https://flashtech.victorsnz.dev</link>
     </image>
+    <item>
+      <title>Flash Tech — viernes 25 de diciembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-25/</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-25:episodio</guid>
+      <pubDate>Fri, 25 Dec 2026 08:57:29 -0300</pubDate>
+      <description>Flash Tech del viernes 25 de diciembre de 2026: Grok 4.8 apuesta a un modelo looped de 1,8 billones de parámetros, Mistral mejora el harness de Vibe, una alerta desde Stanford sobre Claude Opus en datos científicos, OpenAI reanuda las pruebas de EIM-1, llega Rust 1.101.0 y Things suma soporte MCP. Además, dos alertas clave de seguridad —un backdoor en anacron de Debian y una cadena zero-click en AirDrop—, un chismecito de Garry Tan sobre enjambres de agentes y los 30 años de Ruby 1.0.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-12-25-producido.mp3" length="11423652" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — viernes 25 de diciembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>Flash Tech del viernes 25 de diciembre de 2026: Grok 4.8 apuesta a un modelo looped de 1,8 billones de parámetros, Mistral mejora el harness de Vibe, una alerta desde Stanford sobre Claude Opus en datos científicos, OpenAI reanuda las pruebas de EIM-1, llega Rust 1.101.0 y Things suma soporte MCP. Además, dos alertas clave de seguridad —un backdoor en anacron de Debian y una cadena zero-click en AirDrop—, un chismecito de Garry Tan sobre enjambres de agentes y los 30 años de Ruby 1.0.</itunes:summary>
+      <itunes:duration>00:07:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-25.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-25.vtt" type="text/vtt" language="es"/>
+    </item>
     <item>
       <title>Flash Tech — jueves 24 de diciembre de 2026</title>
       <link>https://flashtech.victorsnz.dev/episodios/2026-12-24/</link>

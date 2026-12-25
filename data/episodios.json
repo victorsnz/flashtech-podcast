@@ -211,6 +211,13 @@
       "descripcion": "Sam Altman propone una agencia federal de seguridad para la IA, OpenAI muestra Animating Worlds con GPT-Ada, Anthropic formaliza la topología cuántica en Lean y Claude renueva sus widgets móviles. Además, Boris Cherny cuenta cómo evolucionó su flujo en Claude Code, sale OpenAI Agents SDK 0.30.0 para Python, CISA alerta por cuatro fallas activamente explotadas, cruce picante en X sobre programación con IA y los 80 años de Andrew Yao.",
       "archivo": "flash-tech-2026-12-24-producido.mp3",
       "pubDate": "Thu, 24 Dec 2026 08:59:55 -0300"
+    },
+    {
+      "fecha": "2026-12-25",
+      "titulo": "Flash Tech — viernes 25 de diciembre de 2026",
+      "descripcion": "Flash Tech del viernes 25 de diciembre de 2026: Grok 4.8 apuesta a un modelo looped de 1,8 billones de parámetros, Mistral mejora el harness de Vibe, una alerta desde Stanford sobre Claude Opus en datos científicos, OpenAI reanuda las pruebas de EIM-1, llega Rust 1.101.0 y Things suma soporte MCP. Además, dos alertas clave de seguridad —un backdoor en anacron de Debian y una cadena zero-click en AirDrop—, un chismecito de Garry Tan sobre enjambres de agentes y los 30 años de Ruby 1.0.",
+      "archivo": "flash-tech-2026-12-25-producido.mp3",
+      "pubDate": "Fri, 25 Dec 2026 08:57:29 -0300"
     }
   ]
 }

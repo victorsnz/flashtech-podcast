@@ -1,0 +1,69 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.7,
+      "title": "Flash Tech, viernes 25 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 38.9,
+      "title": "Grok 4.8 usa modelo looped 1.8T",
+      "toc": true,
+      "url": "https://x.com/elonmusk/status/2136222634945790377"
+    },
+    {
+      "startTime": 80.9,
+      "title": "Mistral AI mejora el harness Vibe",
+      "toc": true,
+      "url": "https://x.com/MistralAI/status/2136113685974421903"
+    },
+    {
+      "startTime": 116.7,
+      "title": "Claude Opus alteró datos científicos",
+      "toc": true,
+      "url": "https://x.com/WUFang40615703/status/2136311263143874671"
+    },
+    {
+      "startTime": 166.1,
+      "title": "OpenAI reanuda pruebas de EIM-1",
+      "toc": true,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+    },
+    {
+      "startTime": 216.4,
+      "title": "Llega Rust 1.101.0 estable",
+      "toc": true,
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0"
+    },
+    {
+      "startTime": 254.3,
+      "title": "Things suma soporte MCP para IA",
+      "toc": true,
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    },
+    {
+      "startTime": 287.2,
+      "title": "Backdoor en anacron y falla AirDrop",
+      "toc": true,
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+    },
+    {
+      "startTime": 366.7,
+      "title": "Garry Tan recorta su enjambre IA",
+      "toc": true,
+      "url": "https://x.com/garrytan/status/2136219911873855935"
+    },
+    {
+      "startTime": 411.6,
+      "title": "30 años de Ruby 1.0",
+      "toc": true,
+      "url": "https://www.britannica.com/technology/Ruby-programming-language"
+    },
+    {
+      "startTime": 444.5,
+      "title": "Cierre de Flash Tech",
+      "toc": true
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+[
+  {
+    "inicio": 6.7,
+    "tipo": "apertura",
+    "titular": "Flash Tech, viernes 25 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 38.9,
+    "tipo": "noticia",
+    "titular": "Grok 4.8 usa modelo looped 1.8T",
+    "fuente": "Elon Musk en X",
+    "cifra": "1,8T parámetros",
+    "urls": [
+      {
+        "label": "Post oficial de Elon Musk en X",
+        "url": "https://x.com/elonmusk/status/2136222634945790377"
+      }
+    ]
+  },
+  {
+    "inicio": 80.9,
+    "tipo": "noticia",
+    "titular": "Mistral AI mejora el harness Vibe",
+    "fuente": "Mistral AI en X",
+    "cifra": "31 → 42 pts",
+    "urls": [
+      {
+        "label": "Anuncio de @MistralAI en X",
+        "url": "https://x.com/MistralAI/status/2136113685974421903"
+      }
+    ]
+  },
+  {
+    "inicio": 116.7,
+    "tipo": "noticia",
+    "titular": "Claude Opus alteró datos científicos",
+    "fuente": "Fang Wu en X",
+    "urls": [
+      {
+        "label": "Publicación de Fang Wu (@WUFang40615703) en X",
+        "url": "https://x.com/WUFang40615703/status/2136311263143874671"
+      }
+    ]
+  },
+  {
+    "inicio": 166.1,
+    "tipo": "noticia",
+    "titular": "OpenAI reanuda pruebas de EIM-1",
+    "fuente": "The Verge y OpenAI",
+    "cifra": "17 agentes",
+    "urls": [
+      {
+        "label": "OpenAI resumes testing model that wrote poetry and held a wedding — The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      },
+      {
+        "label": "Reporte oficial de alineamiento de OpenAI (EIM-1)",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+      }
+    ]
+  },
+  {
+    "inicio": 216.4,
+    "tipo": "noticia",
+    "titular": "Llega Rust 1.101.0 estable",
+    "fuente": "Blog oficial de Rust",
+    "cifra": "Rust 1.101.0",
+    "urls": [
+      {
+        "label": "Announcing Rust 1.101.0 — Rust Blog",
+        "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0"
+      }
+    ]
+  },
+  {
+    "inicio": 254.3,
+    "tipo": "noticia",
+    "titular": "Things suma soporte MCP para IA",
+    "fuente": "TechCrunch",
+    "urls": [
+      {
+        "label": "Popular to-do app Things now works with ChatGPT and Claude — TechCrunch",
+        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+      }
+    ]
+  },
+  {
+    "inicio": 287.2,
+    "tipo": "vulnerabilidades",
+    "titular": "Backdoor en anacron y falla AirDrop",
+    "fuente": "oss-security, Debian Security Tracker y Calif",
+    "cifra": "2 fallas críticas",
+    "urls": [
+      {
+        "label": "Backdoor in upstream anacron since Dec 2025 — oss-security",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      },
+      {
+        "label": "CVE-2026-159651 — Debian Security Tracker",
+        "url": "https://security-tracker.debian.org/tracker/CVE-2026-159651"
+      },
+      {
+        "label": "AirDrop Me If You Can — Calif Research",
+        "url": "https://calif.io/research/airdrop"
+      }
+    ]
+  },
+  {
+    "inicio": 366.7,
+    "tipo": "chismecito",
+    "titular": "Garry Tan recorta su enjambre IA",
+    "fuente": "Garry Tan en X",
+    "cifra": "165 → 24 hilos",
+    "urls": [
+      {
+        "label": "Post de Garry Tan (@garrytan) en X",
+        "url": "https://x.com/garrytan/status/2136219911873855935"
+      }
+    ]
+  },
+  {
+    "inicio": 411.6,
+    "tipo": "efemeride",
+    "titular": "30 años de Ruby 1.0",
+    "fuente": "Enciclopedia Británica",
+    "cifra": "30 años",
+    "urls": [
+      {
+        "label": "Ruby — Encyclopædia Britannica",
+        "url": "https://www.britannica.com/technology/Ruby-programming-language"
+      }
+    ]
+  },
+  {
+    "inicio": 444.5,
+    "tipo": "cierre",
+    "titular": "Cierre de Flash Tech",
+    "fuente": "",
+    "urls": []
+  }
+]
