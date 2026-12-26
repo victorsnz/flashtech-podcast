@@ -1,0 +1,121 @@
+[
+  {
+    "inicio": 6.5,
+    "tipo": "apertura",
+    "titular": "Flash Tech, sábado 26 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 36.1,
+    "tipo": "noticia",
+    "titular": "Anthropic confirma paranoia en Opus 5.6",
+    "fuente": "Sholto Douglas en X",
+    "urls": [
+      {
+        "label": "Post oficial de Sholto Douglas (@_sholtodouglas) en X",
+        "url": "https://x.com/_sholtodouglas/status/2136543791209455758"
+      }
+    ]
+  },
+  {
+    "inicio": 93.9,
+    "tipo": "noticia",
+    "titular": "Kimi K3.2 Flash llega a Vercel",
+    "fuente": "Changelog oficial de Vercel",
+    "cifra": "85%+ más barato",
+    "urls": [
+      {
+        "label": "Kimi K3.2 Flash now available on AI Gateway — Vercel",
+        "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway"
+      }
+    ]
+  },
+  {
+    "inicio": 145.2,
+    "tipo": "noticia",
+    "titular": "OpenAI detalla ranking de ChatGPT Search",
+    "fuente": "Centro de Ayuda de OpenAI",
+    "urls": [
+      {
+        "label": "ChatGPT search recommendation, ranking, and personalization — OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
+      }
+    ]
+  },
+  {
+    "inicio": 191,
+    "tipo": "noticia",
+    "titular": "Sale Ruby 4.1.0 con ZJIT",
+    "fuente": "Blog oficial de Ruby",
+    "cifra": "Ruby 4.1.0",
+    "urls": [
+      {
+        "label": "Ruby 4.1.0 Released — ruby-lang.org",
+        "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/"
+      }
+    ]
+  },
+  {
+    "inicio": 239.8,
+    "tipo": "noticia",
+    "titular": "Freenet 1.0 lanza web sin servidores",
+    "fuente": "Blog oficial de Freenet",
+    "cifra": "180+ apps",
+    "urls": [
+      {
+        "label": "Freenet 1.0 — freenet.org",
+        "url": "https://freenet.org/about/news/freenet-1-0/"
+      }
+    ]
+  },
+  {
+    "inicio": 281.2,
+    "tipo": "vulnerabilidades",
+    "titular": "Adminer 6.3.4 corrige RCE crítica",
+    "fuente": "GitHub Security Advisories",
+    "cifra": "CVSS 9,8",
+    "urls": [
+      {
+        "label": "GHSA-ppcf-545x-q33p — vrana/adminer en GitHub Security Advisories",
+        "url": "https://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p"
+      }
+    ]
+  },
+  {
+    "inicio": 345,
+    "tipo": "chismecito",
+    "titular": "Elon Musk y Grok Bot como empleados",
+    "fuente": "Jack Raines y Elon Musk en X",
+    "urls": [
+      {
+        "label": "Post de Elon Musk (@elonmusk) en X",
+        "url": "https://x.com/elonmusk/status/2136618679265804741"
+      },
+      {
+        "label": "Post de Jack Raines (@Jack_Raines) en X",
+        "url": "https://x.com/Jack_Raines/status/2136552580637499778"
+      }
+    ]
+  },
+  {
+    "inicio": 381.6,
+    "tipo": "efemeride",
+    "titular": "235 años del nacimiento de Charles Babbage",
+    "fuente": "Encyclopaedia Britannica",
+    "cifra": "235 años",
+    "urls": [
+      {
+        "label": "Charles Babbage — Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Charles-Babbage"
+      }
+    ]
+  },
+  {
+    "inicio": 416,
+    "tipo": "cierre",
+    "titular": "Cierre y despedida",
+    "fuente": "",
+    "urls": []
+  }
+]

@@ -1,0 +1,1 @@
+Anthropic confirma la paranoia de guardrails en Claude Opus 5.6, Kimi K3.2 Flash llega a Vercel AI Gateway y OpenAI explica cómo rankea ChatGPT Search. Además, salen Ruby 4.1.0 con ZJIT listo para producción y Freenet 1.0, alerta crítica de RCE en Adminer 6.3.4, el chismecito de Elon Musk sobre Grok Bot y los 235 años del nacimiento de Charles Babbage.

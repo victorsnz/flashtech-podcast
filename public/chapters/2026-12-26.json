@@ -1,0 +1,63 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.5,
+      "title": "Flash Tech, sábado 26 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 36.1,
+      "title": "Anthropic confirma paranoia en Opus 5.6",
+      "toc": true,
+      "url": "https://x.com/_sholtodouglas/status/2136543791209455758"
+    },
+    {
+      "startTime": 93.9,
+      "title": "Kimi K3.2 Flash llega a Vercel",
+      "toc": true,
+      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway"
+    },
+    {
+      "startTime": 145.2,
+      "title": "OpenAI detalla ranking de ChatGPT Search",
+      "toc": true,
+      "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
+    },
+    {
+      "startTime": 191.0,
+      "title": "Sale Ruby 4.1.0 con ZJIT",
+      "toc": true,
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/"
+    },
+    {
+      "startTime": 239.8,
+      "title": "Freenet 1.0 lanza web sin servidores",
+      "toc": true,
+      "url": "https://freenet.org/about/news/freenet-1-0/"
+    },
+    {
+      "startTime": 281.2,
+      "title": "Adminer 6.3.4 corrige RCE crítica",
+      "toc": true,
+      "url": "https://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p"
+    },
+    {
+      "startTime": 345.0,
+      "title": "Elon Musk y Grok Bot como empleados",
+      "toc": true,
+      "url": "https://x.com/elonmusk/status/2136618679265804741"
+    },
+    {
+      "startTime": 381.6,
+      "title": "235 años del nacimiento de Charles Babbage",
+      "toc": true,
+      "url": "https://www.britannica.com/biography/Charles-Babbage"
+    },
+    {
+      "startTime": 416.0,
+      "title": "Cierre y despedida",
+      "toc": true
+    }
+  ]
+}
