@@ -1,0 +1,63 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.8,
+      "title": "Flash Tech, domingo 27 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 31.9,
+      "title": "OpenAI afirma la prueba completa de Birch y Swinnerton-Dyer",
+      "toc": true,
+      "url": "https://x.com/danintheory/status/2137083755848438014"
+    },
+    {
+      "startTime": 92.3,
+      "title": "Vercel lanza Auto Routing en AI Gateway",
+      "toc": true,
+      "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
+    },
+    {
+      "startTime": 147.5,
+      "title": "Chatbots ceden ante la insistencia en salud",
+      "toc": true,
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
+    {
+      "startTime": 207.6,
+      "title": "GitHub detecta secretos de Anthropic y Baseten",
+      "toc": true,
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+    },
+    {
+      "startTime": 251.4,
+      "title": "FTLC compila C y C++ mucho más rápido",
+      "toc": true,
+      "url": "https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/"
+    },
+    {
+      "startTime": 309.3,
+      "title": "pgx corrige falla alta de TLS",
+      "toc": true,
+      "url": "https://github.com/jackc/pgx/security/advisories/GHSA-w722-7wvf-5whx"
+    },
+    {
+      "startTime": 387.0,
+      "title": "El software que se reescribe solo",
+      "toc": true,
+      "url": "https://x.com/_philschmid/status/2137108410164548017"
+    },
+    {
+      "startTime": 431.9,
+      "title": "24 años de PHP 4.3.0",
+      "toc": true,
+      "url": "https://news-web.php.net/php.general/129449"
+    },
+    {
+      "startTime": 467.7,
+      "title": "Cierre y despedida",
+      "toc": true
+    }
+  ]
+}

@@ -225,6 +225,13 @@
       "descripcion": "Anthropic confirma la paranoia de guardrails en Claude Opus 5.6, Kimi K3.2 Flash llega a Vercel AI Gateway y OpenAI explica cómo rankea ChatGPT Search. Además, salen Ruby 4.1.0 con ZJIT listo para producción y Freenet 1.0, alerta crítica de RCE en Adminer 6.3.4, el chismecito de Elon Musk sobre Grok Bot y los 235 años del nacimiento de Charles Babbage.",
       "archivo": "flash-tech-2026-12-26-producido.mp3",
       "pubDate": "Sat, 26 Dec 2026 09:06:21 -0300"
+    },
+    {
+      "fecha": "2026-12-27",
+      "titulo": "Flash Tech — domingo 27 de diciembre de 2026",
+      "descripcion": "OpenAI afirma haber probado la conjetura completa de Birch y Swinnerton-Dyer, Vercel estrena Auto Routing en su AI Gateway y un estudio en Science muestra que los chatbots abandonan consejos médicos seguros cuando el usuario insiste. Además, GitHub suma detectores de secretos de Anthropic y Baseten, Daniel Lemire prueba el compilador FTLC, pgx corrige una falla alta de TLS, y hay chismecito sobre el software efímero y los 24 años de PHP 4.3.0.",
+      "archivo": "flash-tech-2026-12-27-producido.mp3",
+      "pubDate": "Sun, 27 Dec 2026 08:58:11 -0300"
     }
   ]
 }

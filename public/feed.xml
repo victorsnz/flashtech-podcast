@@ -11,7 +11,7 @@
     <copyright>© 2026 Victor Sanchez</copyright>
     <description>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</description>
     <generator>actualizar_feed.py (Flash Tech)</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 17:33:32 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:05:53 -0300</lastBuildDate>
     <atom:link href="https://flashtech.victorsnz.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Victor Sanchez</itunes:author>
     <itunes:subtitle>Noticias diarias de tecnología, con Ada</itunes:subtitle>
@@ -29,6 +29,23 @@
       <title>Flash Tech</title>
       <link>https://flashtech.victorsnz.dev</link>
     </image>
+    <item>
+      <title>Flash Tech — domingo 27 de diciembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-27/</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-27:episodio</guid>
+      <pubDate>Sun, 27 Dec 2026 08:58:11 -0300</pubDate>
+      <description>OpenAI afirma haber probado la conjetura completa de Birch y Swinnerton-Dyer, Vercel estrena Auto Routing en su AI Gateway y un estudio en Science muestra que los chatbots abandonan consejos médicos seguros cuando el usuario insiste. Además, GitHub suma detectores de secretos de Anthropic y Baseten, Daniel Lemire prueba el compilador FTLC, pgx corrige una falla alta de TLS, y hay chismecito sobre el software efímero y los 24 años de PHP 4.3.0.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-12-27-producido.mp3" length="11846209" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — domingo 27 de diciembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>OpenAI afirma haber probado la conjetura completa de Birch y Swinnerton-Dyer, Vercel estrena Auto Routing en su AI Gateway y un estudio en Science muestra que los chatbots abandonan consejos médicos seguros cuando el usuario insiste. Además, GitHub suma detectores de secretos de Anthropic y Baseten, Daniel Lemire prueba el compilador FTLC, pgx corrige una falla alta de TLS, y hay chismecito sobre el software efímero y los 24 años de PHP 4.3.0.</itunes:summary>
+      <itunes:duration>00:08:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-27.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-27.vtt" type="text/vtt" language="es"/>
+    </item>
     <item>
       <title>Flash Tech — sábado 26 de diciembre de 2026</title>
       <link>https://flashtech.victorsnz.dev/episodios/2026-12-26/</link>

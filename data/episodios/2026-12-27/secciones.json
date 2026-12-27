@@ -1,0 +1,144 @@
+[
+  {
+    "inicio": 6.8,
+    "tipo": "apertura",
+    "titular": "Flash Tech, domingo 27 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 31.9,
+    "tipo": "noticia",
+    "titular": "OpenAI afirma la prueba completa de Birch y Swinnerton-Dyer",
+    "fuente": "Dan Roberts y Greg Brockman en X, repositorio openai/math",
+    "urls": [
+      {
+        "label": "Post de Dan Roberts (@danintheory) en X",
+        "url": "https://x.com/danintheory/status/2137083755848438014"
+      },
+      {
+        "label": "Post de Greg Brockman (@gdb) en X",
+        "url": "https://x.com/gdb/status/2137109245749575957"
+      },
+      {
+        "label": "History — openai/math en GitHub",
+        "url": "https://github.com/openai/math/blob/main/history.md"
+      }
+    ]
+  },
+  {
+    "inicio": 92.3,
+    "tipo": "noticia",
+    "titular": "Vercel lanza Auto Routing en AI Gateway",
+    "fuente": "Changelog oficial de Vercel",
+    "urls": [
+      {
+        "label": "Auto Routing is now available on AI Gateway — Vercel",
+        "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
+      }
+    ]
+  },
+  {
+    "inicio": 147.5,
+    "tipo": "noticia",
+    "titular": "Chatbots ceden ante la insistencia en salud",
+    "fuente": "TechCrunch",
+    "cifra": "82,6% de conversaciones",
+    "urls": [
+      {
+        "label": "Study finds AI chatbots abandon safe medical advice when users push back — TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      }
+    ]
+  },
+  {
+    "inicio": 207.6,
+    "tipo": "noticia",
+    "titular": "GitHub detecta secretos de Anthropic y Baseten",
+    "fuente": "Changelog oficial de GitHub",
+    "urls": [
+      {
+        "label": "Secret scanning adds Anthropic and Baseten detectors — GitHub Changelog",
+        "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+      }
+    ]
+  },
+  {
+    "inicio": 251.4,
+    "tipo": "noticia",
+    "titular": "FTLC compila C y C++ mucho más rápido",
+    "fuente": "Blog de Daniel Lemire",
+    "cifra": "41 veces más rápido",
+    "urls": [
+      {
+        "label": "A C++ compiler that is 40 times faster than GCC — Daniel Lemire",
+        "url": "https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/"
+      },
+      {
+        "label": "FTLC — Rysana",
+        "url": "https://rysana.com/ftlc"
+      }
+    ]
+  },
+  {
+    "inicio": 309.3,
+    "tipo": "vulnerabilidades",
+    "titular": "pgx corrige falla alta de TLS",
+    "fuente": "GitHub Security Advisories",
+    "cifra": "CVSS 7,4",
+    "urls": [
+      {
+        "label": "GHSA-w722-7wvf-5whx — jackc/pgx en GitHub Security Advisories",
+        "url": "https://github.com/jackc/pgx/security/advisories/GHSA-w722-7wvf-5whx"
+      },
+      {
+        "label": "GHSA-m6r9-8553-h4xj — jackc/pgx (inyección SQL, 5.14.1)",
+        "url": "https://github.com/jackc/pgx/security/advisories/GHSA-m6r9-8553-h4xj"
+      },
+      {
+        "label": "CHANGELOG.md — jackc/pgx",
+        "url": "https://github.com/jackc/pgx/blob/master/CHANGELOG.md"
+      }
+    ]
+  },
+  {
+    "inicio": 387,
+    "tipo": "chismecito",
+    "titular": "El software que se reescribe solo",
+    "fuente": "Philipp Schmid y Pieter Levels en X",
+    "urls": [
+      {
+        "label": "Post de Philipp Schmid (@_philschmid) en X",
+        "url": "https://x.com/_philschmid/status/2137108410164548017"
+      },
+      {
+        "label": "Post de Pieter Levels (@levelsio) en X",
+        "url": "https://x.com/levelsio/status/2137130869139931146"
+      }
+    ]
+  },
+  {
+    "inicio": 431.9,
+    "tipo": "efemeride",
+    "titular": "24 años de PHP 4.3.0",
+    "fuente": "Archivo oficial de las listas de correo de PHP",
+    "cifra": "24 años",
+    "urls": [
+      {
+        "label": "PHP 4.3.0 released — php.general (27 dic 2002)",
+        "url": "https://news-web.php.net/php.general/129449"
+      },
+      {
+        "label": "PHP 4.3.0 Release Announcement — php.net",
+        "url": "https://www.php.net/releases/4_3_0.php"
+      }
+    ]
+  },
+  {
+    "inicio": 467.7,
+    "tipo": "cierre",
+    "titular": "Cierre y despedida",
+    "fuente": "",
+    "urls": []
+  }
+]
