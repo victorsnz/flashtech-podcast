@@ -11,7 +11,7 @@
     <copyright>© 2026 Victor Sanchez</copyright>
     <description>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</description>
     <generator>actualizar_feed.py (Flash Tech)</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 12:05:53 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:24:31 -0300</lastBuildDate>
     <atom:link href="https://flashtech.victorsnz.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Victor Sanchez</itunes:author>
     <itunes:subtitle>Noticias diarias de tecnología, con Ada</itunes:subtitle>
@@ -29,6 +29,23 @@
       <title>Flash Tech</title>
       <link>https://flashtech.victorsnz.dev</link>
     </image>
+    <item>
+      <title>Flash Tech — lunes 28 de diciembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-28/</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-28:episodio</guid>
+      <pubDate>Mon, 28 Dec 2026 09:07:05 -0300</pubDate>
+      <description>Google DeepMind suma salvaguardas para que Gemini no ayude a romper criptografía, Anthropic confirma y apaga una prueba oculta de verificación de dispositivos en Claude Desktop, y Google AI Studio prepara despliegues gratis desde agentes de programación. Además, Perplexity libera DeepSeek V4.1 Flash y Amazon Ergo 1.0 para suscriptores, llega Hermes Agent 1.1.2, Vim corrige una falla alta por modelines y Linus Torvalds cumple 57 años.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-12-28-producido.mp3" length="10564119" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — lunes 28 de diciembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>Google DeepMind suma salvaguardas para que Gemini no ayude a romper criptografía, Anthropic confirma y apaga una prueba oculta de verificación de dispositivos en Claude Desktop, y Google AI Studio prepara despliegues gratis desde agentes de programación. Además, Perplexity libera DeepSeek V4.1 Flash y Amazon Ergo 1.0 para suscriptores, llega Hermes Agent 1.1.2, Vim corrige una falla alta por modelines y Linus Torvalds cumple 57 años.</itunes:summary>
+      <itunes:duration>00:07:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-28.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-28.vtt" type="text/vtt" language="es"/>
+    </item>
     <item>
       <title>Flash Tech — domingo 27 de diciembre de 2026</title>
       <link>https://flashtech.victorsnz.dev/episodios/2026-12-27/</link>

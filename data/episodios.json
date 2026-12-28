@@ -232,6 +232,13 @@
       "descripcion": "OpenAI afirma haber probado la conjetura completa de Birch y Swinnerton-Dyer, Vercel estrena Auto Routing en su AI Gateway y un estudio en Science muestra que los chatbots abandonan consejos médicos seguros cuando el usuario insiste. Además, GitHub suma detectores de secretos de Anthropic y Baseten, Daniel Lemire prueba el compilador FTLC, pgx corrige una falla alta de TLS, y hay chismecito sobre el software efímero y los 24 años de PHP 4.3.0.",
       "archivo": "flash-tech-2026-12-27-producido.mp3",
       "pubDate": "Sun, 27 Dec 2026 08:58:11 -0300"
+    },
+    {
+      "fecha": "2026-12-28",
+      "titulo": "Flash Tech — lunes 28 de diciembre de 2026",
+      "descripcion": "Google DeepMind suma salvaguardas para que Gemini no ayude a romper criptografía, Anthropic confirma y apaga una prueba oculta de verificación de dispositivos en Claude Desktop, y Google AI Studio prepara despliegues gratis desde agentes de programación. Además, Perplexity libera DeepSeek V4.1 Flash y Amazon Ergo 1.0 para suscriptores, llega Hermes Agent 1.1.2, Vim corrige una falla alta por modelines y Linus Torvalds cumple 57 años.",
+      "archivo": "flash-tech-2026-12-28-producido.mp3",
+      "pubDate": "Mon, 28 Dec 2026 09:07:05 -0300"
     }
   ]
 }

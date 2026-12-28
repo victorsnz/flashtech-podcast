@@ -1,0 +1,126 @@
+[
+  {
+    "inicio": 7.1,
+    "tipo": "apertura",
+    "titular": "Flash Tech, lunes 28 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 38.7,
+    "tipo": "noticia",
+    "titular": "Gemini suma salvaguardas contra criptoanálisis",
+    "fuente": "Blog oficial de Google DeepMind",
+    "urls": [
+      {
+        "label": "Dedicated cryptanalysis safeguards for Gemini — Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      },
+      {
+        "label": "Google says it's adding guardrails to prevent Gemini from weakening cryptography — TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      }
+    ]
+  },
+  {
+    "inicio": 111.7,
+    "tipo": "noticia",
+    "titular": "Claude Desktop y la prueba Umber Finch",
+    "fuente": "Addy Osmani en X",
+    "urls": [
+      {
+        "label": "Post de Addy Osmani (@addyosmani) en X, 27/12/2026",
+        "url": "https://x.com/addyosmani/status/2137276318526148657"
+      },
+      {
+        "label": "Respuesta de Addy Osmani en X, 28/12/2026",
+        "url": "https://x.com/addyosmani/status/2137377593381032216"
+      },
+      {
+        "label": "Análisis de LiteLoaderCC sobre umber-finch",
+        "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md"
+      }
+    ]
+  },
+  {
+    "inicio": 180.6,
+    "tipo": "noticia",
+    "titular": "AI Studio permitirá desplegar desde agentes",
+    "fuente": "Logan Kilpatrick en X",
+    "urls": [
+      {
+        "label": "Post de Logan Kilpatrick (@OfficialLoganK) en X",
+        "url": "https://x.com/OfficialLoganK/status/2137237622418530322"
+      },
+      {
+        "label": "Post de Ammaar Reshi (@ammaar) en X",
+        "url": "https://x.com/ammaar/status/2137242049082495300"
+      }
+    ]
+  },
+  {
+    "inicio": 223,
+    "tipo": "noticia",
+    "titular": "Perplexity ofrece DeepSeek Flash y Ergo gratis",
+    "fuente": "Cuenta oficial de Perplexity en X",
+    "urls": [
+      {
+        "label": "Post de @perplexity_ai en X",
+        "url": "https://x.com/perplexity_ai/status/2137306673471742213"
+      }
+    ]
+  },
+  {
+    "inicio": 265.7,
+    "tipo": "noticia",
+    "titular": "Hermes Agent 1.1.2",
+    "fuente": "Notas oficiales en GitHub",
+    "urls": [
+      {
+        "label": "Release Hermes Agent v1.1.2 — NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2"
+      }
+    ]
+  },
+  {
+    "inicio": 314.7,
+    "tipo": "vulnerabilidades",
+    "titular": "Falla alta en Vim por modelines",
+    "fuente": "GitHub Security Advisories",
+    "cifra": "CVSS 4.0: 8,5",
+    "urls": [
+      {
+        "label": "GHSA-f7c2-f595-5frh — vim/vim",
+        "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+      },
+      {
+        "label": "CVE-2026-160591 — NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160591"
+      }
+    ]
+  },
+  {
+    "inicio": 388.5,
+    "tipo": "efemeride",
+    "titular": "57 años de Linus Torvalds",
+    "fuente": "Enciclopedia Británica",
+    "cifra": "57 años",
+    "urls": [
+      {
+        "label": "Linus Torvalds — Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Linus-Torvalds"
+      },
+      {
+        "label": "Today in computer history: December 28th — Computer Hope",
+        "url": "https://www.computerhope.com/cgi-bin/history.pl?12-28"
+      }
+    ]
+  },
+  {
+    "inicio": 415.6,
+    "tipo": "cierre",
+    "titular": "Cierre y despedida",
+    "fuente": "",
+    "urls": []
+  }
+]

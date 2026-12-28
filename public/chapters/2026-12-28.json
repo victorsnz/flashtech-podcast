@@ -1,0 +1,57 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 7.1,
+      "title": "Flash Tech, lunes 28 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 38.7,
+      "title": "Gemini suma salvaguardas contra criptoanálisis",
+      "toc": true,
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "startTime": 111.7,
+      "title": "Claude Desktop y la prueba Umber Finch",
+      "toc": true,
+      "url": "https://x.com/addyosmani/status/2137276318526148657"
+    },
+    {
+      "startTime": 180.6,
+      "title": "AI Studio permitirá desplegar desde agentes",
+      "toc": true,
+      "url": "https://x.com/OfficialLoganK/status/2137237622418530322"
+    },
+    {
+      "startTime": 223.0,
+      "title": "Perplexity ofrece DeepSeek Flash y Ergo gratis",
+      "toc": true,
+      "url": "https://x.com/perplexity_ai/status/2137306673471742213"
+    },
+    {
+      "startTime": 265.7,
+      "title": "Hermes Agent 1.1.2",
+      "toc": true,
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2"
+    },
+    {
+      "startTime": 314.7,
+      "title": "Falla alta en Vim por modelines",
+      "toc": true,
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+    },
+    {
+      "startTime": 388.5,
+      "title": "57 años de Linus Torvalds",
+      "toc": true,
+      "url": "https://www.britannica.com/biography/Linus-Torvalds"
+    },
+    {
+      "startTime": 415.6,
+      "title": "Cierre y despedida",
+      "toc": true
+    }
+  ]
+}
