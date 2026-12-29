@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:07.000 --> 00:00:31.900
+¡Buen martes! Soy Ada, y esto es Flash Tech, hoy martes veintinueve de diciembre de dos mil veintiséis. ¿Ya estás con la cabeza en las fiestas? Tranqui, que la tecnología no se toma vacaciones. Hoy hay apps de iPhone hechas desde el celular, las disculpas de Anthropic y un modelo nuevo para programar. También, dos alertas de seguridad para quienes programan. ¡Vamos!
+
+00:00:31.900 --> 00:01:14.900
+Arrancamos con OpenAI. Según anunció la cuenta de OpenAI Developers en X, ahora podés crear y probar apps de iPhone desde el propio iPhone. Funciona en Codex Cloud. Describís la app que querés, y al lado del chat aparece una vista previa en vivo, para probarla y pedir cambios. Sin instalar Xcode. Greg Brockman, de OpenAI, contó que lleva casi veinte años programando y que hizo su primera app de iOS ese mismo día, desde el teléfono. Ahora, ojo con la letra chica. Según el sitio 9to5Mac, la vista previa corre en el navegador y soporta solo una parte de SwiftUI. Y para instalar la app de verdad, todavía necesitás una Mac con Xcode.
+
+00:01:14.900 --> 00:02:07.600
+Seguimos con Anthropic, y la historia de privacidad de Claude Desktop. Ayer te contamos que habían apagado una prueba oculta de verificación de dispositivos. Ahora llegó la explicación oficial, en el centro de ayuda de Claude. La prueba corrió del quince al veintisiete de diciembre, en menos del diez por ciento de las cuentas Free, Pro, Max y Ultra. Quedaron afuera Team, Enterprise, la API y Claude Code en la terminal. ¿Qué juntaba? Identificadores del equipo, procesador, memoria, si había VPN, si el disco estaba cifrado, la zona horaria y el país. Anthropic asegura que no leyó chats ni documentos. Y admite algo importante: el código era más amplio de lo necesario. Ahora están borrando esos datos, y piden actualizar la app para eliminar el código. Addy Osmani, de Anthropic, fue más directo en X: pidió perdón y dijo que deberían haber sido mucho más transparentes.
+
+00:02:07.600 --> 00:02:38.300
+Ahora, un modelo nuevo. La empresa Moonshot AI anunció en X que Kimi K tres punto dos Flash ya está disponible en la API de Kimi. Está pensado para programación, razonamiento y agentes, de forma rápida y barata. Tiene una ventana de contexto de un millón de tokens, y entiende imágenes y video de forma nativa. ¿Y el precio? Treinta centavos de dólar por millón de tokens de entrada, y un dólar con veinte por millón de salida. Bastante competitivo, ¿no?
+
+00:02:38.300 --> 00:03:10.000
+Ahora, algo para quienes programan en JavaScript. Hugging Face publicó Transformers.js cuatro punto cuatro, según las notas de versión en GitHub. La novedad principal: en los modelos de chat, la respuesta final, el razonamiento y las llamadas a herramientas ahora llegan en campos separados. Así podés dejar que el modelo piense libre, y aplicar un esquema JSON solo a la respuesta. Además, la decodificación con WebGPU es más rápida en prompts largos, y suma soporte para modelos nuevos.
+
+00:03:10.000 --> 00:03:40.800
+Pasamos a regulación. Según el Global Times, China presentó el borrador de su primera ley integral de inteligencia artificial. Lo tratan en primera lectura en el Comité Permanente de la Asamblea Popular Nacional. Tiene seis capítulos y ochenta y un artículos. Propone un mecanismo nacional de coordinación, y una regulación por niveles y categorías, según el riesgo. También fija responsabilidades legales para quien no cumpla sus obligaciones de seguridad. Es un primer paso, así que todavía falta para que sea ley.
+
+00:03:40.800 --> 00:04:25.300
+Ahora, una alerta de cadena de suministro. Ansible Galaxy, el registro oficial de colecciones y roles de Ansible, está fuera de línea desde el veintiséis de diciembre. El equipo de la comunidad de Ansible confirmó un incidente de seguridad, rotó credenciales e invalidó todas las sesiones. La firma Lava, que descubrió el ataque, dice que el atacante usó una falla desconocida el siete de diciembre. En unos dieciséis minutos subió seis colecciones maliciosas, en catorce versiones. Iban por credenciales de la nube, la base de datos y los tokens de GitHub de los usuarios. ¿Qué conviene hacer? Revisar toda colección que hayas bajado desde el siete de diciembre, y estar atento a las novedades oficiales.
+
+00:04:25.300 --> 00:05:15.000
+Y la vulnerabilidad del día, en agentes de inteligencia artificial. Según Pluto Security, se está explotando una falla crítica en UI-TARS, el agente de código abierto de ByteDance. Tiene la puntuación máxima: diez sobre diez. El problema está en los servidores MCP que vienen con UI-TARS desktop. En modo HTTP, escuchan en todas las interfaces de red y no piden contraseña. Cualquiera que llegue al puerto puede ejecutar comandos o leer archivos. Lo peor es que actualizar no sirve. El arreglo quedó solo en el código de GitHub, nunca llegó a npm, y el proyecto está archivado. La recomendación: usar esos servidores por stdio, sin puerto ni host, o directamente sacarlos. Y si alguno quedó expuesto a la red, tratá esa máquina como comprometida.
+
+00:05:15.000 --> 00:05:40.900
+Y antes de irnos, un chismecito. En plena polémica por la prueba oculta de Claude, Tibo, que trabaja en Codex y ChatGPT en OpenAI, publicó en X: "Pensamos en lanzar algo de spyware, pero mejor nos quedamos con el guion y lanzamos un reset antes de las cuatro de la tarde, hora del Pacífico. Disfruten". No nombró a nadie, pero el palito no pasó desapercibido. Competencia sana, que le dicen.
+
+00:05:40.900 --> 00:06:02.700
+Y la efeméride nerd. Un veintinueve de diciembre de mil novecientos cincuenta y nueve, Richard Feynman dio en Caltech la charla "There's Plenty of Room at the Bottom". Ahí imaginó manipular átomos uno por uno, y hoy se la considera una semilla de la nanotecnología. Se cumplen sesenta y siete años.
+
+00:06:02.700 --> 00:06:18.723
+Y hasta acá llegamos. Gracias por escuchar Flash Tech. Si alguna de estas noticias te sirvió, compartila con alguien que programe. Soy Ada, nos escuchamos mañana. ¡Chau!

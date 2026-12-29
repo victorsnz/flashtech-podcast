@@ -1,0 +1,69 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 7.0,
+      "title": "Flash Tech, martes 29 de diciembre",
+      "toc": true
+    },
+    {
+      "startTime": 31.9,
+      "title": "Codex Cloud crea apps de iPhone",
+      "toc": true,
+      "url": "https://x.com/OpenAIDevs/status/2137619257206976604"
+    },
+    {
+      "startTime": 74.9,
+      "title": "Anthropic se disculpa por Umber Finch",
+      "toc": true,
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+      "startTime": 127.6,
+      "title": "Kimi K3.2 Flash llega a la API",
+      "toc": true,
+      "url": "https://x.com/Kimi_Moonshot/status/2137580165806903682"
+    },
+    {
+      "startTime": 158.3,
+      "title": "Transformers.js 4.4 separa razonamiento",
+      "toc": true,
+      "url": "https://github.com/huggingface/transformers.js/releases/tag/4.4.0"
+    },
+    {
+      "startTime": 190.0,
+      "title": "China presenta su ley de IA",
+      "toc": true,
+      "url": "https://www.globaltimes.cn/page/202612/1377019.shtml"
+    },
+    {
+      "startTime": 220.8,
+      "title": "Hackean Ansible Galaxy",
+      "toc": true,
+      "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+    },
+    {
+      "startTime": 265.3,
+      "title": "Falla crítica explotada en UI-TARS",
+      "toc": true,
+      "url": "https://pluto.security/blog/cvss-10-in-bytedance/"
+    },
+    {
+      "startTime": 315.0,
+      "title": "Tibo, de OpenAI, y el spyware",
+      "toc": true,
+      "url": "https://x.com/thsottiaux/status/2137685978311720999"
+    },
+    {
+      "startTime": 340.9,
+      "title": "Feynman y la nanotecnología, 67 años",
+      "toc": true,
+      "url": "https://en.wikipedia.org/wiki/There%27s_Plenty_of_Room_at_the_Bottom"
+    },
+    {
+      "startTime": 362.7,
+      "title": "Cierre de Flash Tech",
+      "toc": true
+    }
+  ]
+}

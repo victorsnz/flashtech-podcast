@@ -1,0 +1,152 @@
+[
+  {
+    "inicio": 7,
+    "tipo": "apertura",
+    "titular": "Flash Tech, martes 29 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 31.9,
+    "tipo": "noticia",
+    "titular": "Codex Cloud crea apps de iPhone",
+    "fuente": "OpenAI Developers en X",
+    "urls": [
+      {
+        "label": "Post de @OpenAIDevs en X, 28/12/2026",
+        "url": "https://x.com/OpenAIDevs/status/2137619257206976604"
+      },
+      {
+        "label": "Post de Greg Brockman (@gdb) en X, 28/12/2026",
+        "url": "https://x.com/gdb/status/2137635018843603293"
+      },
+      {
+        "label": "Codex Cloud lets you preview iPhone apps without a Mac — 9to5Mac",
+        "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+      }
+    ]
+  },
+  {
+    "inicio": 74.9,
+    "tipo": "noticia",
+    "titular": "Anthropic se disculpa por Umber Finch",
+    "fuente": "Centro de ayuda de Claude",
+    "urls": [
+      {
+        "label": "Removing a fraud prevention test from Claude — Claude Help Center",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      },
+      {
+        "label": "Disculpa de Addy Osmani (@addyosmani) en X, 29/12/2026",
+        "url": "https://x.com/addyosmani/status/2137782466043654191"
+      }
+    ]
+  },
+  {
+    "inicio": 127.6,
+    "tipo": "noticia",
+    "titular": "Kimi K3.2 Flash llega a la API",
+    "fuente": "Moonshot AI en X",
+    "cifra": "1M tokens de contexto",
+    "urls": [
+      {
+        "label": "Post de @Kimi_Moonshot en X, 28/12/2026",
+        "url": "https://x.com/Kimi_Moonshot/status/2137580165806903682"
+      }
+    ]
+  },
+  {
+    "inicio": 158.3,
+    "tipo": "noticia",
+    "titular": "Transformers.js 4.4 separa razonamiento",
+    "fuente": "Notas de versión en GitHub",
+    "urls": [
+      {
+        "label": "Transformers.js 4.4.0 — release en GitHub",
+        "url": "https://github.com/huggingface/transformers.js/releases/tag/4.4.0"
+      }
+    ]
+  },
+  {
+    "inicio": 190,
+    "tipo": "noticia",
+    "titular": "China presenta su ley de IA",
+    "fuente": "Global Times",
+    "cifra": "81 artículos",
+    "urls": [
+      {
+        "label": "China's draft AI Law submitted to NPC Standing Committee — Global Times",
+        "url": "https://www.globaltimes.cn/page/202612/1377019.shtml"
+      }
+    ]
+  },
+  {
+    "inicio": 220.8,
+    "tipo": "noticia",
+    "titular": "Hackean Ansible Galaxy",
+    "fuente": "Comunidad de Ansible y Lava",
+    "urls": [
+      {
+        "label": "Galaxy.ansible.com currently down — Ansible Forum",
+        "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+      },
+      {
+        "label": "Ansible Registry Breach: Full Technical Details — Lava",
+        "url": "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+      }
+    ]
+  },
+  {
+    "inicio": 265.3,
+    "tipo": "vulnerabilidades",
+    "titular": "Falla crítica explotada en UI-TARS",
+    "fuente": "Pluto Security",
+    "cifra": "10/10",
+    "urls": [
+      {
+        "label": "TARS Wars: UI-TARS CVE-2026-81735 Is Under Attack — Pluto Security",
+        "url": "https://pluto.security/blog/cvss-10-in-bytedance/"
+      },
+      {
+        "label": "CVE-2026-81735 — NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-81735"
+      }
+    ]
+  },
+  {
+    "inicio": 315,
+    "tipo": "chismecito",
+    "titular": "Tibo, de OpenAI, y el spyware",
+    "fuente": "Tibo (@thsottiaux) en X",
+    "urls": [
+      {
+        "label": "Post de Tibo (@thsottiaux) en X, 28/12/2026",
+        "url": "https://x.com/thsottiaux/status/2137685978311720999"
+      }
+    ]
+  },
+  {
+    "inicio": 340.9,
+    "tipo": "efemeride",
+    "titular": "Feynman y la nanotecnología, 67 años",
+    "fuente": "",
+    "cifra": "67 años",
+    "urls": [
+      {
+        "label": "There's Plenty of Room at the Bottom — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/There%27s_Plenty_of_Room_at_the_Bottom"
+      },
+      {
+        "label": "Science history: Richard Feynman… Dec. 29, 1959 — Live Science",
+        "url": "https://www.livescience.com/physics-mathematics/particle-physics/science-history-richard-feynman-gives-a-fun-little-lecture-and-dreams-up-an-entirely-new-field-of-physics-dec-29-1959"
+      }
+    ]
+  },
+  {
+    "inicio": 362.7,
+    "tipo": "cierre",
+    "titular": "Cierre de Flash Tech",
+    "fuente": "",
+    "urls": []
+  }
+]

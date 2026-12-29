@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flash Tech — Codex Cloud crea apps de iPhone, Anthropic se disculpa por Umber Finch, Kimi K3.2 Flash llega a la API y Transformers.js 4.4 separa razonamiento</title>
+  <meta name="description" content="OpenAI permite crear y probar apps de iPhone desde el iPhone con Codex Cloud, Anthropic pide disculpas y explica la prueba oculta de Claude Desktop, y llegan Kimi K3.2 Flash y Transformers.js 4.4. Además, China presenta su borrador de ley de IA, el hackeo de Ansible Galaxy, una…">
+  <link rel="canonical" href="https://flashtech.victorsnz.dev/episodios/2026-12-29/">
+  <link rel="alternate" type="application/rss+xml" title="Flash Tech" href="../../feed.xml">
+  <link rel="icon" type="image/jpeg" href="../../cover.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@700&family=IBM+Plex+Sans:wght@400;600&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script>
+(function () {
+  function isNavidadSeason(month, day) {
+    return (month === 12 && day >= 8) || (month === 1 && day <= 8);
+  }
+  function argentinaMonthDay(now) {
+    var forced = null;
+    try {
+      forced = new URLSearchParams(location.search).get("navidad-fecha");
+    } catch (e) {}
+    if (forced && /^\d{4}-\d{2}-\d{2}$/.test(forced)) {
+      var p = forced.split("-");
+      return { month: +p[1], day: +p[2] };
+    }
+    var parts = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "America/Argentina/Buenos_Aires",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    }).formatToParts(now || new Date());
+    var map = {};
+    for (var i = 0; i < parts.length; i++) map[parts[i].type] = parts[i].value;
+    return { month: +map.month, day: +map.day };
+  }
+  var md = argentinaMonthDay();
+  if (isNavidadSeason(md.month, md.day)) {
+    document.documentElement.classList.add("theme-navidad");
+  }
+})();
+  </script>
+</head>
+
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <img src="../../assets/logo.png" width="1094" height="1076" alt="Flash Tech">
+      <span>Noticias de tecnología, con <b>Ada</b></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="/" aria-current="page">Episodios</a>
+      <a href="/especiales/">Especiales</a>
+      <a href="/como-se-hace/">Cómo se hace</a>
+      <a class="btn-line" href="#suscribirse">Suscribirse</a>
+    </nav>
+  </div>
+</header>
+
+
+<section class="hero">
+<svg class="nav-luces nav-luces-d nav-only" viewBox="0 0 1440 150" preserveAspectRatio="xMidYMin meet" aria-hidden="true" focusable="false">
+<g fill="none" stroke="#3B5278" stroke-width="1.6" stroke-linecap="round">
+<path d="M720.0 2.0 Q380.0 84.0 0.0 20.0"/>
+<path d="M720.0 2.0 Q1060.0 84.0 1440.0 20.0"/>
+</g>
+<g transform="translate(671.2 13.0) rotate(0.0) scale(1.85)" class="b b-y"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#F6C945" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(572.4 30.4) rotate(0.0) scale(1.85)" class="b b-g"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#3E9A50" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(472.0 41.9) rotate(0.0) scale(1.85)" class="b b-r"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#D93A2B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(370.0 47.5) rotate(0.0) scale(1.85)" class="b b-o"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#EE8A1B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(266.3 47.1) rotate(0.0) scale(1.85)" class="b b-y"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#F6C945" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(161.0 40.7) rotate(0.0) scale(1.85)" class="b b-g"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#3E9A50" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(54.1 28.4) rotate(0.0) scale(1.85)" class="b b-r"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#D93A2B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(768.8 13.0) rotate(0.0) scale(1.85)" class="b b-o"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#EE8A1B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(867.6 30.4) rotate(0.0) scale(1.85)" class="b b-y"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#F6C945" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(968.0 41.9) rotate(0.0) scale(1.85)" class="b b-g"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#3E9A50" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(1070.0 47.5) rotate(0.0) scale(1.85)" class="b b-r"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#D93A2B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(1173.7 47.1) rotate(0.0) scale(1.85)" class="b b-o"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#EE8A1B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(1279.0 40.7) rotate(0.0) scale(1.85)" class="b b-y"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#F6C945" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(1385.9 28.4) rotate(0.0) scale(1.85)" class="b b-g"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#3E9A50" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+</svg>
+<svg class="nav-luces nav-luces-m nav-only" viewBox="0 0 390 120" preserveAspectRatio="xMidYMin meet" aria-hidden="true" focusable="false">
+<g fill="none" stroke="#3B5278" stroke-width="1.5" stroke-linecap="round">
+<path d="M195.0 1.0 Q100.0 96.0 0.0 16.0"/>
+<path d="M195.0 1.0 Q262.0 70.0 330.0 20.0"/>
+</g>
+<g transform="translate(171.2 22.0) rotate(0.0) scale(1.45)" class="b b-y"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#F6C945" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(123.0 47.6) rotate(0.0) scale(1.45)" class="b b-g"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#3E9A50" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(74.3 51.4) rotate(0.0) scale(1.45)" class="b b-r"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#D93A2B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(24.9 33.3) rotate(0.0) scale(1.45)" class="b b-o"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#EE8A1B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(228.6 28.1) rotate(0.0) scale(1.45)" class="b b-y"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#F6C945" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(296.1 37.6) rotate(0.0) scale(1.45)" class="b b-g"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#3E9A50" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+</svg>
+  <div class="wrap">
+    <div class="hero-intro m-only">
+      <p class="kicker">Episodio de hoy</p>
+      <p class="kicker k2">Mar 29 dic 2026 · 6:19</p>
+      <div class="nav-tag-row nav-only"><span class="nav-tag nav-only"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="currentColor"/></svg>Edición fiestas</span></div>
+    </div>
+    <div class="hero-main">
+      <p class="kicker d-only">Episodio de hoy<span class="sep">/</span>Mar 29 dic 2026<span class="sep">/</span>6:19<span class="nav-tag nav-only"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="currentColor"/></svg>Edición fiestas</span></p>
+      <h1>Codex Cloud crea apps de iPhone, Anthropic se disculpa por Umber Finch, Kimi K3.2 Flash llega a la API y Transformers.js 4.4 separa razonamiento</h1>
+      <p class="lead">OpenAI permite crear y probar apps de iPhone desde el iPhone con Codex Cloud, Anthropic pide disculpas y explica la prueba oculta de Claude Desktop, y llegan Kimi K3.2 Flash y Transformers.js 4.4. Además, China presenta su borrador de ley de IA, el hackeo de Ansible Galaxy, una…</p>
+      
+  <div class="player" role="region" aria-label="Reproductor" data-player>
+    <button type="button" class="play" data-play aria-pressed="false" aria-label="Reproducir">
+      <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z" fill="#00183E"/></svg>
+      <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z" fill="#00183E"/></svg>
+    </button>
+    <div>
+      <p class="now" data-now-chapter aria-live="polite">Capítulo 1 de 11 · <b>Flash Tech, martes 29 de diciembre</b></p>
+      <div class="track" data-track role="slider" tabindex="0" aria-label="Posición en el episodio" aria-valuemin="0" aria-valuemax="378" aria-valuenow="0" aria-valuetext="0:00">
+        <i style="left:1.85%"></i><i style="left:8.42%"></i><i style="left:19.78%"></i><i style="left:33.69%"></i><i style="left:41.80%"></i><i style="left:50.17%"></i><i style="left:58.30%"></i><i style="left:70.05%"></i><i style="left:83.17%"></i><i style="left:90.01%"></i><i style="left:95.77%"></i>
+        <div class="fill" data-fill></div>
+        <div class="knob" data-knob></div>
+      </div>
+      <div class="times"><span data-time-cur>0:00</span><span data-time-dur>6:19</span></div>
+    </div>
+    <div class="pctl">
+      <button type="button" class="chip ico" data-prev-chapter aria-label="Capítulo anterior">
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="chip ico" data-next-chapter aria-label="Capítulo siguiente">
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="chip" data-speed aria-label="Velocidad 1×">1×</button>
+      <a class="chip" href="../../audio/flash-tech-2026-12-29-producido.mp3" download aria-label="Descargar MP3">MP3 ↓</a>
+    </div>
+    <audio class="audio-fallback" controls preload="metadata" src="../../audio/flash-tech-2026-12-29-producido.mp3">
+      Tu navegador no reproduce audio HTML5.
+      <a href="../../audio/flash-tech-2026-12-29-producido.mp3">Descargar el MP3</a>
+    </audio>
+  </div>
+
+      <div class="subs" id="suscribirse"><span class="lbl">Escuchalo en</span>
+<a href="../../feed.xml">RSS</a>
+</div>
+    </div>
+    <figure class="hero-ada">
+      <picture>
+        <source srcset="../../assets/ada_hero_pose.webp" type="image/webp" data-navidad-srcset="../../assets/ada_hero_navidad.webp">
+        <img src="../../assets/ada_hero_pose.png" width="1461" height="2148" alt="Ada, la conductora de Flash Tech, apoyando el mentón en la mano y sonriendo a cámara" data-navidad-src="../../assets/ada_hero_navidad.png" data-navidad-alt="Ada, la conductora de Flash Tech, con un gorro navideño rojo, apoyando el mentón en la mano y sonriendo a cámara">
+      </picture>
+      <script>
+(function () {
+  if (!document.documentElement.classList.contains("theme-navidad")) return;
+  var pic = document.currentScript.previousElementSibling;
+  if (!pic || pic.tagName !== "PICTURE") return;
+  var source = pic.querySelector("source");
+  var img = pic.querySelector("img");
+  if (!source || !img) return;
+  var webp = source.getAttribute("data-navidad-srcset");
+  var png = img.getAttribute("data-navidad-src");
+  var alt = img.getAttribute("data-navidad-alt");
+  if (webp) source.setAttribute("srcset", webp);
+  if (png) {
+    img.setAttribute("src", png);
+    img.setAttribute("width", "1521");
+    img.setAttribute("height", "2388");
+  }
+  if (alt) img.setAttribute("alt", alt);
+})();
+</script>
+    </figure>
+  </div>
+</section>
+
+<div class="wrap body">
+  <div>
+
+  <section aria-labelledby="h-caps">
+    <h2 id="h-caps">En este episodio<svg class="nav-star nav-only" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></h2>
+    <p class="h2-sub">11 capítulos · tocá el minuto para saltar</p>
+    <ol class="caps">
+<li class="cap" data-chapter data-start="7.0" data-title="Flash Tech, martes 29 de diciembre" aria-current="true">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-29-producido.mp3#t=7" aria-label="Ir a 0:07">0:07</a>
+  <div class="cap-body">
+    <span class="tag tag-apertura">Apertura</span>
+    <span class="cap-tit">Flash Tech, martes 29 de diciembre</span>
+    <span class="cap-meta"></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="31.9" data-title="Codex Cloud crea apps de iPhone">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-29-producido.mp3#t=32" aria-label="Ir a 0:32">0:32</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">Codex Cloud crea apps de iPhone</span>
+    <span class="cap-meta"><span class="cap-src">OpenAI Developers en X</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="74.9" data-title="Anthropic se disculpa por Umber Finch">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-29-producido.mp3#t=75" aria-label="Ir a 1:15">1:15</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">Anthropic se disculpa por Umber Finch</span>
+    <span class="cap-meta"><span class="cap-src">Centro de ayuda de Claude</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="127.6" data-title="Kimi K3.2 Flash llega a la API">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-29-producido.mp3#t=128" aria-label="Ir a 2:08">2:08</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">Kimi K3.2 Flash llega a la API</span>
+    <span class="cap-meta"><span class="cap-src">Moonshot AI en X</span><span class="cap-cifra">1M tokens de contexto</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="158.3" data-title="Transformers.js 4.4 separa razonamiento">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-29-producido.mp3#t=158" aria-label="Ir a 2:38">2:38</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">Transformers.js 4.4 separa razonamiento</span>
+    <span class="cap-meta"><span class="cap-src">Notas de versión en GitHub</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="190.0" data-title="China presenta su ley de IA">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-29-producido.mp3#t=190" aria-label="Ir a 3:10">3:10</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">China presenta su ley de IA</span>
+    <span class="cap-meta"><span class="cap-src">Global Times</span><span class="cap-cifra">81 artículos</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="220.8" data-title="Hackean Ansible Galaxy">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-29-producido.mp3#t=221" aria-label="Ir a 3:41">3:41</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">Hackean Ansible Galaxy</span>
+    <span class="cap-meta"><span class="cap-src">Comunidad de Ansible y Lava</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="265.3" data-title="Falla crítica explotada en UI-TARS">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-29-producido.mp3#t=265" aria-label="Ir a 4:25">4:25</a>
+  <div class="cap-body">
+    <span class="tag tag-vulnerabilidades">Vulnerabilidades</span>
+    <span class="cap-tit">Falla crítica explotada en UI-TARS</span>
+    <span class="cap-meta"><span class="cap-src">Pluto Security</span><span class="cap-cifra">10/10</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="315.0" data-title="Tibo, de OpenAI, y el spyware">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-29-producido.mp3#t=315" aria-label="Ir a 5:15">5:15</a>
+  <div class="cap-body">
+    <span class="tag tag-chismecito">Chismecito</span>
+    <span class="cap-tit">Tibo, de OpenAI, y el spyware</span>
+    <span class="cap-meta"><span class="cap-src">Tibo (@thsottiaux) en X</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="340.9" data-title="Feynman y la nanotecnología, 67 años">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-29-producido.mp3#t=341" aria-label="Ir a 5:41">5:41</a>
+  <div class="cap-body">
+    <span class="tag tag-efemeride">Efeméride</span>
+    <span class="cap-tit">Feynman y la nanotecnología, 67 años</span>
+    <span class="cap-meta"><span class="cap-cifra">67 años</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="362.7" data-title="Cierre de Flash Tech">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-29-producido.mp3#t=363" aria-label="Ir a 6:03">6:03</a>
+  <div class="cap-body">
+    <span class="tag tag-cierre">Cierre</span>
+    <span class="cap-tit">Cierre de Flash Tech</span>
+    <span class="cap-meta"></span>
+  </div>
+</li>
+    </ol>
+  </section>
+
+
+  <section aria-labelledby="h-tr">
+    <details class="transcript" open>
+      <summary>
+        <h2 id="h-tr">Transcripción<svg class="nav-star nav-only" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></h2>
+        <p class="h2-sub">Generada desde el guion y alineada con el audio</p>
+      </summary>
+      <div class="tr-tools">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#4A556B" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input type="search" data-transcript-search aria-label="Buscar en la transcripción" placeholder="Buscar…">
+        </label>
+        <span class="count" data-transcript-count aria-live="polite"></span>
+      </div>
+      <div class="tr" data-transcript-body>
+<p><a class="tr-time" data-seek-time="7.0" href="../../audio/flash-tech-2026-12-29-producido.mp3#t=7">0:07</a>¡Buen martes! Soy Ada, y esto es Flash Tech, hoy martes veintinueve de diciembre de dos mil veintiséis. ¿Ya estás con la cabeza en las fiestas? Tranqui, que la tecnología no se toma vacaciones. Hoy hay apps de iPhone hechas desde el celular, las disculpas de Anthropic y un modelo nuevo para programar. También, dos alertas de seguridad para quienes programan. ¡Vamos!</p>
+<p><a class="tr-time" data-seek-time="31.9" href="../../audio/flash-tech-2026-12-29-producido.mp3#t=32">0:32</a>Arrancamos con OpenAI. Según anunció la cuenta de OpenAI Developers en X, ahora podés crear y probar apps de iPhone desde el propio iPhone. Funciona en Codex Cloud. Describís la app que querés, y al lado del chat aparece una vista previa en vivo, para probarla y pedir cambios. Sin instalar Xcode. Greg Brockman, de OpenAI, contó que lleva casi veinte años programando y que hizo su primera app de iOS ese mismo día, desde el teléfono. Ahora, ojo con la letra chica. Según el sitio 9to5Mac, la vista previa corre en el navegador y soporta solo una parte de SwiftUI. Y para instalar la app de verdad, todavía necesitás una Mac con Xcode.</p>
+<p><a class="tr-time" data-seek-time="74.9" href="../../audio/flash-tech-2026-12-29-producido.mp3#t=75">1:15</a>Seguimos con Anthropic, y la historia de privacidad de Claude Desktop. Ayer te contamos que habían apagado una prueba oculta de verificación de dispositivos. Ahora llegó la explicación oficial, en el centro de ayuda de Claude. La prueba corrió del quince al veintisiete de diciembre, en menos del diez por ciento de las cuentas Free, Pro, Max y Ultra. Quedaron afuera Team, Enterprise, la API y Claude Code en la terminal. ¿Qué juntaba? Identificadores del equipo, procesador, memoria, si había VPN, si el disco estaba cifrado, la zona horaria y el país. Anthropic asegura que no leyó chats ni documentos. Y admite algo importante: el código era más amplio de lo necesario. Ahora están borrando esos datos, y piden actualizar la app para eliminar el código. Addy Osmani, de Anthropic, fue más directo en X: pidió perdón y dijo que deberían haber sido mucho más transparentes.</p>
+<p><a class="tr-time" data-seek-time="127.6" href="../../audio/flash-tech-2026-12-29-producido.mp3#t=128">2:08</a>Ahora, un modelo nuevo. La empresa Moonshot AI anunció en X que Kimi K tres punto dos Flash ya está disponible en la API de Kimi. Está pensado para programación, razonamiento y agentes, de forma rápida y barata. Tiene una ventana de contexto de un millón de tokens, y entiende imágenes y video de forma nativa. ¿Y el precio? Treinta centavos de dólar por millón de tokens de entrada, y un dólar con veinte por millón de salida. Bastante competitivo, ¿no?</p>
+<p><a class="tr-time" data-seek-time="158.3" href="../../audio/flash-tech-2026-12-29-producido.mp3#t=158">2:38</a>Ahora, algo para quienes programan en JavaScript. Hugging Face publicó Transformers.js cuatro punto cuatro, según las notas de versión en GitHub. La novedad principal: en los modelos de chat, la respuesta final, el razonamiento y las llamadas a herramientas ahora llegan en campos separados. Así podés dejar que el modelo piense libre, y aplicar un esquema JSON solo a la respuesta. Además, la decodificación con WebGPU es más rápida en prompts largos, y suma soporte para modelos nuevos.</p>
+<p><a class="tr-time" data-seek-time="190.0" href="../../audio/flash-tech-2026-12-29-producido.mp3#t=190">3:10</a>Pasamos a regulación. Según el Global Times, China presentó el borrador de su primera ley integral de inteligencia artificial. Lo tratan en primera lectura en el Comité Permanente de la Asamblea Popular Nacional. Tiene seis capítulos y ochenta y un artículos. Propone un mecanismo nacional de coordinación, y una regulación por niveles y categorías, según el riesgo. También fija responsabilidades legales para quien no cumpla sus obligaciones de seguridad. Es un primer paso, así que todavía falta para que sea ley.</p>
+<p><a class="tr-time" data-seek-time="220.8" href="../../audio/flash-tech-2026-12-29-producido.mp3#t=221">3:41</a>Ahora, una alerta de cadena de suministro. Ansible Galaxy, el registro oficial de colecciones y roles de Ansible, está fuera de línea desde el veintiséis de diciembre. El equipo de la comunidad de Ansible confirmó un incidente de seguridad, rotó credenciales e invalidó todas las sesiones. La firma Lava, que descubrió el ataque, dice que el atacante usó una falla desconocida el siete de diciembre. En unos dieciséis minutos subió seis colecciones maliciosas, en catorce versiones. Iban por credenciales de la nube, la base de datos y los tokens de GitHub de los usuarios. ¿Qué conviene hacer? Revisar toda colección que hayas bajado desde el siete de diciembre, y estar atento a las novedades oficiales.</p>
+<p><a class="tr-time" data-seek-time="265.3" href="../../audio/flash-tech-2026-12-29-producido.mp3#t=265">4:25</a>Y la vulnerabilidad del día, en agentes de inteligencia artificial. Según Pluto Security, se está explotando una falla crítica en UI-TARS, el agente de código abierto de ByteDance. Tiene la puntuación máxima: diez sobre diez. El problema está en los servidores MCP que vienen con UI-TARS desktop. En modo HTTP, escuchan en todas las interfaces de red y no piden contraseña. Cualquiera que llegue al puerto puede ejecutar comandos o leer archivos. Lo peor es que actualizar no sirve. El arreglo quedó solo en el código de GitHub, nunca llegó a npm, y el proyecto está archivado. La recomendación: usar esos servidores por stdio, sin puerto ni host, o directamente sacarlos. Y si alguno quedó expuesto a la red, tratá esa máquina como comprometida.</p>
+<p><a class="tr-time" data-seek-time="315.0" href="../../audio/flash-tech-2026-12-29-producido.mp3#t=315">5:15</a>Y antes de irnos, un chismecito. En plena polémica por la prueba oculta de Claude, Tibo, que trabaja en Codex y ChatGPT en OpenAI, publicó en X: &quot;Pensamos en lanzar algo de spyware, pero mejor nos quedamos con el guion y lanzamos un reset antes de las cuatro de la tarde, hora del Pacífico. Disfruten&quot;. No nombró a nadie, pero el palito no pasó desapercibido. Competencia sana, que le dicen.</p>
+<p><a class="tr-time" data-seek-time="340.9" href="../../audio/flash-tech-2026-12-29-producido.mp3#t=341">5:41</a>Y la efeméride nerd. Un veintinueve de diciembre de mil novecientos cincuenta y nueve, Richard Feynman dio en Caltech la charla &quot;There&#x27;s Plenty of Room at the Bottom&quot;. Ahí imaginó manipular átomos uno por uno, y hoy se la considera una semilla de la nanotecnología. Se cumplen sesenta y siete años.</p>
+<p><a class="tr-time" data-seek-time="362.7" href="../../audio/flash-tech-2026-12-29-producido.mp3#t=363">6:03</a>Y hasta acá llegamos. Gracias por escuchar Flash Tech. Si alguna de estas noticias te sirvió, compartila con alguien que programe. Soy Ada, nos escuchamos mañana. ¡Chau!</p>
+        <button type="button" class="tr-more" data-transcript-more>Ver transcripción completa ▾</button>
+      </div>
+    </details>
+  </section>
+
+
+  <section aria-labelledby="h-src">
+    <h2 id="h-src">Fuentes<svg class="nav-star nav-only" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></h2>
+    <p class="h2-sub">15 enlaces verificados por Ada</p>
+    <ol class="srcs">
+<li>
+  <span class="src-pub">Post de @OpenAIDevs en X, 28/12/2026</span>
+  <a href="https://x.com/OpenAIDevs/status/2137619257206976604" rel="noopener" aria-label="Post de @OpenAIDevs en X, 28/12/2026 (se abre en una pestaña nueva)" target="_blank">Post de @OpenAIDevs en X, 28/12/2026</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Post de Greg Brockman (@gdb) en X, 28/12/2026</span>
+  <a href="https://x.com/gdb/status/2137635018843603293" rel="noopener" aria-label="Post de Greg Brockman (@gdb) en X, 28/12/2026 (se abre en una pestaña nueva)" target="_blank">Post de Greg Brockman (@gdb) en X, 28/12/2026</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Codex Cloud lets you preview iPhone apps without a Mac — 9to5Mac</span>
+  <a href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/" rel="noopener" aria-label="Codex Cloud lets you preview iPhone apps without a Mac — 9to5Mac (se abre en una pestaña nueva)" target="_blank">Codex Cloud lets you preview iPhone apps without a Mac — 9to5Mac</a>
+  <span class="src-dom">9to5mac.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Removing a fraud prevention test from Claude — Claude Help Center</span>
+  <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" rel="noopener" aria-label="Removing a fraud prevention test from Claude — Claude Help Center (se abre en una pestaña nueva)" target="_blank">Removing a fraud prevention test from Claude — Claude Help Center</a>
+  <span class="src-dom">support.claude.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Disculpa de Addy Osmani (@addyosmani) en X, 29/12/2026</span>
+  <a href="https://x.com/addyosmani/status/2137782466043654191" rel="noopener" aria-label="Disculpa de Addy Osmani (@addyosmani) en X, 29/12/2026 (se abre en una pestaña nueva)" target="_blank">Disculpa de Addy Osmani (@addyosmani) en X, 29/12/2026</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Post de @Kimi_Moonshot en X, 28/12/2026</span>
+  <a href="https://x.com/Kimi_Moonshot/status/2137580165806903682" rel="noopener" aria-label="Post de @Kimi_Moonshot en X, 28/12/2026 (se abre en una pestaña nueva)" target="_blank">Post de @Kimi_Moonshot en X, 28/12/2026</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Transformers.js 4.4.0 — release en GitHub</span>
+  <a href="https://github.com/huggingface/transformers.js/releases/tag/4.4.0" rel="noopener" aria-label="Transformers.js 4.4.0 — release en GitHub (se abre en una pestaña nueva)" target="_blank">Transformers.js 4.4.0 — release en GitHub</a>
+  <span class="src-dom">github.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">China&#x27;s draft AI Law submitted to NPC Standing Committee — Global Times</span>
+  <a href="https://www.globaltimes.cn/page/202612/1377019.shtml" rel="noopener" aria-label="China&#x27;s draft AI Law submitted to NPC Standing Committee — Global Times (se abre en una pestaña nueva)" target="_blank">China&#x27;s draft AI Law submitted to NPC Standing Committee — Global Times</a>
+  <span class="src-dom">globaltimes.cn ↗</span>
+</li>
+<li>
+  <span class="src-pub">Galaxy.ansible.com currently down — Ansible Forum</span>
+  <a href="https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041" rel="noopener" aria-label="Galaxy.ansible.com currently down — Ansible Forum (se abre en una pestaña nueva)" target="_blank">Galaxy.ansible.com currently down — Ansible Forum</a>
+  <span class="src-dom">forum.ansible.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Ansible Registry Breach: Full Technical Details — Lava</span>
+  <a href="https://lava.security/blog/ansible-galaxy-zero-day-breach" rel="noopener" aria-label="Ansible Registry Breach: Full Technical Details — Lava (se abre en una pestaña nueva)" target="_blank">Ansible Registry Breach: Full Technical Details — Lava</a>
+  <span class="src-dom">lava.security ↗</span>
+</li>
+<li>
+  <span class="src-pub">TARS Wars: UI-TARS CVE-2026-81735 Is Under Attack — Pluto Security</span>
+  <a href="https://pluto.security/blog/cvss-10-in-bytedance/" rel="noopener" aria-label="TARS Wars: UI-TARS CVE-2026-81735 Is Under Attack — Pluto Security (se abre en una pestaña nueva)" target="_blank">TARS Wars: UI-TARS CVE-2026-81735 Is Under Attack — Pluto Security</a>
+  <span class="src-dom">pluto.security ↗</span>
+</li>
+<li>
+  <span class="src-pub">CVE-2026-81735 — NVD</span>
+  <a href="https://nvd.nist.gov/vuln/detail/cve-2026-81735" rel="noopener" aria-label="CVE-2026-81735 — NVD (se abre en una pestaña nueva)" target="_blank">CVE-2026-81735 — NVD</a>
+  <span class="src-dom">nvd.nist.gov ↗</span>
+</li>
+<li>
+  <span class="src-pub">Post de Tibo (@thsottiaux) en X, 28/12/2026</span>
+  <a href="https://x.com/thsottiaux/status/2137685978311720999" rel="noopener" aria-label="Post de Tibo (@thsottiaux) en X, 28/12/2026 (se abre en una pestaña nueva)" target="_blank">Post de Tibo (@thsottiaux) en X, 28/12/2026</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">There&#x27;s Plenty of Room at the Bottom — Wikipedia</span>
+  <a href="https://en.wikipedia.org/wiki/There%27s_Plenty_of_Room_at_the_Bottom" rel="noopener" aria-label="There&#x27;s Plenty of Room at the Bottom — Wikipedia (se abre en una pestaña nueva)" target="_blank">There&#x27;s Plenty of Room at the Bottom — Wikipedia</a>
+  <span class="src-dom">en.wikipedia.org ↗</span>
+</li>
+<li>
+  <span class="src-pub">Science history: Richard Feynman… Dec. 29, 1959 — Live Science</span>
+  <a href="https://www.livescience.com/physics-mathematics/particle-physics/science-history-richard-feynman-gives-a-fun-little-lecture-and-dreams-up-an-entirely-new-field-of-physics-dec-29-1959" rel="noopener" aria-label="Science history: Richard Feynman… Dec. 29, 1959 — Live Science (se abre en una pestaña nueva)" target="_blank">Science history: Richard Feynman… Dec. 29, 1959 — Live Science</a>
+  <span class="src-dom">livescience.com ↗</span>
+</li>
+    </ol>
+  </section>
+
+  </div>
+
+<aside>
+  <section aria-labelledby="h-arch">
+    <h3 id="h-arch">Episodios anteriores</h3>
+    <ul class="arch">
+<li><a href="../../episodios/2026-12-28/">
+  <span class="ar-date">lun 28 dic</span>
+  <span class="ar-tit">Gemini suma salvaguardas contra criptoanálisis, Claude Desktop y la prueba Umber Finch, AI Studio permitirá desplegar desde agentes y Perplexity ofrece DeepSeek Flash y Ergo gratis</span>
+  <span class="ar-dur">7:12</span>
+</a></li>
+<li><a href="../../episodios/2026-12-27/">
+  <span class="ar-date">dom 27 dic</span>
+  <span class="ar-tit">OpenAI afirma la prueba completa de Birch y Swinnerton-Dyer, Vercel lanza Auto Routing en AI Gateway, Chatbots ceden ante la insistencia en salud y GitHub detecta secretos de Anthropic y Baseten</span>
+  <span class="ar-dur">8:06</span>
+</a></li>
+<li><a href="../../episodios/2026-12-26/">
+  <span class="ar-date">sáb 26 dic</span>
+  <span class="ar-tit">Anthropic confirma paranoia en Opus 5.6, Kimi K3.2 Flash llega a Vercel, OpenAI detalla ranking de ChatGPT Search y Sale Ruby 4.1.0 con ZJIT</span>
+  <span class="ar-dur">7:14</span>
+</a></li>
+<li><a href="../../episodios/2026-12-25/">
+  <span class="ar-date">vie 25 dic</span>
+  <span class="ar-tit">Grok 4.8 usa modelo looped 1.8T, Mistral AI mejora el harness Vibe, Claude Opus alteró datos científicos y OpenAI reanuda pruebas de EIM-1</span>
+  <span class="ar-dur">7:48</span>
+</a></li>
+<li><a href="../../episodios/2026-12-24/">
+  <span class="ar-date">jue 24 dic</span>
+  <span class="ar-tit">Altman propone agencia federal de IA, OpenAI muestra Animating Worlds con GPT-Ada, Anthropic formaliza topología cuántica en Lean y Claude renueva sus widgets móviles</span>
+  <span class="ar-dur">7:46</span>
+</a></li>
+<li><a href="../../episodios/2026-12-23/">
+  <span class="ar-date">mié 23 dic</span>
+  <span class="ar-tit">Grok Bot llega a iMessage, Claude guarda logins con passkey, Mistral AI lanza Mistral Discovery y DeepMind vigila agentes en tiempo real</span>
+  <span class="ar-dur">7:14</span>
+</a></li>
+</ul>
+<a class="more" href="../../episodios/">Todos los episodios →</a>
+
+  </section>
+  <section class="about" aria-labelledby="h-about">
+    <h3 id="h-about">Sobre Flash Tech</h3>
+    <p>Noticias de programación, IA y robótica de las últimas 24 horas, en unos 6 minutos y en español rioplatense.</p>
+    <p><strong>Hecho casi todo con Grok Bot:</strong> Ada investiga, escribe y produce; Andy hace el arte, Walt el video, Linus la ingeniería y Victor Sanchez revisa y aprueba cada episodio. <a href="/como-se-hace/">Cómo se hace →</a></p>
+  </section>
+  <section aria-labelledby="h-rss">
+    <h3 id="h-rss">Suscribite por RSS</h3>
+    <div class="rss">
+      <code>https://flashtech.victorsnz.dev/feed.xml</code>
+      <button type="button" data-copy="https://flashtech.victorsnz.dev/feed.xml" aria-label="Copiar dirección del feed RSS">Copiar</button>
+    </div>
+    <p class="rss-status" data-copy-status aria-live="polite"></p>
+  </section>
+</aside>
+
+</div>
+
+<div class="mini-bar" data-mini-bar aria-hidden="true">
+  <button type="button" class="play" data-play aria-pressed="false" aria-label="Reproducir">
+    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z" fill="#00183E"/></svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z" fill="#00183E"/></svg>
+  </button>
+  <div>
+    <p class="now" data-now-chapter aria-live="polite"></p>
+    <div class="track" data-track aria-hidden="true"><div class="fill" data-fill></div><div class="knob" data-knob></div></div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Flash Tech · noticias de tecnología, con Ada</span>
+    <span class="nav-greet nav-only">Felices fiestas desde Flash Tech</span>
+    <span><a href="../../feed.xml">Feed RSS</a> · <a href="/como-se-hace/">Cómo se hace</a></span>
+  </div>
+</footer>
+<script src="../../assets/site.js" defer></script>
+
+</body>
+</html>
