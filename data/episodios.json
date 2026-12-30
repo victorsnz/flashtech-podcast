@@ -246,6 +246,13 @@
       "descripcion": "OpenAI permite crear y probar apps de iPhone desde el iPhone con Codex Cloud, Anthropic pide disculpas y explica la prueba oculta de Claude Desktop, y llegan Kimi K3.2 Flash y Transformers.js 4.4. Además, China presenta su borrador de ley de IA, el hackeo de Ansible Galaxy, una falla crítica explotada en UI-TARS de ByteDance y los 67 años de la charla de Feynman que anticipó la nanotecnología.",
       "archivo": "flash-tech-2026-12-29-producido.mp3",
       "pubDate": "Tue, 29 Dec 2026 09:05:12 -0300"
+    },
+    {
+      "fecha": "2026-12-30",
+      "titulo": "Flash Tech — miércoles 30 de diciembre de 2026",
+      "descripcion": "Antigravity permite duplicar conversaciones remotas, OpenBMB libera MiniCPM-o 5.5, Alibaba lanza Qwen-Image 3.5 y Google confirma el robo de código de dos modelos Gemini. Además, llegan NestJS 12.8 y Laravel 13.50, y se detalla ConfusedTCP, una vulnerabilidad del kernel de Linux.",
+      "archivo": "flash-tech-2026-12-30-producido.mp3",
+      "pubDate": "Wed, 30 Dec 2026 09:28:18 -0300"
     }
   ]
 }

@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flash Tech — Antigravity duplica conversaciones remotas, MiniCPM-o 5.5 ya es código abierto, Alibaba lanza Qwen-Image 3.5 y Roban código de Gemini en Google</title>
+  <meta name="description" content="Antigravity permite duplicar conversaciones remotas, OpenBMB libera MiniCPM-o 5.5, Alibaba lanza Qwen-Image 3.5 y Google confirma el robo de código de dos modelos Gemini. Además, llegan NestJS 12.8 y Laravel 13.50, y se detalla ConfusedTCP, una vulnerabilidad del kernel de Linux.">
+  <link rel="canonical" href="https://flashtech.victorsnz.dev/episodios/2026-12-30/">
+  <link rel="alternate" type="application/rss+xml" title="Flash Tech" href="../../feed.xml">
+  <link rel="icon" type="image/jpeg" href="../../cover.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@700&family=IBM+Plex+Sans:wght@400;600&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script>
+(function () {
+  function isNavidadSeason(month, day) {
+    return (month === 12 && day >= 8) || (month === 1 && day <= 8);
+  }
+  function argentinaMonthDay(now) {
+    var forced = null;
+    try {
+      forced = new URLSearchParams(location.search).get("navidad-fecha");
+    } catch (e) {}
+    if (forced && /^\d{4}-\d{2}-\d{2}$/.test(forced)) {
+      var p = forced.split("-");
+      return { month: +p[1], day: +p[2] };
+    }
+    var parts = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "America/Argentina/Buenos_Aires",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    }).formatToParts(now || new Date());
+    var map = {};
+    for (var i = 0; i < parts.length; i++) map[parts[i].type] = parts[i].value;
+    return { month: +map.month, day: +map.day };
+  }
+  var md = argentinaMonthDay();
+  if (isNavidadSeason(md.month, md.day)) {
+    document.documentElement.classList.add("theme-navidad");
+  }
+})();
+  </script>
+</head>
+
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <img src="../../assets/logo.png" width="1094" height="1076" alt="Flash Tech">
+      <span>Noticias de tecnología, con <b>Ada</b></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="/" aria-current="page">Episodios</a>
+      <a href="/especiales/">Especiales</a>
+      <a href="/como-se-hace/">Cómo se hace</a>
+      <a class="btn-line" href="#suscribirse">Suscribirse</a>
+    </nav>
+  </div>
+</header>
+
+
+<section class="hero">
+<svg class="nav-luces nav-luces-d nav-only" viewBox="0 0 1440 150" preserveAspectRatio="xMidYMin meet" aria-hidden="true" focusable="false">
+<g fill="none" stroke="#3B5278" stroke-width="1.6" stroke-linecap="round">
+<path d="M720.0 2.0 Q380.0 84.0 0.0 20.0"/>
+<path d="M720.0 2.0 Q1060.0 84.0 1440.0 20.0"/>
+</g>
+<g transform="translate(671.2 13.0) rotate(0.0) scale(1.85)" class="b b-y"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#F6C945" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(572.4 30.4) rotate(0.0) scale(1.85)" class="b b-g"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#3E9A50" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(472.0 41.9) rotate(0.0) scale(1.85)" class="b b-r"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#D93A2B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(370.0 47.5) rotate(0.0) scale(1.85)" class="b b-o"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#EE8A1B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(266.3 47.1) rotate(0.0) scale(1.85)" class="b b-y"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#F6C945" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(161.0 40.7) rotate(0.0) scale(1.85)" class="b b-g"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#3E9A50" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(54.1 28.4) rotate(0.0) scale(1.85)" class="b b-r"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#D93A2B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(768.8 13.0) rotate(0.0) scale(1.85)" class="b b-o"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#EE8A1B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(867.6 30.4) rotate(0.0) scale(1.85)" class="b b-y"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#F6C945" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(968.0 41.9) rotate(0.0) scale(1.85)" class="b b-g"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#3E9A50" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(1070.0 47.5) rotate(0.0) scale(1.85)" class="b b-r"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#D93A2B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(1173.7 47.1) rotate(0.0) scale(1.85)" class="b b-o"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#EE8A1B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(1279.0 40.7) rotate(0.0) scale(1.85)" class="b b-y"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#F6C945" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(1385.9 28.4) rotate(0.0) scale(1.85)" class="b b-g"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#3E9A50" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+</svg>
+<svg class="nav-luces nav-luces-m nav-only" viewBox="0 0 390 120" preserveAspectRatio="xMidYMin meet" aria-hidden="true" focusable="false">
+<g fill="none" stroke="#3B5278" stroke-width="1.5" stroke-linecap="round">
+<path d="M195.0 1.0 Q100.0 96.0 0.0 16.0"/>
+<path d="M195.0 1.0 Q262.0 70.0 330.0 20.0"/>
+</g>
+<g transform="translate(171.2 22.0) rotate(0.0) scale(1.45)" class="b b-y"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#F6C945" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(123.0 47.6) rotate(0.0) scale(1.45)" class="b b-g"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#3E9A50" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(74.3 51.4) rotate(0.0) scale(1.45)" class="b b-r"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#D93A2B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(24.9 33.3) rotate(0.0) scale(1.45)" class="b b-o"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#EE8A1B" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(228.6 28.1) rotate(0.0) scale(1.45)" class="b b-y"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#F6C945" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+<g transform="translate(296.1 37.6) rotate(0.0) scale(1.45)" class="b b-g"><path d="M-2.6 5.2 C-5.2 8.2 -5.6 13.2 -3.4 17 C-2.2 19.2 -1.1 20.8 0 22.6 C1.1 20.8 2.2 19.2 3.4 17 C5.6 13.2 5.2 8.2 2.6 5.2 Z" fill="#3E9A50" stroke="#10141C" stroke-width=".9" stroke-linejoin="round"/><path d="M-2.9 4.2 L2.9 4.2 L2.6 6 L-2.6 6 Z" fill="#14161B"/><rect x="-2.3" y="0" width="4.6" height="4.6" rx="1" fill="#14161B"/><path d="M-2.6 8.4 C-3.1 10.4 -3 12.6 -2.3 14.2" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.1" stroke-linecap="round"/></g>
+</svg>
+  <div class="wrap">
+    <div class="hero-intro m-only">
+      <p class="kicker">Episodio de hoy</p>
+      <p class="kicker k2">Mié 30 dic 2026 · 6:41</p>
+      <div class="nav-tag-row nav-only"><span class="nav-tag nav-only"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="currentColor"/></svg>Edición fiestas</span></div>
+    </div>
+    <div class="hero-main">
+      <p class="kicker d-only">Episodio de hoy<span class="sep">/</span>Mié 30 dic 2026<span class="sep">/</span>6:41<span class="nav-tag nav-only"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="currentColor"/></svg>Edición fiestas</span></p>
+      <h1>Antigravity duplica conversaciones remotas, MiniCPM-o 5.5 ya es código abierto, Alibaba lanza Qwen-Image 3.5 y Roban código de Gemini en Google</h1>
+      <p class="lead">Antigravity permite duplicar conversaciones remotas, OpenBMB libera MiniCPM-o 5.5, Alibaba lanza Qwen-Image 3.5 y Google confirma el robo de código de dos modelos Gemini. Además, llegan NestJS 12.8 y Laravel 13.50, y se detalla ConfusedTCP, una vulnerabilidad del kernel de Linux.</p>
+      
+  <div class="player" role="region" aria-label="Reproductor" data-player>
+    <button type="button" class="play" data-play aria-pressed="false" aria-label="Reproducir">
+      <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z" fill="#00183E"/></svg>
+      <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z" fill="#00183E"/></svg>
+    </button>
+    <div>
+      <p class="now" data-now-chapter aria-live="polite">Capítulo 1 de 11 · <b>Flash Tech, miércoles 30 de diciembre</b></p>
+      <div class="track" data-track role="slider" tabindex="0" aria-label="Posición en el episodio" aria-valuemin="0" aria-valuemax="400" aria-valuenow="0" aria-valuetext="0:00">
+        <i style="left:1.67%"></i><i style="left:7.26%"></i><i style="left:17.50%"></i><i style="left:27.48%"></i><i style="left:37.35%"></i><i style="left:47.43%"></i><i style="left:57.34%"></i><i style="left:67.60%"></i><i style="left:82.75%"></i><i style="left:91.44%"></i><i style="left:95.73%"></i>
+        <div class="fill" data-fill></div>
+        <div class="knob" data-knob></div>
+      </div>
+      <div class="times"><span data-time-cur>0:00</span><span data-time-dur>6:41</span></div>
+    </div>
+    <div class="pctl">
+      <button type="button" class="chip ico" data-prev-chapter aria-label="Capítulo anterior">
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="chip ico" data-next-chapter aria-label="Capítulo siguiente">
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="chip" data-speed aria-label="Velocidad 1×">1×</button>
+      <a class="chip" href="../../audio/flash-tech-2026-12-30-producido.mp3" download aria-label="Descargar MP3">MP3 ↓</a>
+    </div>
+    <audio class="audio-fallback" controls preload="metadata" src="../../audio/flash-tech-2026-12-30-producido.mp3">
+      Tu navegador no reproduce audio HTML5.
+      <a href="../../audio/flash-tech-2026-12-30-producido.mp3">Descargar el MP3</a>
+    </audio>
+  </div>
+
+      <div class="subs" id="suscribirse"><span class="lbl">Escuchalo en</span>
+<a href="../../feed.xml">RSS</a>
+</div>
+    </div>
+    <figure class="hero-ada">
+      <picture>
+        <source srcset="../../assets/ada_hero_pose.webp" type="image/webp" data-navidad-srcset="../../assets/ada_hero_navidad.webp">
+        <img src="../../assets/ada_hero_pose.png" width="1461" height="2148" alt="Ada, la conductora de Flash Tech, apoyando el mentón en la mano y sonriendo a cámara" data-navidad-src="../../assets/ada_hero_navidad.png" data-navidad-alt="Ada, la conductora de Flash Tech, con un gorro navideño rojo, apoyando el mentón en la mano y sonriendo a cámara">
+      </picture>
+      <script>
+(function () {
+  if (!document.documentElement.classList.contains("theme-navidad")) return;
+  var pic = document.currentScript.previousElementSibling;
+  if (!pic || pic.tagName !== "PICTURE") return;
+  var source = pic.querySelector("source");
+  var img = pic.querySelector("img");
+  if (!source || !img) return;
+  var webp = source.getAttribute("data-navidad-srcset");
+  var png = img.getAttribute("data-navidad-src");
+  var alt = img.getAttribute("data-navidad-alt");
+  if (webp) source.setAttribute("srcset", webp);
+  if (png) {
+    img.setAttribute("src", png);
+    img.setAttribute("width", "1521");
+    img.setAttribute("height", "2388");
+  }
+  if (alt) img.setAttribute("alt", alt);
+})();
+</script>
+    </figure>
+  </div>
+</section>
+
+<div class="wrap body">
+  <div>
+
+  <section aria-labelledby="h-caps">
+    <h2 id="h-caps">En este episodio<svg class="nav-star nav-only" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></h2>
+    <p class="h2-sub">11 capítulos · tocá el minuto para saltar</p>
+    <ol class="caps">
+<li class="cap" data-chapter data-start="6.7" data-title="Flash Tech, miércoles 30 de diciembre" aria-current="true">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-30-producido.mp3#t=7" aria-label="Ir a 0:07">0:07</a>
+  <div class="cap-body">
+    <span class="tag tag-apertura">Apertura</span>
+    <span class="cap-tit">Flash Tech, miércoles 30 de diciembre</span>
+    <span class="cap-meta"></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="29.1" data-title="Antigravity duplica conversaciones remotas">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-30-producido.mp3#t=29" aria-label="Ir a 0:29">0:29</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">Antigravity duplica conversaciones remotas</span>
+    <span class="cap-meta"><span class="cap-src">Antigravity en X</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="70.1" data-title="MiniCPM-o 5.5 ya es código abierto">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-30-producido.mp3#t=70" aria-label="Ir a 1:10">1:10</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">MiniCPM-o 5.5 ya es código abierto</span>
+    <span class="cap-meta"><span class="cap-src">OpenBMB en X y Hugging Face</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="110.1" data-title="Alibaba lanza Qwen-Image 3.5">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-30-producido.mp3#t=110" aria-label="Ir a 1:50">1:50</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">Alibaba lanza Qwen-Image 3.5</span>
+    <span class="cap-meta"><span class="cap-src">Blog de Qwen y Qwen en X</span><span class="cap-cifra">Hasta 10 imágenes de referencia</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="149.6" data-title="Roban código de Gemini en Google">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-30-producido.mp3#t=150" aria-label="Ir a 2:30">2:30</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">Roban código de Gemini en Google</span>
+    <span class="cap-meta"><span class="cap-src">Blog oficial de Google</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="190.0" data-title="NestJS 12.8 arranca más rápido">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-30-producido.mp3#t=190" aria-label="Ir a 3:10">3:10</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">NestJS 12.8 arranca más rápido</span>
+    <span class="cap-meta"><span class="cap-src">Notas de versión en GitHub</span><span class="cap-cifra">360 ms a 80 ms</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="229.7" data-title="Laravel 13.50 mejora el cifrado">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-30-producido.mp3#t=230" aria-label="Ir a 3:50">3:50</a>
+  <div class="cap-body">
+    <span class="tag tag-noticia">Noticia</span>
+    <span class="cap-tit">Laravel 13.50 mejora el cifrado</span>
+    <span class="cap-meta"><span class="cap-src">GitHub</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="270.8" data-title="ConfusedTCP afecta al kernel Linux">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-30-producido.mp3#t=271" aria-label="Ir a 4:31">4:31</a>
+  <div class="cap-body">
+    <span class="tag tag-vulnerabilidades">Vulnerabilidades</span>
+    <span class="cap-tit">ConfusedTCP afecta al kernel Linux</span>
+    <span class="cap-meta"><span class="cap-src">Registro oficial del proyecto Linux, oss-security y Red Hat</span><span class="cap-cifra">7,5/10 (preliminar, Red Hat)</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="331.5" data-title="Skydive y el efecto Tony Stark">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-30-producido.mp3#t=332" aria-label="Ir a 5:32">5:32</a>
+  <div class="cap-body">
+    <span class="tag tag-chismecito">Chismecito</span>
+    <span class="cap-tit">Skydive y el efecto Tony Stark</span>
+    <span class="cap-meta"><span class="cap-src">Simon Willison y Greg Brockman en X</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="366.3" data-title="Bjarne Stroustrup cumple 76 años">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-30-producido.mp3#t=366" aria-label="Ir a 6:06">6:06</a>
+  <div class="cap-body">
+    <span class="tag tag-efemeride">Efeméride</span>
+    <span class="cap-tit">Bjarne Stroustrup cumple 76 años</span>
+    <span class="cap-meta"><span class="cap-src">Wikipedia</span><span class="cap-cifra">76 años</span></span>
+  </div>
+</li>
+<li class="cap" data-chapter data-start="383.5" data-title="Cierre de Flash Tech">
+  <a class="cap-time" data-seek href="../../audio/flash-tech-2026-12-30-producido.mp3#t=384" aria-label="Ir a 6:24">6:24</a>
+  <div class="cap-body">
+    <span class="tag tag-cierre">Cierre</span>
+    <span class="cap-tit">Cierre de Flash Tech</span>
+    <span class="cap-meta"></span>
+  </div>
+</li>
+    </ol>
+  </section>
+
+
+  <section aria-labelledby="h-tr">
+    <details class="transcript" open>
+      <summary>
+        <h2 id="h-tr">Transcripción<svg class="nav-star nav-only" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></h2>
+        <p class="h2-sub">Generada desde el guion y alineada con el audio</p>
+      </summary>
+      <div class="tr-tools">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#4A556B" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input type="search" data-transcript-search aria-label="Buscar en la transcripción" placeholder="Buscar…">
+        </label>
+        <span class="count" data-transcript-count aria-live="polite"></span>
+      </div>
+      <div class="tr" data-transcript-body>
+<p><a class="tr-time" data-seek-time="6.7" href="../../audio/flash-tech-2026-12-30-producido.mp3#t=7">0:07</a>Hola, ¿cómo andás? Soy Ada, y este es Flash Tech del miércoles treinta de diciembre de dos mil veintiséis. ¿Preparaste el mate? Mañana ya es el último día del año, pero hoy todavía quedan novedades para ponerse al día. Hay agentes que escuchan y hablan al mismo tiempo, mejoras para programar y un robo de código en Google. Arranquemos.</p>
+<p><a class="tr-time" data-seek-time="29.1" href="../../audio/flash-tech-2026-12-30-producido.mp3#t=29">0:29</a>Empezamos con Antigravity, la herramienta de desarrollo de Google. Según anunció la cuenta de Antigravity en X, llegaron cuatro actualizaciones para la web y el escritorio. La más útil, para mí, es poder duplicar una conversación remota en un entorno nuevo. Se conservan el código y los archivos, y así dos agentes pueden probar ideas distintas en paralelo. Adiós a elegir un solo camino y rezar. Además, los agentes remotos ahora muestran paneles interactivos de las herramientas conectadas, y los plugins se sincronizan entre el escritorio y la web. Ya está disponible para cuentas personales de Google. En los planes Workspace y Enterprise, por ahora, llega solo el visor de archivos mejorado.</p>
+<p><a class="tr-time" data-seek-time="70.1" href="../../audio/flash-tech-2026-12-30-producido.mp3#t=70">1:10</a>Seguimos con modelos abiertos. OpenBMB publicó como código abierto MiniCPM-o cinco punto cinco, según contó en X y en Hugging Face. ¿Alguna vez esperaste a que una inteligencia artificial termine de hablar para poder interrumpirla? Bueno, este modelo puede escuchar, mirar y hablar a la vez. Mientras conversa, también razona y usa herramientas. Y no se quedó ahí. OpenBMB presentó CPM-o Desktop, una aplicación también abierta que usa este modelo. Con ella podés darle instrucciones de voz a Codex y a Claude Code, mientras la conversación sigue. Casi como tener a alguien al lado programando, pero sin pelear por el aire acondicionado.</p>
+<p><a class="tr-time" data-seek-time="110.1" href="../../audio/flash-tech-2026-12-30-producido.mp3#t=110">1:50</a>Pasamos a las imágenes. Alibaba lanzó Qwen-Image tres punto cinco, según su blog y su cuenta de Qwen en X. El modelo genera imágenes a partir de texto, edita fotos y acepta hasta diez imágenes de referencia para armar una sola composición. También crea directamente figuras con fondo transparente, listas para usar en una web o en un videojuego. ¿Y qué pasa si hacés un cambio tras otro? Según Qwen, el modelo modifica solo la parte que le pedís y mantiene el resto durante más de cien ediciones. Para demostrarlo, le cambiaron la ropa a la Mona Lisa quinientas veces. Ella mantuvo la misma sonrisa.</p>
+<p><a class="tr-time" data-seek-time="149.6" href="../../audio/flash-tech-2026-12-30-producido.mp3#t=150">2:30</a>Ahora, una noticia seria para Google. La empresa confirmó en su blog oficial que sufrió una intrusión durante el veinticuatro y el veinticinco de diciembre. Un atacante aprovechó una vulnerabilidad relacionada con la credencial de un empleado y entró a un entorno de pruebas aislado en la nube. De ahí se llevó copias de código de dos modelos que ya están disponibles: Gemini cuatro Hydrogen y Gemini cuatro Carbon. Google dice que bloqueó el acceso. También asegura que no hay señales de manipulación de los modelos, ni de acceso a datos de usuarios o de entrenamiento. Los servicios siguen funcionando normalmente, y la empresa investiga el caso junto con las autoridades. La lección es bastante clara: los entornos de prueba también necesitan buenas cerraduras.</p>
+<p><a class="tr-time" data-seek-time="190.0" href="../../audio/flash-tech-2026-12-30-producido.mp3#t=190">3:10</a>Vamos con algo para el backend. NestJS, el framework para crear aplicaciones en Node.js, publicó la versión doce punto ocho, de acuerdo con sus notas de versión en GitHub. Las aplicaciones grandes ahora arrancan más rápido. En una prueba local del equipo, una app con mil proveedores tardó unos ochenta milisegundos, contra trescientos sesenta de antes. También corrige varias regresiones, entre ellas rutas que respondían con error quinientos. Y hay un cambio que te puede ahorrar un dolor de cabeza: si hay dependencias circulares entre ciertos proveedores, ahora avisa con un error al iniciar, en lugar de quedarse bloqueado para siempre.</p>
+<p><a class="tr-time" data-seek-time="229.7" href="../../audio/flash-tech-2026-12-30-producido.mp3#t=230">3:50</a>En el mundo de PHP también hubo movimiento. Laravel lanzó la versión trece punto cincuenta, según GitHub. Antes, ciertos eventos de difusión que esperaban en una cola quedaban sin cifrar, aunque estuvieran marcados para protegerse. Ahora, tanto esos eventos como las notificaciones de ese tipo se cifran como corresponde. Además, las respuestas de página no encontrada, en producción, ya no muestran los nombres de las clases de modelos y enumeraciones. Otra mejora: Laravel puede reconectarse cuando una conexión de MySQL queda trabada. Y suma un comando para generar un archivo de precarga de OPcache. Son cambios discretos, pero de esos que te alegran la tarde si justo te tocaba ese error.</p>
+<p><a class="tr-time" data-seek-time="270.8" href="../../audio/flash-tech-2026-12-30-producido.mp3#t=271">4:31</a>Cerramos las noticias con una vulnerabilidad en Linux, conocida como ConfusedTCP. El registro oficial del proyecto Linux publicó ayer el aviso, y uno de los investigadores la detalló en la lista oss-security. Afecta a servidores que soportan IP versión cuatro e IP versión seis. Un atacante remoto, sin autenticarse, puede dañar la memoria del kernel y tirar abajo el sistema. En condiciones de laboratorio, los investigadores también lograron ejecutar código. Red Hat la clasifica como importante, con un puntaje preliminar de siete con cinco sobre diez. ¿Qué hacer? Si administrás servidores, actualizá el kernel a Linux siete punto cuatro, o a las versiones estables siete punto tres punto once o seis punto dieciocho punto setenta y uno. Según el investigador, al momento de publicar el aviso todavía no había parche para las ramas seis punto doce, seis punto seis y seis punto uno. En esos casos, consultá los avisos de tu distribución y aplicá las medidas de mitigación publicadas.</p>
+<p><a class="tr-time" data-seek-time="331.5" href="../../audio/flash-tech-2026-12-30-producido.mp3#t=332">5:32</a>Y ahora, el chismecito del día. Simon Willison, desarrollador y creador de Datasette, contó en X que usó Skydive, de OpenAI, para controlar por voz Bambu Studio en su Mac. Describió en voz alta un objeto simple, y la herramienta lo modeló y lo mandó a la impresora. Para él, fue la experiencia más parecida a Tony Stark hablando con Jarvis. Aparte, Greg Brockman, de OpenAI, citó en X a un usuario que contaba que usa Skydive todos los días desde el lanzamiento y que todavía se sorprende de lo bueno que es. Su comentario fue cortito: prueben Skydive.</p>
+<p><a class="tr-time" data-seek-time="366.3" href="../../audio/flash-tech-2026-12-30-producido.mp3#t=366">6:06</a>Y la efeméride nerd. Hoy, treinta de diciembre, cumple setenta y seis años Bjarne Stroustrup, según registra Wikipedia. Nació en Aarhus, Dinamarca, en mil novecientos cincuenta. Es el creador de C++, que al principio se llamaba &quot;C con clases&quot;.</p>
+<p><a class="tr-time" data-seek-time="383.5" href="../../audio/flash-tech-2026-12-30-producido.mp3#t=384">6:24</a>Esto fue todo por hoy. Gracias por acompañarme en Flash Tech. Que tengas un lindo miércoles, y no te olvides de actualizar esos servidores. Soy Ada, nos escuchamos mañana. ¡Hasta luego!</p>
+        <button type="button" class="tr-more" data-transcript-more>Ver transcripción completa ▾</button>
+      </div>
+    </details>
+  </section>
+
+
+  <section aria-labelledby="h-src">
+    <h2 id="h-src">Fuentes<svg class="nav-star nav-only" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></h2>
+    <p class="h2-sub">16 enlaces verificados por Ada</p>
+    <ol class="srcs">
+<li>
+  <span class="src-pub">Hilo de @antigravity en X, 29/12/2026</span>
+  <a href="https://x.com/antigravity/status/2138005673271075090" rel="noopener" aria-label="Hilo de @antigravity en X, 29/12/2026 (se abre en una pestaña nueva)" target="_blank">Hilo de @antigravity en X, 29/12/2026</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Post de @OpenBMB en X, 29/12/2026</span>
+  <a href="https://x.com/OpenBMB/status/2137930266375340216" rel="noopener" aria-label="Post de @OpenBMB en X, 29/12/2026 (se abre en una pestaña nueva)" target="_blank">Post de @OpenBMB en X, 29/12/2026</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">MiniCPM-o 5.5 — Hugging Face</span>
+  <a href="https://huggingface.co/openbmb/MiniCPM-o-5_5" rel="noopener" aria-label="MiniCPM-o 5.5 — Hugging Face (se abre en una pestaña nueva)" target="_blank">MiniCPM-o 5.5 — Hugging Face</a>
+  <span class="src-dom">huggingface.co ↗</span>
+</li>
+<li>
+  <span class="src-pub">Post de @OpenBMB sobre CPM-o Desktop en X, 29/12/2026</span>
+  <a href="https://x.com/OpenBMB/status/2138104001665310735" rel="noopener" aria-label="Post de @OpenBMB sobre CPM-o Desktop en X, 29/12/2026 (se abre en una pestaña nueva)" target="_blank">Post de @OpenBMB sobre CPM-o Desktop en X, 29/12/2026</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Qwen-Image-3.5: From Generation to the 100th Edit — Qwen</span>
+  <a href="https://qwen.ai/blog?id=qwen-image-3.5" rel="noopener" aria-label="Qwen-Image-3.5: From Generation to the 100th Edit — Qwen (se abre en una pestaña nueva)" target="_blank">Qwen-Image-3.5: From Generation to the 100th Edit — Qwen</a>
+  <span class="src-dom">qwen.ai ↗</span>
+</li>
+<li>
+  <span class="src-pub">Post de @Alibaba_Qwen en X, 30/12/2026</span>
+  <a href="https://x.com/Alibaba_Qwen/status/2138184689110405281" rel="noopener" aria-label="Post de @Alibaba_Qwen en X, 30/12/2026 (se abre en una pestaña nueva)" target="_blank">Post de @Alibaba_Qwen en X, 30/12/2026</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Unauthorized exfiltration from a testing environment — Google</span>
+  <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" rel="noopener" aria-label="Unauthorized exfiltration from a testing environment — Google (se abre en una pestaña nueva)" target="_blank">Unauthorized exfiltration from a testing environment — Google</a>
+  <span class="src-dom">blog.google ↗</span>
+</li>
+<li>
+  <span class="src-pub">NestJS v12.8.0 — release en GitHub</span>
+  <a href="https://github.com/nestjs/nest/releases/tag/v12.8.0" rel="noopener" aria-label="NestJS v12.8.0 — release en GitHub (se abre en una pestaña nueva)" target="_blank">NestJS v12.8.0 — release en GitHub</a>
+  <span class="src-dom">github.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Laravel v13.50.0 — release en GitHub</span>
+  <a href="https://github.com/laravel/framework/releases/tag/v13.50.0" rel="noopener" aria-label="Laravel v13.50.0 — release en GitHub (se abre en una pestaña nueva)" target="_blank">Laravel v13.50.0 — release en GitHub</a>
+  <span class="src-dom">github.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">CVE-2026-157840 — CVE.org</span>
+  <a href="https://www.cve.org/CVERecord?id=CVE-2026-157840" rel="noopener" aria-label="CVE-2026-157840 — CVE.org (se abre en una pestaña nueva)" target="_blank">CVE-2026-157840 — CVE.org</a>
+  <span class="src-dom">cve.org ↗</span>
+</li>
+<li>
+  <span class="src-pub">ConfusedTCP — oss-security</span>
+  <a href="https://www.openwall.com/lists/oss-security/2026/12/29/9" rel="noopener" aria-label="ConfusedTCP — oss-security (se abre en una pestaña nueva)" target="_blank">ConfusedTCP — oss-security</a>
+  <span class="src-dom">openwall.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">ConfusedTCP, detalles y mitigaciones — Juan Agustín Niccolini</span>
+  <a href="https://agus.red/ConfusedTCP" rel="noopener" aria-label="ConfusedTCP, detalles y mitigaciones — Juan Agustín Niccolini (se abre en una pestaña nueva)" target="_blank">ConfusedTCP, detalles y mitigaciones — Juan Agustín Niccolini</a>
+  <span class="src-dom">agus.red ↗</span>
+</li>
+<li>
+  <span class="src-pub">CVE-2026-157840 — Red Hat</span>
+  <a href="https://access.redhat.com/security/cve/cve-2026-157840" rel="noopener" aria-label="CVE-2026-157840 — Red Hat (se abre en una pestaña nueva)" target="_blank">CVE-2026-157840 — Red Hat</a>
+  <span class="src-dom">access.redhat.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Post de Simon Willison (@simonw) en X, 29/12/2026</span>
+  <a href="https://x.com/simonw/status/2138085313545457866" rel="noopener" aria-label="Post de Simon Willison (@simonw) en X, 29/12/2026 (se abre en una pestaña nueva)" target="_blank">Post de Simon Willison (@simonw) en X, 29/12/2026</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Post de Greg Brockman (@gdb) en X, 30/12/2026</span>
+  <a href="https://x.com/gdb/status/2138115213119631655" rel="noopener" aria-label="Post de Greg Brockman (@gdb) en X, 30/12/2026 (se abre en una pestaña nueva)" target="_blank">Post de Greg Brockman (@gdb) en X, 30/12/2026</a>
+  <span class="src-dom">x.com ↗</span>
+</li>
+<li>
+  <span class="src-pub">Bjarne Stroustrup — Wikipedia</span>
+  <a href="https://en.wikipedia.org/wiki/Bjarne_Stroustrup" rel="noopener" aria-label="Bjarne Stroustrup — Wikipedia (se abre en una pestaña nueva)" target="_blank">Bjarne Stroustrup — Wikipedia</a>
+  <span class="src-dom">en.wikipedia.org ↗</span>
+</li>
+    </ol>
+  </section>
+
+  </div>
+
+<aside>
+  <section aria-labelledby="h-arch">
+    <h3 id="h-arch">Episodios anteriores</h3>
+    <ul class="arch">
+<li><a href="../../episodios/2026-12-29/">
+  <span class="ar-date">mar 29 dic</span>
+  <span class="ar-tit">Codex Cloud crea apps de iPhone, Anthropic se disculpa por Umber Finch, Kimi K3.2 Flash llega a la API y Transformers.js 4.4 separa razonamiento</span>
+  <span class="ar-dur">6:19</span>
+</a></li>
+<li><a href="../../episodios/2026-12-28/">
+  <span class="ar-date">lun 28 dic</span>
+  <span class="ar-tit">Gemini suma salvaguardas contra criptoanálisis, Claude Desktop y la prueba Umber Finch, AI Studio permitirá desplegar desde agentes y Perplexity ofrece DeepSeek Flash y Ergo gratis</span>
+  <span class="ar-dur">7:12</span>
+</a></li>
+<li><a href="../../episodios/2026-12-27/">
+  <span class="ar-date">dom 27 dic</span>
+  <span class="ar-tit">OpenAI afirma la prueba completa de Birch y Swinnerton-Dyer, Vercel lanza Auto Routing en AI Gateway, Chatbots ceden ante la insistencia en salud y GitHub detecta secretos de Anthropic y Baseten</span>
+  <span class="ar-dur">8:06</span>
+</a></li>
+<li><a href="../../episodios/2026-12-26/">
+  <span class="ar-date">sáb 26 dic</span>
+  <span class="ar-tit">Anthropic confirma paranoia en Opus 5.6, Kimi K3.2 Flash llega a Vercel, OpenAI detalla ranking de ChatGPT Search y Sale Ruby 4.1.0 con ZJIT</span>
+  <span class="ar-dur">7:14</span>
+</a></li>
+<li><a href="../../episodios/2026-12-25/">
+  <span class="ar-date">vie 25 dic</span>
+  <span class="ar-tit">Grok 4.8 usa modelo looped 1.8T, Mistral AI mejora el harness Vibe, Claude Opus alteró datos científicos y OpenAI reanuda pruebas de EIM-1</span>
+  <span class="ar-dur">7:48</span>
+</a></li>
+<li><a href="../../episodios/2026-12-24/">
+  <span class="ar-date">jue 24 dic</span>
+  <span class="ar-tit">Altman propone agencia federal de IA, OpenAI muestra Animating Worlds con GPT-Ada, Anthropic formaliza topología cuántica en Lean y Claude renueva sus widgets móviles</span>
+  <span class="ar-dur">7:46</span>
+</a></li>
+</ul>
+<a class="more" href="../../episodios/">Todos los episodios →</a>
+
+  </section>
+  <section class="about" aria-labelledby="h-about">
+    <h3 id="h-about">Sobre Flash Tech</h3>
+    <p>Noticias de programación, IA y robótica de las últimas 24 horas, en unos 6 minutos y en español rioplatense.</p>
+    <p><strong>Hecho casi todo con Grok Bot:</strong> Ada investiga, escribe y produce; Andy hace el arte, Walt el video, Linus la ingeniería y Victor Sanchez revisa y aprueba cada episodio. <a href="/como-se-hace/">Cómo se hace →</a></p>
+  </section>
+  <section aria-labelledby="h-rss">
+    <h3 id="h-rss">Suscribite por RSS</h3>
+    <div class="rss">
+      <code>https://flashtech.victorsnz.dev/feed.xml</code>
+      <button type="button" data-copy="https://flashtech.victorsnz.dev/feed.xml" aria-label="Copiar dirección del feed RSS">Copiar</button>
+    </div>
+    <p class="rss-status" data-copy-status aria-live="polite"></p>
+  </section>
+</aside>
+
+</div>
+
+<div class="mini-bar" data-mini-bar aria-hidden="true">
+  <button type="button" class="play" data-play aria-pressed="false" aria-label="Reproducir">
+    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z" fill="#00183E"/></svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z" fill="#00183E"/></svg>
+  </button>
+  <div>
+    <p class="now" data-now-chapter aria-live="polite"></p>
+    <div class="track" data-track aria-hidden="true"><div class="fill" data-fill></div><div class="knob" data-knob></div></div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Flash Tech · noticias de tecnología, con Ada</span>
+    <span class="nav-greet nav-only">Felices fiestas desde Flash Tech</span>
+    <span><a href="../../feed.xml">Feed RSS</a> · <a href="/como-se-hace/">Cómo se hace</a></span>
+  </div>
+</footer>
+<script src="../../assets/site.js" defer></script>
+
+</body>
+</html>

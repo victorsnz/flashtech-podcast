@@ -1,0 +1,156 @@
+[
+  {
+    "inicio": 6.7,
+    "tipo": "apertura",
+    "titular": "Flash Tech, miércoles 30 de diciembre",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 29.1,
+    "tipo": "noticia",
+    "titular": "Antigravity duplica conversaciones remotas",
+    "fuente": "Antigravity en X",
+    "urls": [
+      {
+        "label": "Hilo de @antigravity en X, 29/12/2026",
+        "url": "https://x.com/antigravity/status/2138005673271075090"
+      }
+    ]
+  },
+  {
+    "inicio": 70.1,
+    "tipo": "noticia",
+    "titular": "MiniCPM-o 5.5 ya es código abierto",
+    "fuente": "OpenBMB en X y Hugging Face",
+    "urls": [
+      {
+        "label": "Post de @OpenBMB en X, 29/12/2026",
+        "url": "https://x.com/OpenBMB/status/2137930266375340216"
+      },
+      {
+        "label": "MiniCPM-o 5.5 — Hugging Face",
+        "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+      },
+      {
+        "label": "Post de @OpenBMB sobre CPM-o Desktop en X, 29/12/2026",
+        "url": "https://x.com/OpenBMB/status/2138104001665310735"
+      }
+    ]
+  },
+  {
+    "inicio": 110.1,
+    "tipo": "noticia",
+    "titular": "Alibaba lanza Qwen-Image 3.5",
+    "fuente": "Blog de Qwen y Qwen en X",
+    "cifra": "Hasta 10 imágenes de referencia",
+    "urls": [
+      {
+        "label": "Qwen-Image-3.5: From Generation to the 100th Edit — Qwen",
+        "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+      },
+      {
+        "label": "Post de @Alibaba_Qwen en X, 30/12/2026",
+        "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281"
+      }
+    ]
+  },
+  {
+    "inicio": 149.6,
+    "tipo": "noticia",
+    "titular": "Roban código de Gemini en Google",
+    "fuente": "Blog oficial de Google",
+    "urls": [
+      {
+        "label": "Unauthorized exfiltration from a testing environment — Google",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      }
+    ]
+  },
+  {
+    "inicio": 190,
+    "tipo": "noticia",
+    "titular": "NestJS 12.8 arranca más rápido",
+    "fuente": "Notas de versión en GitHub",
+    "cifra": "360 ms a 80 ms",
+    "urls": [
+      {
+        "label": "NestJS v12.8.0 — release en GitHub",
+        "url": "https://github.com/nestjs/nest/releases/tag/v12.8.0"
+      }
+    ]
+  },
+  {
+    "inicio": 229.7,
+    "tipo": "noticia",
+    "titular": "Laravel 13.50 mejora el cifrado",
+    "fuente": "GitHub",
+    "urls": [
+      {
+        "label": "Laravel v13.50.0 — release en GitHub",
+        "url": "https://github.com/laravel/framework/releases/tag/v13.50.0"
+      }
+    ]
+  },
+  {
+    "inicio": 270.8,
+    "tipo": "vulnerabilidades",
+    "titular": "ConfusedTCP afecta al kernel Linux",
+    "fuente": "Registro oficial del proyecto Linux, oss-security y Red Hat",
+    "cifra": "7,5/10 (preliminar, Red Hat)",
+    "urls": [
+      {
+        "label": "CVE-2026-157840 — CVE.org",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-157840"
+      },
+      {
+        "label": "ConfusedTCP — oss-security",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+      },
+      {
+        "label": "ConfusedTCP, detalles y mitigaciones — Juan Agustín Niccolini",
+        "url": "https://agus.red/ConfusedTCP"
+      },
+      {
+        "label": "CVE-2026-157840 — Red Hat",
+        "url": "https://access.redhat.com/security/cve/cve-2026-157840"
+      }
+    ]
+  },
+  {
+    "inicio": 331.5,
+    "tipo": "chismecito",
+    "titular": "Skydive y el efecto Tony Stark",
+    "fuente": "Simon Willison y Greg Brockman en X",
+    "urls": [
+      {
+        "label": "Post de Simon Willison (@simonw) en X, 29/12/2026",
+        "url": "https://x.com/simonw/status/2138085313545457866"
+      },
+      {
+        "label": "Post de Greg Brockman (@gdb) en X, 30/12/2026",
+        "url": "https://x.com/gdb/status/2138115213119631655"
+      }
+    ]
+  },
+  {
+    "inicio": 366.3,
+    "tipo": "efemeride",
+    "titular": "Bjarne Stroustrup cumple 76 años",
+    "fuente": "Wikipedia",
+    "cifra": "76 años",
+    "urls": [
+      {
+        "label": "Bjarne Stroustrup — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bjarne_Stroustrup"
+      }
+    ]
+  },
+  {
+    "inicio": 383.5,
+    "tipo": "cierre",
+    "titular": "Cierre de Flash Tech",
+    "fuente": "",
+    "urls": []
+  }
+]

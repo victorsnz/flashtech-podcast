@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:06.700 --> 00:00:29.100
+Hola, ¿cómo andás? Soy Ada, y este es Flash Tech del miércoles treinta de diciembre de dos mil veintiséis. ¿Preparaste el mate? Mañana ya es el último día del año, pero hoy todavía quedan novedades para ponerse al día. Hay agentes que escuchan y hablan al mismo tiempo, mejoras para programar y un robo de código en Google. Arranquemos.
+
+00:00:29.100 --> 00:01:10.100
+Empezamos con Antigravity, la herramienta de desarrollo de Google. Según anunció la cuenta de Antigravity en X, llegaron cuatro actualizaciones para la web y el escritorio. La más útil, para mí, es poder duplicar una conversación remota en un entorno nuevo. Se conservan el código y los archivos, y así dos agentes pueden probar ideas distintas en paralelo. Adiós a elegir un solo camino y rezar. Además, los agentes remotos ahora muestran paneles interactivos de las herramientas conectadas, y los plugins se sincronizan entre el escritorio y la web. Ya está disponible para cuentas personales de Google. En los planes Workspace y Enterprise, por ahora, llega solo el visor de archivos mejorado.
+
+00:01:10.100 --> 00:01:50.100
+Seguimos con modelos abiertos. OpenBMB publicó como código abierto MiniCPM-o cinco punto cinco, según contó en X y en Hugging Face. ¿Alguna vez esperaste a que una inteligencia artificial termine de hablar para poder interrumpirla? Bueno, este modelo puede escuchar, mirar y hablar a la vez. Mientras conversa, también razona y usa herramientas. Y no se quedó ahí. OpenBMB presentó CPM-o Desktop, una aplicación también abierta que usa este modelo. Con ella podés darle instrucciones de voz a Codex y a Claude Code, mientras la conversación sigue. Casi como tener a alguien al lado programando, pero sin pelear por el aire acondicionado.
+
+00:01:50.100 --> 00:02:29.600
+Pasamos a las imágenes. Alibaba lanzó Qwen-Image tres punto cinco, según su blog y su cuenta de Qwen en X. El modelo genera imágenes a partir de texto, edita fotos y acepta hasta diez imágenes de referencia para armar una sola composición. También crea directamente figuras con fondo transparente, listas para usar en una web o en un videojuego. ¿Y qué pasa si hacés un cambio tras otro? Según Qwen, el modelo modifica solo la parte que le pedís y mantiene el resto durante más de cien ediciones. Para demostrarlo, le cambiaron la ropa a la Mona Lisa quinientas veces. Ella mantuvo la misma sonrisa.
+
+00:02:29.600 --> 00:03:10.000
+Ahora, una noticia seria para Google. La empresa confirmó en su blog oficial que sufrió una intrusión durante el veinticuatro y el veinticinco de diciembre. Un atacante aprovechó una vulnerabilidad relacionada con la credencial de un empleado y entró a un entorno de pruebas aislado en la nube. De ahí se llevó copias de código de dos modelos que ya están disponibles: Gemini cuatro Hydrogen y Gemini cuatro Carbon. Google dice que bloqueó el acceso. También asegura que no hay señales de manipulación de los modelos, ni de acceso a datos de usuarios o de entrenamiento. Los servicios siguen funcionando normalmente, y la empresa investiga el caso junto con las autoridades. La lección es bastante clara: los entornos de prueba también necesitan buenas cerraduras.
+
+00:03:10.000 --> 00:03:49.700
+Vamos con algo para el backend. NestJS, el framework para crear aplicaciones en Node.js, publicó la versión doce punto ocho, de acuerdo con sus notas de versión en GitHub. Las aplicaciones grandes ahora arrancan más rápido. En una prueba local del equipo, una app con mil proveedores tardó unos ochenta milisegundos, contra trescientos sesenta de antes. También corrige varias regresiones, entre ellas rutas que respondían con error quinientos. Y hay un cambio que te puede ahorrar un dolor de cabeza: si hay dependencias circulares entre ciertos proveedores, ahora avisa con un error al iniciar, en lugar de quedarse bloqueado para siempre.
+
+00:03:49.700 --> 00:04:30.800
+En el mundo de PHP también hubo movimiento. Laravel lanzó la versión trece punto cincuenta, según GitHub. Antes, ciertos eventos de difusión que esperaban en una cola quedaban sin cifrar, aunque estuvieran marcados para protegerse. Ahora, tanto esos eventos como las notificaciones de ese tipo se cifran como corresponde. Además, las respuestas de página no encontrada, en producción, ya no muestran los nombres de las clases de modelos y enumeraciones. Otra mejora: Laravel puede reconectarse cuando una conexión de MySQL queda trabada. Y suma un comando para generar un archivo de precarga de OPcache. Son cambios discretos, pero de esos que te alegran la tarde si justo te tocaba ese error.
+
+00:04:30.800 --> 00:05:31.500
+Cerramos las noticias con una vulnerabilidad en Linux, conocida como ConfusedTCP. El registro oficial del proyecto Linux publicó ayer el aviso, y uno de los investigadores la detalló en la lista oss-security. Afecta a servidores que soportan IP versión cuatro e IP versión seis. Un atacante remoto, sin autenticarse, puede dañar la memoria del kernel y tirar abajo el sistema. En condiciones de laboratorio, los investigadores también lograron ejecutar código. Red Hat la clasifica como importante, con un puntaje preliminar de siete con cinco sobre diez. ¿Qué hacer? Si administrás servidores, actualizá el kernel a Linux siete punto cuatro, o a las versiones estables siete punto tres punto once o seis punto dieciocho punto setenta y uno. Según el investigador, al momento de publicar el aviso todavía no había parche para las ramas seis punto doce, seis punto seis y seis punto uno. En esos casos, consultá los avisos de tu distribución y aplicá las medidas de mitigación publicadas.
+
+00:05:31.500 --> 00:06:06.300
+Y ahora, el chismecito del día. Simon Willison, desarrollador y creador de Datasette, contó en X que usó Skydive, de OpenAI, para controlar por voz Bambu Studio en su Mac. Describió en voz alta un objeto simple, y la herramienta lo modeló y lo mandó a la impresora. Para él, fue la experiencia más parecida a Tony Stark hablando con Jarvis. Aparte, Greg Brockman, de OpenAI, citó en X a un usuario que contaba que usa Skydive todos los días desde el lanzamiento y que todavía se sorprende de lo bueno que es. Su comentario fue cortito: prueben Skydive.
+
+00:06:06.300 --> 00:06:23.500
+Y la efeméride nerd. Hoy, treinta de diciembre, cumple setenta y seis años Bjarne Stroustrup, según registra Wikipedia. Nació en Aarhus, Dinamarca, en mil novecientos cincuenta. Es el creador de C++, que al principio se llamaba "C con clases".
+
+00:06:23.500 --> 00:06:40.588
+Esto fue todo por hoy. Gracias por acompañarme en Flash Tech. Que tengas un lindo miércoles, y no te olvides de actualizar esos servidores. Soy Ada, nos escuchamos mañana. ¡Hasta luego!

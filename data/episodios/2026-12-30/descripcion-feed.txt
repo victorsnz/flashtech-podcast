@@ -1,0 +1,1 @@
+Antigravity permite duplicar conversaciones remotas, OpenBMB libera MiniCPM-o 5.5, Alibaba lanza Qwen-Image 3.5 y Google confirma el robo de código de dos modelos Gemini. Además, llegan NestJS 12.8 y Laravel 13.50, y se detalla ConfusedTCP, una vulnerabilidad del kernel de Linux.
