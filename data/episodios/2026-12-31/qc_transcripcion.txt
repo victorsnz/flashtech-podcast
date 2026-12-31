@@ -1,0 +1,45 @@
+ratio 0.9482 ref 1035 hyp 1011
+0:12.7 replace: GUION[flash tech] AUDIO[flashtech]
+0:14.2 replace: GUION[treinta y uno] AUDIO[31]
+0:18.0 replace: GUION[pone] AUDIO[poni]
+0:20.0 replace: GUION[sidra] AUDIO[cidra]
+0:35.4 replace: GUION[cinco] AUDIO[5]
+1:04.0 replace: GUION[qwen] AUDIO[quen]
+1:04.6 replace: GUION[cuatro] AUDIO[4]
+1:07.2 replace: GUION[qwen en x] AUDIO[quen nx]
+1:09.4 replace: GUION[qwencloud] AUDIO[quen cloud]
+1:26.8 replace: GUION[ciento cincuenta y tres] AUDIO[153]
+1:32.8 replace: GUION[ciento treinta y ocho] AUDIO[138]
+1:44.6 replace: GUION[grok bot] AUDIO[grokbot]
+1:51.9 replace: GUION[grok bot] AUDIO[grokbot]
+1:57.8 replace: GUION[el agente] AUDIO[la gente]
+2:03.8 replace: GUION[grok bot] AUDIO[grokbot]
+2:04.8 replace: GUION[del agente] AUDIO[de la gente]
+2:15.2 replace: GUION[manda] AUDIO[mandan]
+2:24.9 replace: GUION[x] AUDIO[ex]
+2:40.6 insert: GUION[] AUDIO[e]
+2:46.7 replace: GUION[computo] AUDIO[computa]
+2:59.7 replace: GUION[uno punto veinte] AUDIO[1 20]
+3:24.7 replace: GUION[uno] AUDIO[1]
+3:40.2 replace: GUION[once punto veintinueve punto dos] AUDIO[11 29 2]
+4:10.4 replace: GUION[diez] AUDIO[10]
+4:12.8 replace: GUION[diez punto treinta y cuatro punto once] AUDIO[10 34 11]
+5:38.0 replace: GUION[treinta y uno] AUDIO[31]
+5:39.5 replace: GUION[mil novecientos setenta y seis] AUDIO[1976]
+5:42.0 replace: GUION[cincuenta] AUDIO[50]
+5:43.6 replace: GUION[cromemco] AUDIO[chromemco]
+5:48.6 replace: GUION[melen] AUDIO[mellon]
+6:05.1 replace: GUION[flash tech] AUDIO[flashtech]
+STARTS
+1 7.5 feliz jueves hola como andas soy ada y
+2 9.2 feliz jueves hola como andas soy ada y estas son
+3 29.4 y seguridad arranquemos empezamos con la competencia entre modelos elon musk
+4 59.2 sos el unico seguimos con inteligencia artificial que escucha y habla
+5 101.5 todos hablan encima pasamos a los agentes de compras la cuenta
+6 138.4 a mirar precios otra empresa que cierra el ano mirando la
+7 176.8 reforzar la puerta vamos con los lenguajes de programacion salio gleam
+8 216.2 numeros de version para quienes manejan paquetes con pnpm salio la
+9 255.5 10 34 11 cerramos las noticias con una vulnerabilidad en github
+10 298.8 revisa ese mensaje y ahora el chismecito del dia elon musk
+11 336.3 antes del brindis y la efemeride nerd un 31 de diciembre
+12 360.6 universitaria donde vivian esto fue todo por hoy y por este

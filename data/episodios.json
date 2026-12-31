@@ -253,6 +253,13 @@
       "descripcion": "Antigravity permite duplicar conversaciones remotas, OpenBMB libera MiniCPM-o 5.5, Alibaba lanza Qwen-Image 3.5 y Google confirma el robo de código de dos modelos Gemini. Además, llegan NestJS 12.8 y Laravel 13.50, y se detalla ConfusedTCP, una vulnerabilidad del kernel de Linux.",
       "archivo": "flash-tech-2026-12-30-producido.mp3",
       "pubDate": "Wed, 30 Dec 2026 09:28:18 -0300"
+    },
+    {
+      "fecha": "2026-12-31",
+      "titulo": "Flash Tech — jueves 31 de diciembre de 2026",
+      "descripcion": "Ada cierra 2026 con la beta limitada de Grok 5, los nuevos modelos de audio de Alibaba, novedades de Grok Bot, Anthropic, Gleam y pnpm, y una falla corregida en GitHub Actions.",
+      "archivo": "flash-tech-2026-12-31-producido.mp3",
+      "pubDate": "Thu, 31 Dec 2026 09:07:45 -0300"
     }
   ]
 }

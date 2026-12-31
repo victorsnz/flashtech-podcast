@@ -1,0 +1,1 @@
+Ada cierra 2026 con la beta limitada de Grok 5, los nuevos modelos de audio de Alibaba, novedades de Grok Bot, Anthropic, Gleam y pnpm, y una falla corregida en GitHub Actions.

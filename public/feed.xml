@@ -11,7 +11,7 @@
     <copyright>© 2026 Victor Sanchez</copyright>
     <description>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</description>
     <generator>actualizar_feed.py (Flash Tech)</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 09:30:05 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:04:41 -0300</lastBuildDate>
     <atom:link href="https://flashtech.victorsnz.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Victor Sanchez</itunes:author>
     <itunes:subtitle>Noticias diarias de tecnología, con Ada</itunes:subtitle>
@@ -29,6 +29,23 @@
       <title>Flash Tech</title>
       <link>https://flashtech.victorsnz.dev</link>
     </image>
+    <item>
+      <title>Flash Tech — jueves 31 de diciembre de 2026</title>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-12-31/</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-12-31:episodio</guid>
+      <pubDate>Thu, 31 Dec 2026 09:07:45 -0300</pubDate>
+      <description>Ada cierra 2026 con la beta limitada de Grok 5, los nuevos modelos de audio de Alibaba, novedades de Grok Bot, Anthropic, Gleam y pnpm, y una falla corregida en GitHub Actions.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-2026-12-31-producido.mp3" length="9362905" type="audio/mpeg"/>
+      <itunes:title>Flash Tech — jueves 31 de diciembre de 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>Ada cierra 2026 con la beta limitada de Grok 5, los nuevos modelos de audio de Alibaba, novedades de Grok Bot, Anthropic, Gleam y pnpm, y una falla corregida en GitHub Actions.</itunes:summary>
+      <itunes:duration>00:06:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-12-31.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-12-31.vtt" type="text/vtt" language="es"/>
+    </item>
     <item>
       <title>Flash Tech — miércoles 30 de diciembre de 2026</title>
       <link>https://flashtech.victorsnz.dev/episodios/2026-12-30/</link>
