@@ -17,4 +17,10 @@ binding = "ASSETS"
 html_handling = "auto-trailing-slash"
 not_found_handling = "404-page"
 # Audio (Range 206), feed/MIME de capítulos y rutas limpias (Worker redirige bare → /).
-run_worker_first = ["/audio/*", "/feed.xml", "/chapters/*", "/transcripts/*", "/episodios/*", "/como-se-hace", "/como-se-hace/", "/especiales", "/especiales.xml", "/especiales/*"]
+run_worker_first = ["/video/*", "/audio/*", "/feed.xml", "/chapters/*", "/transcripts/*", "/episodios/*", "/como-se-hace", "/como-se-hace/", "/especiales", "/especiales.xml", "/especiales/*"]
+
+# Bucket R2 privado con los videos (sin acceso público r2.dev ni dominio propio).
+# El Worker los sirve en /video/* con soporte de Range.
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "flashtech-media"

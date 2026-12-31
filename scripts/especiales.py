@@ -72,6 +72,17 @@ META_FILES = ("secciones.json", "guion.txt", "fuentes.md", "qc_transcripcion.txt
 
 # ---------------------------------------------------------------- datos
 
+def especial_id(esp: dict) -> str:
+    """Identificador de página, capítulos y VTT del especial. Por defecto es la fecha;
+    un especial publicado el mismo día que otro ítem puede llevar un "slug" propio."""
+    return str(esp.get("slug") or esp["fecha"])
+
+
+def en_feed(esp: dict) -> bool:
+    """False para un especial que ya está en el feed principal y solo se muestra en la web."""
+    return esp.get("en_feed", True) is not False
+
+
 def meta_dir(fecha: str) -> Path:
     return ESPECIALES_META_DIR / fecha
 
@@ -85,7 +96,7 @@ def load_especiales() -> dict:
 
 
 def save_especiales(data: dict) -> None:
-    data["especiales"] = sorted(data["especiales"], key=lambda e: e["fecha"])
+    data["especiales"] = sorted(data["especiales"], key=orden_especial)
     ESPECIALES_JSON.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
@@ -130,8 +141,18 @@ def format_duration(seconds: float) -> str:
     return f"{h:02d}:{m:02d}:{s:02d}"
 
 
+def orden_especial(esp: dict) -> tuple:
+    """Orden cronológico: fecha y, a igual fecha, pubDate."""
+    try:
+        ts = parsedate_to_datetime(esp["pubDate"]).timestamp()
+    except Exception:
+        ts = 0.0
+    return (esp["fecha"], ts)
+
+
 def enrich(esp: dict) -> dict:
     out = dict(esp)
+    out["id"] = especial_id(esp)
     path = AUDIO_DIR / esp["archivo"]
     if not path.is_file():
         raise FileNotFoundError(f"Falta el audio del especial: {path}")
@@ -139,10 +160,10 @@ def enrich(esp: dict) -> dict:
     out["duration_s"] = ffprobe_duration_seconds(path)
     out["duration"] = format_duration(out["duration_s"])
     out["url"] = f"{BASE_URL}/audio/{esp['archivo']}"
-    out["guid"] = f"tag:flashtech.victorsnz.dev,{esp['fecha']}:especial"
-    out["link"] = f"{BASE_URL}/especiales/{esp['fecha']}/"
-    out["chapters_url"] = f"{BASE_URL}/especiales/chapters/{esp['fecha']}.json"
-    out["transcript_url"] = f"{BASE_URL}/especiales/transcripts/{esp['fecha']}.vtt"
+    out["guid"] = f"tag:flashtech.victorsnz.dev,{out['id']}:especial"
+    out["link"] = f"{BASE_URL}/especiales/{out['id']}/"
+    out["chapters_url"] = f"{BASE_URL}/especiales/chapters/{out['id']}.json"
+    out["transcript_url"] = f"{BASE_URL}/especiales/transcripts/{out['id']}.vtt"
     return out
 
 
@@ -156,16 +177,16 @@ def titulo_web(esp: dict, secciones: list[dict] | None = None) -> str:
 
 def build_especiales_feed(especiales: list[dict], now: str) -> str:
     items = []
-    for raw in sorted(especiales, key=lambda e: e["fecha"], reverse=True):
+    for raw in sorted((x for x in especiales if en_feed(x)), key=orden_especial, reverse=True):
         e = enrich(raw)
         title = xml_escape(e["titulo"])
         desc = xml_escape(e["descripcion"])
         extra = []
-        if (ESP_CHAPTERS_DIR / f"{e['fecha']}.json").is_file():
+        if (ESP_CHAPTERS_DIR / f"{e['id']}.json").is_file():
             extra.append(
                 f'      <podcast:chapters url="{xml_escape(e["chapters_url"])}" type="application/json+chapters"/>'
             )
-        if (ESP_TRANSCRIPTS_DIR / f"{e['fecha']}.vtt").is_file():
+        if (ESP_TRANSCRIPTS_DIR / f"{e['id']}.vtt").is_file():
             extra.append(
                 f'      <podcast:transcript url="{xml_escape(e["transcript_url"])}" type="text/vtt" language="es"/>'
             )
@@ -242,13 +263,32 @@ def _banner_html(esp: dict, depth: int, cls: str = "esp-banner") -> str:
     )
 
 
+def _cta(e: dict) -> str:
+    return "Ver el especial en video →" if e.get("video") else "Escuchar el especial →"
+
+
+def render_video(e: dict, depth: int) -> str:
+    """Reproductor de video propio (el archivo se sirve desde R2 en /video/*)."""
+    if not e.get("video"):
+        return ""
+    p = sh.asset_prefix(depth)
+    poster = f' poster="{p}{html_escape(e["banner"])}"' if e.get("banner") else ""
+    src = html_escape(e["video"])
+    return f"""<figure class="esp-video">
+        <video controls preload="metadata" playsinline{poster} width="1920" height="1080" aria-label="Video: {html_escape(titulo_web(e))}">
+          <source src="{src}" type="video/mp4">
+          Tu navegador no reproduce video HTML5. <a href="{src}">Descargar el video</a>
+        </video>
+      </figure>"""
+
+
 def render_home_especiales(especiales: list[dict]) -> str:
     if not especiales:
         return ""
     cards = []
-    for raw in sorted(especiales, key=lambda e: e["fecha"], reverse=True):
+    for raw in sorted(especiales, key=orden_especial, reverse=True):
         e = enrich(raw)
-        href = f"especiales/{e['fecha']}/"
+        href = f"especiales/{e['id']}/"
         banner = _banner_html(e, 0, "esp-card-img")
         cards.append(f"""    <article class="esp-card">
       <a class="esp-card-media" href="{href}" aria-label="Escuchar {html_escape(titulo_web(e))}">{banner}</a>
@@ -256,7 +296,7 @@ def render_home_especiales(especiales: list[dict]) -> str:
         <p class="esp-kicker">Especial · {html_escape(sh.fecha_larga(e['fecha']))} · {html_escape(em.format_mmss(e['duration_s']))}</p>
         <h3><a href="{href}">{html_escape(titulo_web(e))}</a></h3>
         <p class="esp-desc">{html_escape(e['descripcion'])}</p>
-        <p class="esp-links"><a class="esp-btn" href="{href}">Escuchar el especial →</a></p>
+        <p class="esp-links"><a class="esp-btn" href="{href}">{_cta(e)}</a></p>
       </div>
     </article>""")
     return f"""{HOME_START}
@@ -293,26 +333,35 @@ def inject_home(especiales: list[dict]) -> None:
 def build_especial_page(esp: dict, all_esp: list[dict]) -> str:
     e = enrich(esp)
     fecha = e["fecha"]
-    secciones = load_secciones(fecha)
-    paragraphs = load_guion_paragraphs(fecha)
+    eid = e["id"]
+    secciones = load_secciones(eid)
+    paragraphs = load_guion_paragraphs(eid)
     cues = em.transcript_cues(secciones, paragraphs)
-    sources = em.sources_for_episode(fecha, secciones) if secciones else []
+    sources = em.sources_for_episode(eid, secciones) if secciones else []
     if not sources:
         # fuentes.md del especial
-        sources = _sources_from_fuentes(fecha)
+        sources = _sources_from_fuentes(eid)
     depth = 2
     audio_href = f"../../audio/{quote(e['archivo'])}"
     canonical = e["link"]
     title = titulo_web(e, secciones)
     dur = em.format_mmss(e["duration_s"])
-    banner = _banner_html(e, depth, "esp-hero-banner")
+    # Con video, la miniatura ya es el poster: no se repite el banner al costado.
+    banner = "" if e.get("video") else _banner_html(e, depth, "esp-hero-banner")
+    hero_cls = "hero esp-hero esp-hero-video" if e.get("video") else "hero esp-hero"
+    video_html = ""
+    if e.get("video"):
+        video_html = (
+            "      " + render_video(e, depth)
+            + "\n      <p class=\"esp-audio-lbl\">También podés escucharlo en audio:</p>\n      "
+        )
     player_ep = dict(e)
     # render_player arma la ruta como {prefijo}audio/{archivo}; con depth=2 da ../../audio/.
-    others = [x for x in sorted(all_esp, key=lambda x: x["fecha"], reverse=True) if x["fecha"] != fecha]
+    others = [enrich(x) for x in sorted(all_esp, key=orden_especial, reverse=True) if especial_id(x) != eid]
     other_html = ""
     if others:
         lis = "\n".join(
-            f'<li><a href="../{html_escape(o["fecha"])}/"><span class="ar-date">{html_escape(sh.fecha_archivo(o["fecha"]))}</span>'
+            f'<li><a href="../{html_escape(o["id"])}/"><span class="ar-date">{html_escape(sh.fecha_archivo(o["fecha"]))}</span>'
             f'<span class="ar-tit">{html_escape(titulo_web(o))}</span></a></li>'
             for o in others
         )
@@ -321,16 +370,16 @@ def build_especial_page(esp: dict, all_esp: list[dict]) -> str:
     head = sh.site_head(f"Flash Tech Especial — {title}", e["descripcion"], depth=depth, canonical=canonical, base_url=BASE_URL)
     return f"""{head}<body class="especial">
 {sh.site_header(depth=depth, current="especiales")}
-<section class="hero esp-hero">
+<section class="{hero_cls}">
   <div class="wrap">
     <div class="hero-main">
       <p class="kicker">Especial<span class="sep">/</span>{html_escape(sh.fecha_larga(fecha))}<span class="sep">/</span>{html_escape(dur)}</p>
       <h1>{html_escape(title)}</h1>
       <p class="lead">{html_escape(e['descripcion'])}</p>
-      {sh.render_player(player_ep, secciones, depth=depth)}
+      {video_html}{sh.render_player(player_ep, secciones, depth=depth)}
       <div class="subs"><span class="lbl">Feed de especiales</span><a href="../../especiales.xml">especiales.xml</a><a href="../">Todos los especiales</a></div>
     </div>
-    <figure class="esp-hero-fig">{banner}</figure>
+    {f'<figure class="esp-hero-fig">{banner}</figure>' if banner else ''}
   </div>
 </section>
 <div class="wrap body">
@@ -387,15 +436,15 @@ def _sources_from_fuentes(fecha: str) -> list[dict[str, str]]:
 def build_especiales_index(all_esp: list[dict]) -> str:
     depth = 1
     items = []
-    for raw in sorted(all_esp, key=lambda e: e["fecha"], reverse=True):
+    for raw in sorted(all_esp, key=orden_especial, reverse=True):
         e = enrich(raw)
         items.append(f"""    <article class="esp-card">
-      <a class="esp-card-media" href="{e['fecha']}/">{_banner_html(e, depth, "esp-card-img")}</a>
+      <a class="esp-card-media" href="{e['id']}/">{_banner_html(e, depth, "esp-card-img")}</a>
       <div class="esp-card-body">
         <p class="esp-kicker">Especial · {html_escape(sh.fecha_larga(e['fecha']))} · {html_escape(em.format_mmss(e['duration_s']))}</p>
-        <h3><a href="{e['fecha']}/">{html_escape(titulo_web(e))}</a></h3>
+        <h3><a href="{e['id']}/">{html_escape(titulo_web(e))}</a></h3>
         <p class="esp-desc">{html_escape(e['descripcion'])}</p>
-        <p class="esp-links"><a class="esp-btn" href="{e['fecha']}/">Escuchar el especial →</a></p>
+        <p class="esp-links"><a class="esp-btn" href="{e['id']}/">{_cta(e)}</a></p>
       </div>
     </article>""")
     head = sh.site_head("Flash Tech — Especiales", FEED_DESCRIPTION, depth=depth,
@@ -427,7 +476,7 @@ def write_especiales_outputs() -> int:
     keep_dirs, keep_ch, keep_vtt = set(), set(), set()
     for esp in especiales:
         e = enrich(esp)
-        fecha = e["fecha"]
+        fecha = e["id"]
         secciones = load_secciones(fecha)
         paragraphs = load_guion_paragraphs(fecha)
         if secciones:
@@ -443,7 +492,7 @@ def write_especiales_outputs() -> int:
         dest.mkdir(parents=True, exist_ok=True)
         keep_dirs.add(fecha)
     for esp in especiales:
-        (ESPECIALES_SITE_DIR / esp["fecha"] / "index.html").write_text(
+        (ESPECIALES_SITE_DIR / especial_id(esp) / "index.html").write_text(
             build_especial_page(esp, especiales), encoding="utf-8")
     (ESPECIALES_SITE_DIR / "index.html").write_text(build_especiales_index(especiales), encoding="utf-8")
     for stale in ESP_CHAPTERS_DIR.glob("*.json"):
@@ -455,8 +504,15 @@ def write_especiales_outputs() -> int:
     for child in ESPECIALES_SITE_DIR.iterdir():
         if child.is_dir() and child.name not in keep_dirs | {"chapters", "transcripts"}:
             shutil.rmtree(child)
-    now = format_datetime(datetime.now(TZ))
-    ESPECIALES_XML.write_text(build_especiales_feed(especiales, now), encoding="utf-8")
+    # lastBuildDate solo cambia si cambió el contenido del feed.
+    previo = ESPECIALES_XML.read_text(encoding="utf-8") if ESPECIALES_XML.is_file() else ""
+    m = re.search(r"<lastBuildDate>(.*?)</lastBuildDate>", previo)
+    now = m.group(1) if m else format_datetime(datetime.now(TZ))
+    nuevo = build_especiales_feed(especiales, now)
+    if nuevo != previo:
+        if m:
+            nuevo = build_especiales_feed(especiales, format_datetime(datetime.now(TZ)))
+        ESPECIALES_XML.write_text(nuevo, encoding="utf-8")
     inject_home(especiales)
     print(f"Escritos {ESPECIALES_XML}, /especiales/ y la sección Especiales de la home ({len(especiales)} especiales).")
     return len(especiales)
@@ -577,10 +633,33 @@ def validate_especiales() -> int:
         errors.append("Falta xmlns:podcast")
 
     items = ch.findall("item")
-    if len(items) != len(especiales):
-        errors.append(f"especiales.xml tiene {len(items)} items y especiales.json {len(especiales)}")
-    by_fecha = {e["fecha"]: e for e in especiales}
+    en_feed_esp = [e for e in especiales if en_feed(e)]
+    if len(items) != len(en_feed_esp):
+        errors.append(f"especiales.xml tiene {len(items)} items y especiales.json {len(en_feed_esp)} en el feed")
+    by_fecha = {especial_id(e): e for e in en_feed_esp}
+    fuera = {especial_id(e) for e in especiales if not en_feed(e)}
     seen = set()
+    for eid in sorted(fuera):
+        if f":{eid}:especial<" in text or f"/especiales/{eid}/" in text:
+            errors.append(f"{eid}: está marcado en_feed=false pero aparece en especiales.xml")
+    ids = [especial_id(e) for e in especiales]
+    if len(ids) != len(set(ids)):
+        errors.append("Hay identificadores de especiales repetidos")
+    for e in especiales:
+        eid = especial_id(e)
+        if not (ESPECIALES_SITE_DIR / eid / "index.html").is_file():
+            errors.append(f"{eid}: falta la página /especiales/{eid}/")
+        if not (AUDIO_DIR / e["archivo"]).is_file():
+            errors.append(f"{eid}: falta el MP3 {e['archivo']}")
+        video = e.get("video")
+        if video:
+            if not re.fullmatch(r"/video/[A-Za-z0-9._/-]+\.mp4", video):
+                errors.append(f"{eid}: ruta de video inválida {video}")
+            page = ESPECIALES_SITE_DIR / eid / "index.html"
+            if page.is_file() and f'<source src="{html_escape(video)}"' not in page.read_text(encoding="utf-8"):
+                errors.append(f"{eid}: la página no tiene el reproductor de video")
+        if e.get("banner") and not (SITE_DIR / e["banner"]).is_file():
+            errors.append(f"{eid}: falta el banner {e['banner']}")
     for item in items:
         guid = (item.findtext("guid") or "").strip()
         m = re.fullmatch(r"tag:flashtech\.victorsnz\.dev,(\d{4}-\d{2}-\d{2}):especial", guid)
@@ -639,6 +718,10 @@ def validate_especiales() -> int:
     if MAIN_FEED_FILE.is_file():
         main = MAIN_FEED_FILE.read_text(encoding="utf-8")
         for e in especiales:
+            if not en_feed(e):
+                if f"/especiales/{especial_id(e)}/" in main:
+                    errors.append(f"{especial_id(e)}: la página del especial aparece en feed.xml principal")
+                continue
             if f":especial<" in main or e["archivo"] in main or f"/especiales/{e['fecha']}/" in main:
                 errors.append(f"{e['fecha']}: el especial aparece en feed.xml principal")
                 break
