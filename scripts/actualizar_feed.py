@@ -34,6 +34,8 @@ from episode_meta import (  # noqa: E402
     load_guion_paragraphs,
     load_secciones,
     meta_dir,
+    episodio_id,
+    orden_publicacion,
 )
 from site_html import (  # noqa: E402
     build_archive_page,
@@ -94,7 +96,7 @@ def load_episodios() -> dict:
 
 def save_episodios(data: dict) -> None:
     # Orden cronológico ascendente en el JSON; el feed e index van del más nuevo al más viejo.
-    data["episodios"] = sorted(data["episodios"], key=lambda e: e["fecha"])
+    data["episodios"] = sorted(data["episodios"], key=orden_publicacion)
     EPISODIOS_JSON.write_text(
         json.dumps(data, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
@@ -151,8 +153,9 @@ def enrich(ep: dict) -> dict:
     out["duration_s"] = ffprobe_duration_seconds(path)
     out["duration"] = format_duration(out["duration_s"])
     out["url"] = audio_url(ep["archivo"])
-    out["guid"] = f"tag:flashtech.victorsnz.dev,{ep['fecha']}:episodio"
-    out["link"] = f"{BASE_URL}/episodios/{ep['fecha']}/"
+    out["id"] = episodio_id(ep)
+    out["guid"] = f"tag:flashtech.victorsnz.dev,{out['id']}:episodio"
+    out["link"] = f"{BASE_URL}/episodios/{out['id']}/"
     return out
 
 
@@ -183,7 +186,7 @@ def write_chapters_and_transcripts(enriched: list[dict]) -> None:
     keep_vtt: set[str] = set()
 
     for ep in enriched:
-        fecha = ep["fecha"]
+        fecha = episodio_id(ep)
         secciones = load_secciones(fecha)
         paragraphs = load_guion_paragraphs(fecha)
 
@@ -212,22 +215,22 @@ def write_chapters_and_transcripts(enriched: list[dict]) -> None:
 
 def build_feed(episodios: list[dict], now: str) -> str:
     items = []
-    for ep in sorted(episodios, key=lambda e: e["fecha"], reverse=True):
+    for ep in sorted(episodios, key=orden_publicacion, reverse=True):
         e = enrich(ep)
         desc = xml_escape(e["descripcion"])
         # itunes:title / title del ítem: preferir título de archivo histórico
         title = xml_escape(e["titulo"])
-        chapters_file = CHAPTERS_DIR / f"{e['fecha']}.json"
-        transcript_file = TRANSCRIPTS_DIR / f"{e['fecha']}.vtt"
+        chapters_file = CHAPTERS_DIR / f"{e['id']}.json"
+        transcript_file = TRANSCRIPTS_DIR / f"{e['id']}.vtt"
         extra = []
         if chapters_file.is_file():
             extra.append(
-                f'      <podcast:chapters url="{xml_escape(BASE_URL + "/chapters/" + e["fecha"] + ".json")}" '
+                f'      <podcast:chapters url="{xml_escape(BASE_URL + "/chapters/" + e["id"] + ".json")}" '
                 f'type="application/json+chapters"/>'
             )
         if transcript_file.is_file():
             extra.append(
-                f'      <podcast:transcript url="{xml_escape(BASE_URL + "/transcripts/" + e["fecha"] + ".vtt")}" '
+                f'      <podcast:transcript url="{xml_escape(BASE_URL + "/transcripts/" + e["id"] + ".vtt")}" '
                 f'type="text/vtt" language="es"/>'
             )
         extra_xml = ("\n" + "\n".join(extra)) if extra else ""
@@ -289,7 +292,7 @@ def build_feed(episodios: list[dict], now: str) -> str:
 def write_site(enriched: list[dict]) -> None:
     EPISODIOS_SITE_DIR.mkdir(parents=True, exist_ok=True)
     COMO_SE_HACE_DIR.mkdir(parents=True, exist_ok=True)
-    latest_fecha = max(e["fecha"] for e in enriched) if enriched else None
+    latest_id = max(enriched, key=orden_publicacion)["id"] if enriched else None
 
     INDEX_FILE.write_text(build_home(enriched, base_url=BASE_URL), encoding="utf-8")
     # La home se reescribe entera: volver a insertar la sección Especiales si hay especiales.
@@ -302,16 +305,16 @@ def write_site(enriched: list[dict]) -> None:
 
     keep_dirs: set[str] = set()
     for ep in enriched:
-        dest = EPISODIOS_SITE_DIR / ep["fecha"]
+        dest = EPISODIOS_SITE_DIR / ep["id"]
         dest.mkdir(parents=True, exist_ok=True)
         page = build_episode_page(
             ep,
             enriched,
             base_url=BASE_URL,
-            is_latest=(ep["fecha"] == latest_fecha),
+            is_latest=(ep["id"] == latest_id),
         )
         (dest / "index.html").write_text(page, encoding="utf-8")
-        keep_dirs.add(ep["fecha"])
+        keep_dirs.add(ep["id"])
 
     if len(enriched) > 6:
         (EPISODIOS_SITE_DIR / "index.html").write_text(
@@ -466,7 +469,7 @@ def validate() -> int:
         errors.append("El feed no tiene items")
 
     data = load_episodios()
-    by_guid = {f"tag:flashtech.victorsnz.dev,{e['fecha']}:episodio": e for e in data["episodios"]}
+    by_guid = {f"tag:flashtech.victorsnz.dev,{episodio_id(e)}:episodio": e for e in data["episodios"]}
 
     for item in items:
         title = text_of(item, "title")
@@ -590,7 +593,7 @@ def validate() -> int:
             errors.append("/como-se-hace/ todavía enlaza a index.html")
 
     for ep in data["episodios"]:
-        page = EPISODIOS_SITE_DIR / ep["fecha"] / "index.html"
+        page = EPISODIOS_SITE_DIR / episodio_id(ep) / "index.html"
         if not page.is_file():
             errors.append(f"Falta página de episodio {page}")
 

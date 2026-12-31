@@ -31,6 +31,23 @@ TIPO_SLUG = {
 }
 
 
+def episodio_id(ep: dict) -> str:
+    """Identificador de archivos, página y GUID. Por defecto es la fecha; un ítem extra
+    publicado el mismo día que un diario (p. ej. un especial con la cortina propia en el
+    feed principal) lleva un "slug" propio para no pisar al diario."""
+    return str(ep.get("slug") or ep["fecha"])
+
+
+def orden_publicacion(ep: dict) -> tuple:
+    """Orden cronológico: fecha y, a igual fecha, pubDate."""
+    from email.utils import parsedate_to_datetime
+    try:
+        ts = parsedate_to_datetime(ep["pubDate"]).timestamp()
+    except Exception:
+        ts = 0.0
+    return (ep["fecha"], ts)
+
+
 def meta_dir(fecha: str) -> Path:
     return EPISODIOS_META_DIR / fecha
 
@@ -200,7 +217,7 @@ def build_titulo_web_from_secciones(secciones: list[dict[str, Any]], max_parts: 
 
 
 def bajada_for(ep: dict[str, Any], max_chars: int = 280) -> str:
-    fecha = ep["fecha"]
+    fecha = episodio_id(ep)
     desc_file = read_text_if_exists(meta_dir(fecha) / "descripcion-feed.txt")
     text = (desc_file or ep.get("descripcion") or "").strip()
     if len(text) <= max_chars:

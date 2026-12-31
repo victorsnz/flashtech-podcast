@@ -15,6 +15,8 @@ from episode_meta import (
     format_mmss,
     load_guion_paragraphs,
     load_secciones,
+    episodio_id,
+    orden_publicacion,
     sources_for_episode,
     transcript_cues,
 )
@@ -148,7 +150,7 @@ def duration_display(duration_s: float) -> str:
 def episode_title_web(ep: dict[str, Any], secciones: list[dict[str, Any]] | None = None) -> str:
     if ep.get("titulo_web"):
         return str(ep["titulo_web"]).strip()
-    secs = secciones if secciones is not None else load_secciones(ep["fecha"])
+    secs = secciones if secciones is not None else load_secciones(episodio_id(ep))
     derived = build_titulo_web_from_secciones(secs) if secs else None
     return derived or ep.get("titulo") or "Flash Tech"
 
@@ -422,14 +424,14 @@ def render_archive_list(
     p = asset_prefix(depth)
     items = []
     count = 0
-    for ep in sorted(episodios, key=lambda e: e["fecha"], reverse=True):
-        if exclude and ep["fecha"] == exclude:
+    for ep in sorted(episodios, key=orden_publicacion, reverse=True):
+        if exclude and episodio_id(ep) == exclude:
             continue
         if limit is not None and count >= limit:
             break
         titulo = episode_title_web(ep)
         dur = duration_display(float(ep["duration_s"]))
-        href = f"{p}episodios/{html_escape(ep['fecha'])}/"
+        href = f"{p}episodios/{html_escape(episodio_id(ep))}/"
         items.append(
             f"""<li><a href="{href}">
   <span class="ar-date">{html_escape(fecha_archivo(ep['fecha']))}</span>
@@ -439,7 +441,7 @@ def render_archive_list(
         )
         count += 1
     more = ""
-    total_others = sum(1 for e in episodios if not exclude or e["fecha"] != exclude)
+    total_others = sum(1 for e in episodios if not exclude or episodio_id(e) != exclude)
     if limit is not None and total_others > limit:
         more = f'<a class="more" href="{p}episodios/">Todos los episodios →</a>'
     return f"""<ul class="arch">
@@ -456,7 +458,7 @@ def render_aside(
     depth: int = 0,
     feed_url: str,
 ) -> str:
-    archive = render_archive_list(episodios, depth=depth, limit=6, exclude=current["fecha"])
+    archive = render_archive_list(episodios, depth=depth, limit=6, exclude=episodio_id(current))
     return f"""
 <aside>
   <section aria-labelledby="h-arch">
@@ -551,7 +553,7 @@ def build_episode_page(
     base_url: str,
     is_latest: bool = False,
 ) -> str:
-    fecha = ep["fecha"]
+    fecha = episodio_id(ep)
     secciones = load_secciones(fecha)
     paragraphs = load_guion_paragraphs(fecha)
     cues = transcript_cues(secciones, paragraphs)
@@ -585,12 +587,13 @@ def build_episode_page(
 def build_home(all_eps: list[dict[str, Any]], *, base_url: str) -> str:
     if not all_eps:
         raise ValueError("sin episodios")
-    latest = max(all_eps, key=lambda e: e["fecha"])
+    latest = max(all_eps, key=orden_publicacion)
     # enrich fields expected
-    secciones = load_secciones(latest["fecha"])
-    paragraphs = load_guion_paragraphs(latest["fecha"])
+    lid = episodio_id(latest)
+    secciones = load_secciones(lid)
+    paragraphs = load_guion_paragraphs(lid)
     cues = transcript_cues(secciones, paragraphs)
-    sources = sources_for_episode(latest["fecha"], secciones)
+    sources = sources_for_episode(lid, secciones)
     title = episode_title_web(latest, secciones)
     desc = bajada_for(latest)
     feed_url = f"{base_url}/feed.xml"
@@ -619,10 +622,10 @@ def build_archive_page(all_eps: list[dict[str, Any]], *, base_url: str) -> str:
     depth = 1
     feed_url = f"{base_url}/feed.xml"
     items = []
-    for ep in sorted(all_eps, key=lambda e: e["fecha"], reverse=True):
+    for ep in sorted(all_eps, key=orden_publicacion, reverse=True):
         titulo = episode_title_web(ep)
         dur = duration_display(float(ep["duration_s"]))
-        href = f"{html_escape(ep['fecha'])}/"
+        href = f"{html_escape(episodio_id(ep))}/"
         items.append(
             f"""<li><a href="{href}">
   <span class="ar-date"><time datetime="{html_escape(ep['fecha'])}">{html_escape(fecha_larga(ep['fecha']))}</time></span>

@@ -11,7 +11,7 @@
     <copyright>© 2026 Victor Sanchez</copyright>
     <description>Flash Tech es un podcast diario de noticias de programación, inteligencia artificial, robótica y tecnología, en español rioplatense, con Ada. Se produce casi todo con Grok Bot: Ada escribe y produce el episodio, la voz es de Gemini TTS, Andy se ocupa del arte y Walt del video, y Victor Sanchez supervisa.</description>
     <generator>actualizar_feed.py (Flash Tech)</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 10:04:41 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:53:07 -0300</lastBuildDate>
     <atom:link href="https://flashtech.victorsnz.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Victor Sanchez</itunes:author>
     <itunes:subtitle>Noticias diarias de tecnología, con Ada</itunes:subtitle>
@@ -29,6 +29,23 @@
       <title>Flash Tech</title>
       <link>https://flashtech.victorsnz.dev</link>
     </image>
+    <item>
+      <title>Especial de fin de año 2026</title>
+      <link>https://flashtech.victorsnz.dev/episodios/2026-fin-de-anio/</link>
+      <guid isPermaLink="false">tag:flashtech.victorsnz.dev,2026-fin-de-anio:episodio</guid>
+      <pubDate>Thu, 31 Dec 2026 11:53:07 -0300</pubDate>
+      <description>Ada recorre 2026 mes a mes con los grandes hitos de la inteligencia artificial y cierra con el podio de chismecitos del año.</description>
+      <enclosure url="https://flashtech.victorsnz.dev/audio/flash-tech-especial-2026-fin-de-anio-cortina.mp3" length="18900597" type="audio/mpeg"/>
+      <itunes:title>Especial de fin de año 2026</itunes:title>
+      <itunes:author>Victor Sanchez</itunes:author>
+      <itunes:summary>Ada recorre 2026 mes a mes con los grandes hitos de la inteligencia artificial y cierra con el podio de chismecitos del año.</itunes:summary>
+      <itunes:duration>00:13:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://flashtech.victorsnz.dev/cover.jpg"/>
+      <podcast:chapters url="https://flashtech.victorsnz.dev/chapters/2026-fin-de-anio.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://flashtech.victorsnz.dev/transcripts/2026-fin-de-anio.vtt" type="text/vtt" language="es"/>
+    </item>
     <item>
       <title>Flash Tech — jueves 31 de diciembre de 2026</title>
       <link>https://flashtech.victorsnz.dev/episodios/2026-12-31/</link>

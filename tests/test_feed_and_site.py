@@ -98,7 +98,7 @@ class FeedIntegrationTests(unittest.TestCase):
     def test_guids_and_mp3_urls_stable(self):
         for ep in self.data["episodios"]:
             e = af.enrich(ep)
-            self.assertEqual(e["guid"], f"tag:flashtech.victorsnz.dev,{ep['fecha']}:episodio")
+            self.assertEqual(e["guid"], f"tag:flashtech.victorsnz.dev,{ep.get('slug') or ep['fecha']}:episodio")
             self.assertEqual(e["url"], f"{af.BASE_URL}/audio/{ep['archivo']}")
             self.assertTrue(e["url"].startswith(f"{af.BASE_URL}/audio/"))
             self.assertNotIn("elena", e["url"].lower())
@@ -176,7 +176,7 @@ class FeedIntegrationTests(unittest.TestCase):
                 # Chapters solo donde hay secciones.json; sin secciones pero con
                 # guion: VTT degradado y sin chapters (se decide por los datos reales).
                 for ep in self.data["episodios"]:
-                    fecha = ep["fecha"]
+                    fecha = ep.get("slug") or ep["fecha"]
                     item = items[f"tag:flashtech.victorsnz.dev,{fecha}:episodio"]
                     tiene_secciones = (REPO / "data" / "episodios" / fecha / "secciones.json").is_file()
                     if tiene_secciones:
@@ -247,7 +247,7 @@ class FeedIntegrationTests(unittest.TestCase):
 
                 # GUIDs y enclosures intactos respecto al JSON
                 for ep in self.data["episodios"]:
-                    guid = f"tag:flashtech.victorsnz.dev,{ep['fecha']}:episodio"
+                    guid = f"tag:flashtech.victorsnz.dev,{ep.get('slug') or ep['fecha']}:episodio"
                     enc = items[guid].find("enclosure")
                     self.assertEqual(enc.get("url"), f"{af.BASE_URL}/audio/{ep['archivo']}")
 
