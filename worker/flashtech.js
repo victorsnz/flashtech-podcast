@@ -16,6 +16,11 @@ export default {
     const url = new URL(request.url);
     const path = url.pathname;
 
+    // /video/* → MP4 desde el bucket R2 privado
+    if (path.startsWith("/video/")) {
+      return serveVideo(request, env);
+    }
+
     // /episodios/AAAA-MM-DD → once to .../; /episodios/AAAA-MM-DD/ → 200 HTML
     const episodeMatch = path.match(/^\/episodios\/(\d{4}-\d{2}-\d{2})(\/)?$/);
     if (episodeMatch) {
@@ -43,7 +48,7 @@ export default {
     if (path === "/especiales") {
       return redirectTo("/especiales/");
     }
-    const especialMatch = path.match(/^\/especiales\/(\d{4}-\d{2}-\d{2})$/);
+    const especialMatch = path.match(/^\/especiales\/(\d{4}-\d{2}-\d{2}|[a-z0-9]+(?:-[a-z0-9]+)*)$/);
     if (especialMatch) {
       return redirectTo(`/especiales/${especialMatch[1]}/`);
     }
@@ -174,4 +179,78 @@ function parseByteRange(header, total) {
     return null;
   }
   return { start, end };
+}
+
+// ---- video desde R2 (/video/*) ----
+
+const VIDEO_KEY = /^video\/[A-Za-z0-9._\/-]+\.mp4$/;
+
+/**
+ * Sirve un MP4 guardado en el bucket R2 privado (binding MEDIA) con soporte de
+ * Range (206), HEAD, ETag/304 y 416 si el rango no se puede satisfacer.
+ * La clave del objeto es la ruta sin la barra inicial.
+ */
+async function serveVideo(request, env) {
+  if (request.method !== "GET" && request.method !== "HEAD") {
+    return new Response("Method Not Allowed", { status: 405, headers: { Allow: "GET, HEAD" } });
+  }
+  const path = new URL(request.url).pathname;
+  let key;
+  try {
+    key = decodeURIComponent(path.slice(1));
+  } catch {
+    return new Response("Not Found", { status: 404 });
+  }
+  if (!env.MEDIA || !VIDEO_KEY.test(key) || key.includes("..")) {
+    return new Response("Not Found", { status: 404 });
+  }
+
+  const meta = await env.MEDIA.head(key);
+  if (!meta) {
+    return new Response("Not Found", { status: 404 });
+  }
+
+  const headers = new Headers();
+  meta.writeHttpMetadata(headers);
+  if (!headers.has("Content-Type")) headers.set("Content-Type", "video/mp4");
+  headers.set("Accept-Ranges", "bytes");
+  headers.set("ETag", meta.httpEtag);
+  headers.set("Last-Modified", meta.uploaded.toUTCString());
+  if (!headers.has("Cache-Control")) headers.set("Cache-Control", "public, max-age=86400");
+
+  const inm = request.headers.get("If-None-Match");
+  if (inm && inm.split(",").some((t) => t.trim() === meta.httpEtag || t.trim() === "*")) {
+    headers.delete("Content-Length");
+    return new Response(null, { status: 304, headers });
+  }
+
+  const total = meta.size;
+  let start = 0;
+  let end = total - 1;
+  let status = 200;
+  const rangeHeader = request.headers.get("Range");
+  const ifRange = request.headers.get("If-Range");
+  const rangeApplies = rangeHeader && (!ifRange || ifRange === meta.httpEtag);
+  if (rangeApplies) {
+    const parsed = parseByteRange(rangeHeader, total);
+    if (!parsed) {
+      headers.set("Content-Range", `bytes */${total}`);
+      headers.set("Content-Length", "0");
+      return new Response(null, { status: 416, headers });
+    }
+    ({ start, end } = parsed);
+    status = 206;
+    headers.set("Content-Range", `bytes ${start}-${end}/${total}`);
+  }
+  const length = Math.max(0, end - start + 1);
+  headers.set("Content-Length", String(length));
+
+  if (request.method === "HEAD") {
+    return new Response(null, { status, headers });
+  }
+  const object = await env.MEDIA.get(key, status === 206 ? { range: { offset: start, length } } : undefined);
+  if (!object || !object.body) {
+    return new Response("Not Found", { status: 404 });
+  }
+  return new Response(object.body, { status, headers });
 }

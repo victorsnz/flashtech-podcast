@@ -283,3 +283,9 @@ footer a:hover{text-decoration:underline}
   .theme-navidad .hero-intro .nav-tag-row{margin-top:8px}
   .theme-navidad footer .nav-greet{order:3}
 }
+
+/* video del especial (servido desde R2 en /video/*) */
+.esp-hero-video .wrap{grid-template-columns:minmax(0,960px);justify-content:center}
+.esp-video{margin:var(--s5) 0 var(--s4);background:#000;border:1px solid var(--ink-line);border-radius:var(--r);overflow:hidden}
+.esp-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+.esp-audio-lbl{margin:var(--s4) 0 var(--s2);font:500 13px/1.4 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--on-ink-2)}

@@ -81,3 +81,12 @@ git diff -- public/feed.xml   # tiene que salir vacío
 ```
 
 Si se omite `--pubdate`, se usa el mediodía ART del día del especial (o se conserva el pubDate anterior si ya existía). `--regenerar-especiales` rehace `especiales.xml`, las páginas y la sección de la home sin tocar el feed principal. Los GUID de los especiales son `tag:flashtech.victorsnz.dev,AAAA-MM-DD:especial`.
+
+### Especial con video (fin de año 2026)
+
+El especial de fin de año 2026 está publicado en el feed principal (`/episodios/2026-fin-de-anio/`) y además aparece en la sección **Especiales** de la web con su video.
+
+- En `data/especiales.json` lleva `"slug": "2026-fin-de-anio"` (página `/especiales/2026-fin-de-anio/`, metadatos en `data/especiales/2026-fin-de-anio/`), `"en_feed": false` (no se agrega a `especiales.xml`, porque ya está en `feed.xml`) y `"video": "/video/especiales/2026-fin-de-anio.mp4"`.
+- El video (161 MB) no entra en los assets del Worker (máximo 25 MiB). Vive en el bucket R2 **privado** `flashtech-media` (binding `MEDIA`), sin acceso público r2.dev ni dominio propio. El Worker lo sirve en `/video/*` con Range (206), HEAD, ETag/304 y 416.
+- Subir o reemplazar el video: `wrangler r2 object put flashtech-media/video/especiales/2026-fin-de-anio.mp4 --file <mp4> --content-type video/mp4 --remote` (el MP4 tiene que tener faststart).
+- El token de despliegue de Actions necesita permiso sobre R2 para publicar un Worker con binding R2; si el bucket no existe o R2 no está habilitado en la cuenta, el deploy falla.

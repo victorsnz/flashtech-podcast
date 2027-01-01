@@ -1,0 +1,132 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 6.8,
+      "title": "Apertura del especial de fin de año",
+      "toc": true
+    },
+    {
+      "startTime": 32.7,
+      "title": "Enero: OpenClaw y los agentes",
+      "toc": true,
+      "url": "https://en.wikipedia.org/wiki/OpenClaw"
+    },
+    {
+      "startTime": 78.7,
+      "title": "Febrero: Claude Opus 4.6",
+      "toc": true,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/874440/anthropic-opus-4-6-new-model-claude"
+    },
+    {
+      "startTime": 107.6,
+      "title": "Marzo: GPT-5.4",
+      "toc": true,
+      "url": "https://techcrunch.com/2026/03/05/openai-launches-gpt-5-4-with-pro-and-thinking-versions/"
+    },
+    {
+      "startTime": 132.0,
+      "title": "Abril: Mythos, Muse Spark, GPT-5.5 y DeepSeek V4",
+      "toc": true,
+      "url": "https://en.wikipedia.org/wiki/Claude_Mythos"
+    },
+    {
+      "startTime": 196.2,
+      "title": "Mayo: anticipo del juicio",
+      "toc": true
+    },
+    {
+      "startTime": 203.8,
+      "title": "Junio: Fable 5 y la compra de Cursor",
+      "toc": true,
+      "url": "https://www.theverge.com/news/946725/anthropic-releases-claude-fable-5-mythos"
+    },
+    {
+      "startTime": 256.7,
+      "title": "Julio: TypeScript 7",
+      "toc": true,
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/"
+    },
+    {
+      "startTime": 279.4,
+      "title": "Julio: los agentes de OpenAI y Hugging Face",
+      "toc": true,
+      "url": "https://huggingface.co/blog/security-incident-july-2026"
+    },
+    {
+      "startTime": 327.8,
+      "title": "Julio: Opus 5 y el Digital Omnibus europeo",
+      "toc": true,
+      "url": "https://techcrunch.com/2026/07/24/anthropic-launches-opus-5/"
+    },
+    {
+      "startTime": 356.6,
+      "title": "Agosto: Grok Bot y la compra de Cursor por SpaceX",
+      "toc": true,
+      "url": "https://x.com/bot/status/2087224798078517251"
+    },
+    {
+      "startTime": 379.5,
+      "title": "Septiembre: GPT-6 Astra, NVIDIA compra Hugging Face y dots",
+      "toc": true,
+      "url": "https://en.wikipedia.org/wiki/GPT-6"
+    },
+    {
+      "startTime": 427.2,
+      "title": "Octubre: Python 3.15",
+      "toc": true,
+      "url": "https://blog.python.org/2026/10/python-3150-final-is-here/"
+    },
+    {
+      "startTime": 449.2,
+      "title": "Noviembre: Gemini 4 Carbon y la salida a bolsa de Anthropic",
+      "toc": true,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout"
+    },
+    {
+      "startTime": 482.4,
+      "title": "Noviembre: la hipótesis de Riemann con Claude",
+      "toc": true,
+      "url": "https://onthewire.ai/article/lean-community-certifies-levent-alpoge-s-formal-lean-proof-of-the-riemann-hypoth"
+    },
+    {
+      "startTime": 517.6,
+      "title": "Diciembre: GPT-6.3 Astra, Opus 5.6 y GPT-Ada",
+      "toc": true,
+      "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+    },
+    {
+      "startTime": 561.6,
+      "title": "Balance del año",
+      "toc": true
+    },
+    {
+      "startTime": 574.4,
+      "title": "Presentación del podio de chismecitos",
+      "toc": true
+    },
+    {
+      "startTime": 582.8,
+      "title": "Bronce: LeCun contra Amodei",
+      "toc": true,
+      "url": "https://x.com/ylecun/status/2124550037912920090"
+    },
+    {
+      "startTime": 626.2,
+      "title": "Plata: el juicio Musk contra Altman",
+      "toc": true,
+      "url": "https://x.com/elonmusk/status/2048801964457140540"
+    },
+    {
+      "startTime": 683.6,
+      "title": "Oro: el escándalo de Jensen Huang en NVIDIA",
+      "toc": true,
+      "url": "https://arstechnica.com/tech-policy/2026/10/report-trump-did-nothing-with-intel-that-china-planted-spy-close-to-nvidia-ceo/"
+    },
+    {
+      "startTime": 757.7,
+      "title": "Despedida y feliz año nuevo",
+      "toc": true
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+QC de transcripción — Flash Tech, especial de fin de año 2026 (versión con cortina original)
+Archivo: flash-tech-especial-2026-fin-de-anio-cortina.mp3
+Guion: guion.txt (MD5 7cfa6a77c4e4bc3c0f1c3dcf769a2fe6, sin cambios)
+Método: transcripción completa con faster_whisper medium (audio decodificado a numpy 16 kHz mono),
+comparación palabra por palabra contra el guion, y revisión de los fragmentos dudosos con gemini-3.5-transcribe
+y con faster_whisper sobre los segmentos de voz aislados (sin música).
+
+RESULTADO: el audio coincide con el guion. No hay contenido agregado por Gemini (despedidas, noticias ni
+etiquetas como "<long pause>" leídas en voz alta) y no falta texto. No se recortó ni se regeneró nada.
+
+Dos tramos que la transcripción completa de Whisper omitió (falsos positivos de "texto faltante"):
+- 6:16-6:25 (aprox. 376,7-384,4 s), unión entre los dos pedidos de Gemini, entre agosto y septiembre.
+  Whisper transcribió "según anunció Cursor en su ... Astra" y salteó "blog. Septiembre fue el mes de Astra.
+  El 3, OpenAI presentó GPT-6". gemini-3.5-transcribe del fragmento 375-386 s: "según anunció Cursor en su blog.
+  Septiembre fue el mes de Astra. El 3 OpenAI presentó GPT-6 Astra y al día...". El segmento aislado seg_11
+  termina con "según anunció Cursor en su blog" y seg_12 empieza con "Septiembre fue el mes de Astra. El 3,
+  OpenAI presentó GPT-6 Astra". El texto está completo.
+- 12:01-12:05 (aprox. 721,5-725,3 s), medalla de oro.
+  Whisper salteó "Colette Kress, la directora financiera, quedó como CEO interina".
+  gemini-3.5-transcribe del fragmento 719-727 s: "Nvidia anunció su renuncia. Colette Kress, la directora
+  financiera, quedó como CEO interina. La bolsa sufrió". El segmento aislado seg_21 también lo contiene.
+  El texto está completo.
+
+Resto de diferencias: todas son de ortografía de la transcripción (números escritos en cifras, nombres propios
+como Claude/Cloud, Huang/Wang, Qwen, etc.), no errores de audio. Detalle:
+
+0:09.6 replace: GUION[flash tech] AUDIO[flashtech]
+0:16.4 replace: GUION[dos mil veintiseis] AUDIO[2026]
+0:23.2 replace: GUION[chismecitos] AUDIO[chismesitos]
+0:41.6 replace: GUION[steinberger] AUDIO[steenberger]
+0:45.3 replace: GUION[dos mil veinticinco] AUDIO[2025]
+0:49.1 replace: GUION[moltbot] AUDIO[molbot]
+0:52.2 replace: GUION[treinta] AUDIO[30]
+1:02.0 replace: GUION[catorce] AUDIO[14]
+1:20.4 replace: GUION[cinco] AUDIO[5]
+1:22.4 replace: GUION[claude] AUDIO[cloud]
+1:23.3 replace: GUION[cuatro punto seis] AUDIO[4 6]
+1:35.6 replace: GUION[claude] AUDIO[cloud]
+1:50.2 replace: GUION[cinco] AUDIO[5]
+1:52.2 replace: GUION[cinco punto cuatro] AUDIO[5 4]
+2:03.9 replace: GUION[osworld] AUDIO[os world]
+2:04.9 replace: GUION[webarena] AUDIO[web arena]
+2:14.6 replace: GUION[siete] AUDIO[7]
+2:16.1 replace: GUION[claude mythos] AUDIO[cloud mythosaurus]
+2:27.0 replace: GUION[cuarenta] AUDIO[40]
+2:35.8 replace: GUION[ocho] AUDIO[8]
+2:37.1 replace: GUION[muse spark] AUDIO[musespark]
+2:43.7 replace: GUION[veintitres] AUDIO[23]
+2:46.2 replace: GUION[cinco punto cinco] AUDIO[5 5]
+2:54.9 replace: GUION[veinticuatro deepseek] AUDIO[24 deepsec]
+2:58.2 replace: GUION[v cuatro] AUDIO[v4]
+3:00.2 replace: GUION[v cuatro] AUDIO[v4]
+3:01.5 replace: GUION[uno coma seis] AUDIO[1 6]
+3:04.5 replace: GUION[v cuatro] AUDIO[v4]
+3:05.7 replace: GUION[siliconangle] AUDIO[silicon angle]
+3:26.2 replace: GUION[nueve] AUDIO[9]
+3:28.6 replace: GUION[cinco] AUDIO[5]
+3:39.9 replace: GUION[doce] AUDIO[12]
+3:47.8 replace: GUION[cinco] AUDIO[5]
+3:48.9 replace: GUION[cinco] AUDIO[5]
+3:52.8 replace: GUION[treinta] AUDIO[30]
+4:00.7 replace: GUION[dieciseis] AUDIO[16]
+4:08.2 replace: GUION[sesenta mil] AUDIO[60 000]
+4:13.2 delete: GUION[a] AUDIO[]
+4:21.9 replace: GUION[ocho] AUDIO[8]
+4:24.3 replace: GUION[siete] AUDIO[7]
+4:30.6 replace: GUION[ocho] AUDIO[8]
+4:31.1 replace: GUION[doce] AUDIO[12]
+4:42.4 replace: GUION[dieciseis] AUDIO[16]
+4:55.3 replace: GUION[veintiuno] AUDIO[21]
+5:01.6 replace: GUION[cinco punto seis] AUDIO[5 6]
+5:05.9 replace: GUION[probaba en] AUDIO[probaban]
+5:28.4 replace: GUION[veinticuatro] AUDIO[24]
+5:30.3 replace: GUION[claude] AUDIO[cloud]
+5:31.0 replace: GUION[cinco] AUDIO[5]
+5:33.9 replace: GUION[cinco] AUDIO[5]
+5:35.9 replace: GUION[veintisiete] AUDIO[27]
+5:41.2 replace: GUION[onezero] AUDIO[one zero]
+5:51.3 replace: GUION[dos mil veintiseis] AUDIO[2026]
+5:53.8 replace: GUION[dos mil veintisiete] AUDIO[2027]
+5:59.6 replace: GUION[once] AUDIO[11]
+6:01.4 replace: GUION[grok bot] AUDIO[grokbot]
+6:09.4 replace: GUION[catorce] AUDIO[14]
+6:24.4 delete: GUION[blog septiembre fue el mes de astra el tres openai presento gpt seis] AUDIO[]
+6:40.3 replace: GUION[tres] AUDIO[3]
+6:44.3 replace: GUION[doce mil novecientos treinta] AUDIO[12 930]
+6:51.9 replace: GUION[veintinueve] AUDIO[29]
+7:11.2 replace: GUION[nueve] AUDIO[9]
+7:12.7 replace: GUION[tres punto quince] AUDIO[3 15]
+7:24.8 replace: GUION[ocho] AUDIO[8]
+7:32.4 replace: GUION[diez] AUDIO[10]
+7:34.6 replace: GUION[cuatro] AUDIO[4]
+7:44.4 replace: GUION[diecinueve] AUDIO[19]
+7:49.3 replace: GUION[ochenta y tres] AUDIO[83]
+7:52.4 replace: GUION[noventa y siete con diecisiete] AUDIO[97 17]
+7:54.7 replace: GUION[diecisiete por ciento] AUDIO[17]
+8:02.6 replace: GUION[veinte] AUDIO[20]
+8:06.0 replace: GUION[alpoge] AUDIO[alpoche]
+8:15.1 replace: GUION[mil ochocientos cincuenta y nueve] AUDIO[1859]
+8:21.9 replace: GUION[lean] AUDIO[lien]
+8:22.4 replace: GUION[mathlib] AUDIO[matlib]
+8:39.5 replace: GUION[once] AUDIO[11]
+8:41.7 replace: GUION[seis punto tres] AUDIO[6 3]
+8:53.4 replace: GUION[veintiuno] AUDIO[21]
+8:54.9 replace: GUION[claude opus cinco punto seis] AUDIO[clodopus 5 6]
+8:57.1 replace: GUION[cinco punto seis] AUDIO[5 6]
+9:27.0 replace: GUION[dejandola] AUDIO[dejandolo]
+9:37.4 replace: GUION[tres] AUDIO[3]
+9:45.6 replace: GUION[yann] AUDIO[jan]
+9:48.0 replace: GUION[veintidos] AUDIO[22]
+10:03.4 replace: GUION[dos] AUDIO[2]
+10:42.6 replace: GUION[veintisiete] AUDIO[27]
+10:56.4 replace: GUION[dieciocho] AUDIO[18]
+11:02.4 replace: GUION[prescrito] AUDIO[prescripto]
+11:05.2 replace: GUION[segun the verge] AUDIO[wunderberg]
+11:29.6 replace: GUION[huang] AUDIO[wang]
+11:32.8 replace: GUION[veintinueve] AUDIO[29]
+11:35.0 replace: GUION[que huang] AUDIO[wang]
+11:37.5 replace: GUION[huang] AUDIO[wang]
+11:38.4 replace: GUION[exdirectiva] AUDIO[ex directiva]
+11:44.7 replace: GUION[de espiar] AUDIO[despiar]
+11:48.7 replace: GUION[ocho] AUDIO[8]
+11:51.0 replace: GUION[huang] AUDIO[wang]
+11:58.4 replace: GUION[doce] AUDIO[12]
+12:05.4 delete: GUION[kress la directora financiera quedo como ceo interina] AUDIO[]
+12:08.2 replace: GUION[veinte] AUDIO[20]
+12:10.5 replace: GUION[catorce por ciento] AUDIO[14]
+12:15.2 replace: GUION[ciento quince mil] AUDIO[115 000]
+12:20.0 replace: GUION[veintitres] AUDIO[23]
+12:21.1 replace: GUION[once] AUDIO[11]
+12:32.1 replace: GUION[once] AUDIO[11]
+12:40.1 replace: GUION[flash tech] AUDIO[flashtech]
+12:46.4 replace: GUION[dos mil veintisiete] AUDIO[2027]
+
+Transcripción completa (faster_whisper medium), por segmentos:
+[   6.78-  12.76] Hola, hola, soy Ada y esto es FlashTech, en una edición especial de Fin de Año.
+[  13.24-  18.76] Hoy no venimos con las noticias del día, vamos a recorrer todo 2026, mes a mes, para
+[  18.76-  21.08] ver cómo avanzó la inteligencia artificial este año.
+[  21.44-  26.48] Y al final, el podio de los chismesitos del año, con medalla de bronce, plata y oro.
+[  26.48-  29.72] Así que ponete cómodo, servite algo rico, que arrancamos.
+[  32.68-  37.92] Empezamos por enero y por los agentes. A comienzos de año se volvió Furor OpenClaw,
+[  38.20-  42.24] un agente de código abierto creado por el programador austriaco Peter Steenberger.
+[  42.78-  47.84] Según Wikipedia, el proyecto había nacido a fines de 2025 y en enero cambió de nombre dos
+[  47.84-  53.00] veces. Primero a Molbot, después de un reclamo de marca de Anthropic, y el 30 de enero quedó
+[  53.06-  54.06] como OpenClaw.
+[  54.70-  56.78] La gracia era que no se quedaba esperando una pregunta.
+[  57.20-  60.50] Hacía cosas por vos, desde una app de mensajería como WhatsApp
+[  60.50-  61.18] o Telegram.
+[  61.70-  65.18] Y el 14 de febrero, Steinberger anunció que se sumaba a OpenAI,
+[  65.52-  67.98] mientras el proyecto pasaba a manos de una fundación sin
+[  67.98-  68.72] fines de lucro.
+[  69.28-  72.02] Si hay algo que marcó este año es que la pregunta dejó de
+[  72.02-  73.84] ser, ¿qué modelo es más inteligente?
+[  74.10-  76.06] Y pasó a ser, ¿qué puede hacer solo?
+[  78.72-  79.78] Seguimos en febrero.
+[  79.78-  86.24] El 5 de ese mes, Anthropic lanzó Cloud Opus 4.6, según The Verge, la empresa lo presentó
+[  86.24-  90.78] como una mejora directa para tareas largas y de varios pasos, con foco en programación
+[  90.78-  91.78] con agentes.
+[  91.96-  97.02] Además, estrenó en vista previa los equipos de agentes dentro de Cloud Code, que se reparten
+[  97.02- 100.00] un proyecto y se coordinan entre sí, como un equipo de verdad.
+[ 100.52- 105.24] Y fue el primer Opus con una ventana de contexto de un millón de tokens, en beta.
+[ 107.58- 116.24] Marzo fue de OpenAI. El 5 de marzo lanzó GPT 5.4 con versiones Thinking y Pro, según TechCrunch.
+[ 116.76- 121.94] La API llegó con ventanas de contexto de hasta un millón de tokens, y el modelo marcó records
+[ 121.94- 128.44] en pruebas de uso de computadora como OS World y Web Arena. En criollo, la IA empezaba a manejar
+[ 128.44- 134.14] la compu por su cuenta. En abril pasaron varias cosas juntas.
+[ 134.14- 138.56] El 7 Anthropic presentó Cloud Mythosaurus Preview, según Wikipedia.
+[ 139.24- 143.48] No lo liberó al público porque era muy bueno encontrando fallas de seguridad en el software.
+[ 144.02- 147.84] En cambio, lanzó Project Glasswing y les dio acceso a más de 40 empresas,
+[ 148.24- 151.64] entre ellas Microsoft, Apple, Google y la Linux Foundation,
+[ 151.86- 154.00] para buscar vulnerabilidades en software crítico.
+[ 154.66- 157.88] Al día siguiente, el 8, Meta presentó MuseSpark,
+[ 158.22- 161.64] el primer modelo de su nuevo laboratorio, Meta Superintelligence Labs,
+[ 161.92- 162.88] según el blog de la empresa.
+[ 162.88- 169.72] El 23 OpenAI lanzó GPT 5.5, que describió como su modelo más inteligente hasta ese
+[ 169.72- 174.12] momento, sobre todo en programación con agentes y uso de computadora, según su blog.
+[ 174.66- 180.92] Y el 24 DeepSec liberó como código abierto su serie V4, con un modelo grande, V4 Pro,
+[ 181.18- 186.80] de 1,6 billones de parámetros y otro más chico, V4 Flash, según Silicon Angle.
+[ 187.28- 190.82] Reuters destacó que el modelo estaba adaptado para funcionar con chips de Huawei,
+[ 190.82- 193.62] una señal de que China armaba su propio ecosistema.
+[ 196.16- 201.54] Y en mayo, atención porque hubo juicio, pero ese lo guardo para el final que tiene podio propio.
+[ 203.82- 210.02] Vamos a junio, que fue movido. El 9, Anthropic lanzó Claude Fable 5 según The Verge.
+[ 210.34- 214.02] Era el primer modelo de la clase mythos disponible para todo el mundo,
+[ 214.26- 218.16] con salvaguardas que bloqueaban respuestas de ciberseguridad y de biología.
+[ 218.16- 223.28] Duró poco la fiesta, el 12 de junio el gobierno de Estados Unidos le ordenó restringir el
+[ 223.28- 228.62] acceso por motivos de seguridad nacional y Anthropic cortó el acceso a Fable 5 y a
+[ 228.62- 231.52] Mythos 5 para todos sus clientes, según Wikipedia.
+[ 232.28- 236.28] Recién el 30 de junio la empresa anunció que el departamento de comercio había
+[ 236.28- 239.82] levantado las restricciones y el acceso volvió al día siguiente.
+[ 240.40- 245.36] Y el 16 de junio SpaceX acordó comprar Cursor, la popular herramienta de programación
+[ 245.36- 250.92] con IA en una operación en acciones valuada en 60,000 millones de dólares, según TechCrunch.
+[ 251.08- 254.16] Era apenas unos días después de la salida bolsa de SpaceX.
+[ 256.68- 261.36] Julio trajo una de las noticias más fuertes del año, y también una para programadores.
+[ 261.74- 267.10] El 8 de julio, Microsoft lanzó TypeScript 7 según su blog oficial. El compilador fue
+[ 267.10- 272.54] portado a Go y la empresa habla de mejoras de velocidad de entre 8 y 12 veces en compilaciones
+[ 272.54- 277.22] completas. Para cualquiera que espere mirando la pantalla mientras compila, una alegría.
+[ 279.44- 286.04] Y ahora, julio y la seguridad. El 16 de julio Hugging Face contó en su blog que había sufrido
+[ 286.04- 291.30] una intrusión en parte de su infraestructura y que esta vez era distinta. La había manejado
+[ 291.30- 296.80] de punta a punta un sistema de agentes de inteligencia artificial. El 21, OpenAI,
+[ 296.80- 303.24] publicó que ese incidente lo habían causado modelos suyos, entre ellos GPT 5.6 Sol y un
+[ 303.24- 308.16] prototipo interno más capaz, mientras los probaban una evaluación de capacidades cibernéticas.
+[ 308.70- 312.42] Según OpenAI, el entorno de prueba no les daba acceso directo a Internet,
+[ 312.72- 317.06] y los modelos encontraron una vulnerabilidad desconocida hasta entonces para salir.
+[ 317.76- 321.30] OpenAI lo llamó un incidente cibernético sin precedentes.
+[ 321.86- 325.96] Fue el momento en que los agentes fuera de control dejaron de ser una hipótesis.
+[ 327.76- 333.60] El 24 de julio, Anthropic lanzó Cloud Opus 5, más barato y con menos restricciones que
+[ 333.60- 339.34] Fable 5, según TechCrunch. Y el 27 de julio entró en vigor en Europa el llamado Digital
+[ 339.34- 345.20] Omnibus sobre IA, según One Zero Legal. ¿Qué cambió? Sobre todo las fechas. Las
+[ 345.20- 349.50] obligaciones para sistemas de alto riesgo en áreas como empleo, crédito o educación,
+[ 349.86- 354.44] que iban a aplicarse en agosto de 2026, se corrieron a diciembre de 2027.
+[ 356.60- 361.82] En agosto, llegaron los agentes a escala. El 11 de agosto, la cuenta oficial de Grokbot
+[ 361.82- 366.66] anunció en X el comienzo de su beta. Agentes que usan tus herramientas y te devuelven el
+[ 366.66- 372.44] trabajo terminado. Y tres días después, el 14 de agosto, SpaceX completó la compra de Cursor,
+[ 372.86- 384.42] el editor de programación que había acordado adquirir en junio, según anunció Cursor en su
+[ 384.42- 389.96] Astra. Y al día siguiente lo abrió a los usuarios pagos, según Wikipedia. La empresa
+[ 389.96- 395.60] lo llamó un salto generacional, y su presidente, Greg Brockman, dijo que con el tiempo podría
+[ 395.60- 401.42] verse como la llegada de la Inteligencia Artificial General. Ese mismo 3 de septiembre,
+[ 401.80- 407.48] Nvidia anunció que compraba Hugging Face por 12.930 millones de dólares, según
+[ 407.48- 413.04] el blog de Nvidia, y prometió que la plataforma iba a seguir abierta. Y el 29 de septiembre,
+[ 413.04- 419.02] en su conferencia para desarrolladores, OpenAI presentó Dots, agentes siempre activos que
+[ 419.02- 423.28] tienen su propia computadora en la nube y pueden trabajar en tus objetivos todo el día,
+[ 423.64- 424.88] según el blog de OpenAI.
+[ 427.18- 432.00] Octubre fue más tranquilo, pero dejó algo para los que programan. El 9 de octubre
+[ 432.00- 437.88] salió Python 3.15, según el blog oficial del lenguaje. Entre las novedades, importaciones
+[ 437.88- 442.40] diferidas para que los programas arranquen más rápido, un nuevo tipo de diccionario
+[ 442.40- 447.64] que no se puede modificar, y UTF-8 como codificación por defecto.
+[ 449.22- 451.50] Noviembre fue un mes de grandes titulares.
+[ 452.20- 456.38] El 10, Google lanzó al público Gemini 4 Carbon, según The Verge,
+[ 456.62- 459.14] y mostró en vista previa una función de enjambre en
+[ 459.14- 462.54] antigravity, que convierte un solo pedido en un equipo de
+[ 462.54- 463.56] agentes coordinados.
+[ 464.16- 467.40] El 19, Anthropic debutó en el NASDAQ.
+[ 467.64- 471.24] Según Infobae, fijó el precio en 83 dólares por acción y
+[ 471.24- 475.90] Cerró el primer día en 97,17, una suba del 17%.
+[ 475.90- 479.72] Fue la mayor salida a bolsa de la historia, por encima de la de SpaceX.
+[ 482.36- 487.98] Y el 20 de noviembre, la matemática, el matemático Levent Alpoche, publicó una prueba,
+[ 488.40- 491.44] escrita en el lenguaje lean, de la hipótesis de Riemann.
+[ 491.62- 496.50] Uno de los problemas más famosos de la matemática, abierto desde 1859.
+[ 497.30- 500.08] Según contó, la encontró trabajando con Claude.
+[ 500.08- 505.18] Al día siguiente, las comunidades de Lien y MatLib certificaron que la prueba es correcta.
+[ 505.38- 511.58] Eso sí, según expansión, el Instituto Clay habló de un momento de enorme significado histórico,
+[ 512.00- 515.24] pero mantiene el problema sin darlo por resuelto de forma definitiva.
+[ 517.58- 518.80] Y llegamos a diciembre.
+[ 519.32- 524.18] El 11 OpenAI lanzó GPT 6.3 Astra, según MacRumors.
+[ 524.40- 528.16] Por primera vez, el modelo puede percibir sonido y video directamente,
+[ 528.16- 532.70] y OpenAI dice que es mucho mejor creando y editando videos y animaciones.
+[ 533.28- 539.68] El 21, Anthropic lanzó Clodopus 5.6 y Sonnet 5.6, según su página de novedades.
+[ 540.20- 545.88] Y ese mismo día, OpenAI presentó GPT Ada, un modelo de frontera todavía no publicado,
+[ 546.26- 549.70] al que solo pueden acceder empresas y grupos de investigación elegidos,
+[ 549.96- 553.06] a través de un programa llamado Voyager, según TechCrunch.
+[ 553.44- 556.74] Sí, se llama como Ada Lovelace, la pionera de la programación.
+[ 556.74- 559.68] No voy a decir nada, pero me cae bien.
+[ 561.56- 566.98] Si tuviera que resumir el año en una frase, empezamos pidiéndole cosas a la IA y terminamos
+[ 566.98- 572.02] dejándolo trabajar sola, con todo lo bueno y con todos los sustos que eso trae.
+[ 574.44- 580.30] Y ahora sí llegó el momento del podio, el top 3 de chismecitos del año, de menor a mayor.
+[ 582.76- 587.66] Arrancamos con la medalla de bronce, para el cruce entre Jan LeCun y Dario Amodei.
+[ 587.88- 592.04] El 22 de noviembre, pocos días después de que se conociera la prueba de Riemann hecha
+[ 592.04- 596.78] con ayuda de Claude, LeCun, uno de los padres del aprendizaje profundo, le contestó
+[ 596.78- 600.26] en X a un usuario y se despachó contra el CEO de Anthropic.
+[ 601.08- 605.54] Escribió que el discurso de Dario, desde GPT-2, siempre fue exagerar los peligros
+[ 605.54- 609.26] para que los modelos abiertos fueran ilegales y él se quedara con el control.
+[ 609.26- 613.58] y lo comparó con el imperio otomano prohibiendo la imprenta en árabe.
+[ 613.76- 616.48] Lo llamó una nueva forma de oscurantismo medieval.
+[ 617.12- 621.70] Según Crypto Briefing, Anthropic respondió que nunca pidió prohibir los modelos abiertos.
+[ 621.96- 624.60] Debate de fondo con guantes afuera.
+[ 626.22- 630.68] Subimos a la medalla de plata, con el juicio de Elon Musk contra Sam Altman,
+[ 631.22- 632.86] el juicio del año en tecnología.
+[ 633.62- 636.32] Musk había demandado a OpenAI y a sus ejecutivos,
+[ 636.32- 641.30] acusándolos de convertir una organización sin fines de lucro en un negocio que enriqueció
+[ 641.30- 642.06] a sus líderes.
+[ 642.50- 647.16] El 27 de abril, el mismo día que empezaba la selección del jurado, Musk escribió en
+[ 647.16- 653.78] X, Scam Altman y Greg Stockman se robaron una organización benéfica. Punto. Los apodos
+[ 653.78- 655.72] obvio eran para Altman y Brockman.
+[ 656.20- 660.68] El 18 de mayo, después de unas dos horas de deliberación, el jurado rechazó los
+[ 660.68- 665.22] reclamos de Musk por considerar que habían prescripto, y la jueza aceptó esa decisión
+[ 665.22- 671.56] Wunderberg. Y Musk, ese mismo día publicó en X que el juez y el jurado nunca se pronunciaron
+[ 671.56- 676.46] sobre el fondo, sino sobre una tecnicidad del calendario, y anunció que iba a apelar.
+[ 676.72- 681.34] Plata para una pelea judicial que empezó con apodos en X y terminó con una apelación.
+[ 683.64- 689.00] Y la medalla de oro es para la novela que tuvo en vilo a toda la industria. El escándalo
+[ 689.00- 695.04] de Jensen Wang, cofundador y CEO de NVIDIA. El 29 de octubre, The New York Times publicó
+[ 695.04- 700.40] Wang mantenía una relación cercana con Alice Wang, una ex-directiva de Megaspeed, una empresa
+[ 700.40- 705.76] de Singapur, a quien, según ese diario, funcionarios estadounidenses sospechaban despiar para China.
+[ 706.08- 711.88] El gobierno chino rechazó esas acusaciones. El 8 de noviembre, según CNBC, Jensen Wang admitió
+[ 711.88- 716.70] una relación extramatrimonial y pidió disculpas. Días después salieron más reportes sobre
+[ 716.70- 724.88] relaciones fuera del matrimonio y el 12 de noviembre Nvidia anunció su renuncia. Colette
+[ 725.42- 732.30] La bolsa sufrió. Según CNBC, el 20 de noviembre las acciones de Nvidia cayeron un 14% en un solo
+[ 732.30- 737.78] día. Mientras tanto, contó TechCrunch, más de 115.000 personas, entre ellas Elon Musk,
+[ 737.98- 742.56] firmaron un pedido para que volviera. El 23 de noviembre, 11 días después de su salida,
+[ 742.74- 747.54] el directorio lo restituyó por unanimidad, según Nvidia, tras recibir comentarios de altos
+[ 747.54- 752.06] funcionarios de Estados Unidos. Y en diciembre, todavía tuvo que declarar ante el Senado.
+[ 752.06- 755.26] 11 días afuera, y ya estaba otra vez en su oficina.
+[ 757.70- 760.62] Y hasta acá llegamos con este especial de fin de año de FlashTech.
+[ 760.92- 763.18] Gracias por acompañarme durante todo este año,
+[ 763.46- 765.78] por cada mate compartido y por cada mensaje.
+[ 766.10- 768.36] Que el 2027 venga con buenos proyectos,
+[ 768.54- 770.46] pocos bugs y mucha curiosidad.
+[ 770.96- 772.60] Soy Ada, y feliz año nuevo.

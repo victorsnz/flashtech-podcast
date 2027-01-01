@@ -218,3 +218,98 @@ describe("especiales routes", () => {
     assert.equal(res.headers.get("Content-Range"), "bytes 0-3/10");
   });
 });
+
+describe("video from R2 (/video/*)", () => {
+  const data = new Uint8Array([0, 1, 2, 3, 4, 5, 6, 7, 8, 9]);
+  const ETAG = '"abc123"';
+  function fakeMedia(objects) {
+    const meta = (key) =>
+      objects[key] && {
+        size: objects[key].byteLength,
+        httpEtag: ETAG,
+        uploaded: new Date("2026-12-31T20:00:00Z"),
+        writeHttpMetadata(h) {
+          h.set("Content-Type", "video/mp4");
+        },
+      };
+    return {
+      async head(key) {
+        return meta(key) || null;
+      },
+      async get(key, opts) {
+        const m = meta(key);
+        if (!m) return null;
+        let bytes = objects[key];
+        if (opts && opts.range) bytes = bytes.slice(opts.range.offset, opts.range.offset + opts.range.length);
+        return { ...m, body: new Response(bytes).body };
+      },
+    };
+  }
+  const env = () => ({ ASSETS: fakeAssets({}), MEDIA: fakeMedia({ "video/especiales/2026-fin-de-anio.mp4": data }) });
+  const url = `${ORIGIN}/video/especiales/2026-fin-de-anio.mp4`;
+
+  it("GET without Range returns 200 with the whole file", async () => {
+    const res = await worker.fetch(new Request(url), env());
+    assert.equal(res.status, 200);
+    assert.equal(res.headers.get("Content-Type"), "video/mp4");
+    assert.equal(res.headers.get("Accept-Ranges"), "bytes");
+    assert.equal(res.headers.get("Content-Length"), "10");
+    assert.equal(res.headers.get("ETag"), ETAG);
+    assert.equal((await res.arrayBuffer()).byteLength, 10);
+  });
+
+  it("Range returns 206 with Content-Range and the slice", async () => {
+    const res = await worker.fetch(new Request(url, { headers: { Range: "bytes=2-5" } }), env());
+    assert.equal(res.status, 206);
+    assert.equal(res.headers.get("Content-Range"), "bytes 2-5/10");
+    assert.equal(res.headers.get("Content-Length"), "4");
+    assert.deepEqual([...new Uint8Array(await res.arrayBuffer())], [2, 3, 4, 5]);
+  });
+
+  it("open and suffix ranges work", async () => {
+    let res = await worker.fetch(new Request(url, { headers: { Range: "bytes=7-" } }), env());
+    assert.equal(res.status, 206);
+    assert.equal(res.headers.get("Content-Range"), "bytes 7-9/10");
+    res = await worker.fetch(new Request(url, { headers: { Range: "bytes=-3" } }), env());
+    assert.equal(res.headers.get("Content-Range"), "bytes 7-9/10");
+    assert.deepEqual([...new Uint8Array(await res.arrayBuffer())], [7, 8, 9]);
+  });
+
+  it("unsatisfiable range returns 416", async () => {
+    const res = await worker.fetch(new Request(url, { headers: { Range: "bytes=20-30" } }), env());
+    assert.equal(res.status, 416);
+    assert.equal(res.headers.get("Content-Range"), "bytes */10");
+  });
+
+  it("HEAD returns headers without body", async () => {
+    const res = await worker.fetch(new Request(url, { method: "HEAD" }), env());
+    assert.equal(res.status, 200);
+    assert.equal(res.headers.get("Content-Length"), "10");
+    assert.equal((await res.arrayBuffer()).byteLength, 0);
+  });
+
+  it("If-None-Match with the ETag returns 304", async () => {
+    const res = await worker.fetch(new Request(url, { headers: { "If-None-Match": ETAG } }), env());
+    assert.equal(res.status, 304);
+  });
+
+  it("missing key, bad extension or traversal return 404", async () => {
+    for (const p of ["/video/especiales/nope.mp4", "/video/especiales/x.txt", "/video/../secret.mp4"]) {
+      const res = await worker.fetch(new Request(`${ORIGIN}${p}`), env());
+      assert.equal(res.status, 404, p);
+    }
+  });
+
+  it("POST returns 405", async () => {
+    const res = await worker.fetch(new Request(url, { method: "POST" }), env());
+    assert.equal(res.status, 405);
+  });
+
+  it("bare /especiales/SLUG redirects once to trailing slash", async () => {
+    const html = "<!doctype html><title>especial</title>";
+    const hops = await followRedirects("/especiales/2026-fin-de-anio", envWith({ "/especiales/2026-fin-de-anio/": html }));
+    assert.equal(hops.length, 2);
+    assert.equal(hops[0].location, "/especiales/2026-fin-de-anio/");
+    assert.equal(hops[1].status, 200);
+  });
+});
