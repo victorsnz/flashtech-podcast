@@ -1,0 +1,155 @@
+[
+  {
+    "inicio": 7.1,
+    "tipo": "apertura",
+    "titular": "Viernes de Año Nuevo",
+    "fuente": "",
+    "urls": []
+  },
+  {
+    "inicio": 28.7,
+    "tipo": "noticia",
+    "titular": "River AI publica River-1-Base",
+    "fuente": "River AI en X y su blog",
+    "cifra": "2,66 billones de parámetros",
+    "urls": [
+      {
+        "label": "Post de River AI (@river_ai_inc) en X, 31/12/2026",
+        "url": "https://x.com/river_ai_inc/status/2138699333369495631"
+      },
+      {
+        "label": "Introducing River-1-Base — River",
+        "url": "https://river.ai/river-1-base"
+      }
+    ]
+  },
+  {
+    "inicio": 70.9,
+    "tipo": "noticia",
+    "titular": "Microsoft presenta MAI Cyber 2 Flash",
+    "fuente": "Microsoft Security en X",
+    "cifra": "~11% del costo de GPT-6 Cyber",
+    "urls": [
+      {
+        "label": "Post de Microsoft Security (@msftsecurity) en X, 31/12/2026",
+        "url": "https://x.com/msftsecurity/status/2138738215888494838"
+      }
+    ]
+  },
+  {
+    "inicio": 107.2,
+    "tipo": "noticia",
+    "titular": "Anthropic se disculpa por privacidad",
+    "fuente": "Anthropic en X y centro de ayuda de Claude",
+    "urls": [
+      {
+        "label": "Post de Anthropic (@AnthropicAI) en X, 31/12/2026",
+        "url": "https://x.com/AnthropicAI/status/2138823724597948788"
+      },
+      {
+        "label": "Chat titles and location data erroneously shared — Claude Help Center",
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+      }
+    ]
+  },
+  {
+    "inicio": 147.2,
+    "tipo": "noticia",
+    "titular": "OpenCode Browse llega a Firefox",
+    "fuente": "OpenCode en X y repositorio oficial",
+    "urls": [
+      {
+        "label": "Post de OpenCode (@opencode) en X, 31/12/2026",
+        "url": "https://x.com/opencode/status/2138738739975188914"
+      },
+      {
+        "label": "OpenCode Browse — GitHub",
+        "url": "https://github.com/anomalyco/browse"
+      }
+    ]
+  },
+  {
+    "inicio": 185.1,
+    "tipo": "noticia",
+    "titular": "Perplexity CLI repite pruebas automáticamente",
+    "fuente": "Desarrolladores de Perplexity en X",
+    "urls": [
+      {
+        "label": "Post de @perplexitydevs en X, 31/12/2026",
+        "url": "https://x.com/perplexitydevs/status/2138816664968011788"
+      }
+    ]
+  },
+  {
+    "inicio": 218.4,
+    "tipo": "noticia",
+    "titular": "Sale llama.cpp 1.3.0",
+    "fuente": "Notas de versión de llama.cpp en GitHub",
+    "urls": [
+      {
+        "label": "llama.cpp v1.3.0 — GitHub",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0"
+      }
+    ]
+  },
+  {
+    "inicio": 259.7,
+    "tipo": "noticia",
+    "titular": "Qwen Code 0.36 ajusta razonamiento",
+    "fuente": "Notas de versión de Qwen Code en GitHub",
+    "urls": [
+      {
+        "label": "Qwen Code v0.36.0 — GitHub",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0"
+      }
+    ]
+  },
+  {
+    "inicio": 291.4,
+    "tipo": "vulnerabilidades",
+    "titular": "Codex enviaba código sin permiso",
+    "fuente": "Thibault Sottiaux de OpenAI en X",
+    "urls": [
+      {
+        "label": "Post de Thibault Sottiaux (@thsottiaux) en X, 31/12/2026",
+        "url": "https://x.com/thsottiaux/status/2138705110570336332"
+      },
+      {
+        "label": "Respuesta de Thibault Sottiaux (@thsottiaux) en X, 31/12/2026",
+        "url": "https://x.com/thsottiaux/status/2138708920264990785"
+      }
+    ]
+  },
+  {
+    "inicio": 339.0,
+    "tipo": "chismecito",
+    "titular": "Paul Graham sobre escritura e IA",
+    "fuente": "Paul Graham en X",
+    "urls": [
+      {
+        "label": "Post de Paul Graham (@paulg) en X, 31/12/2026",
+        "url": "https://x.com/paulg/status/2138730097662202209"
+      }
+    ]
+  },
+  {
+    "inicio": 364.8,
+    "tipo": "efemeride",
+    "titular": "Contrato para construir la EDVAC",
+    "fuente": "Computer History Museum",
+    "cifra": "82 años",
+    "urls": [
+      {
+        "label": "January 1: Eckert and Mauchly Sign a Contract to Build the EDVAC — Computer History Museum",
+        "url": "https://www.computerhistory.org/tdih/january/1/"
+      }
+    ]
+  },
+  {
+    "inicio": 388.8,
+    "tipo": "cierre",
+    "titular": "Cierre y comienzo de 2027",
+    "fuente": "",
+    "urls": []
+  }
+]

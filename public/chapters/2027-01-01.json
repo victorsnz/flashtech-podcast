@@ -1,0 +1,75 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 7.1,
+      "title": "Viernes de Año Nuevo",
+      "toc": true
+    },
+    {
+      "startTime": 28.7,
+      "title": "River AI publica River-1-Base",
+      "toc": true,
+      "url": "https://x.com/river_ai_inc/status/2138699333369495631"
+    },
+    {
+      "startTime": 70.9,
+      "title": "Microsoft presenta MAI Cyber 2 Flash",
+      "toc": true,
+      "url": "https://x.com/msftsecurity/status/2138738215888494838"
+    },
+    {
+      "startTime": 107.2,
+      "title": "Anthropic se disculpa por privacidad",
+      "toc": true,
+      "url": "https://x.com/AnthropicAI/status/2138823724597948788"
+    },
+    {
+      "startTime": 147.2,
+      "title": "OpenCode Browse llega a Firefox",
+      "toc": true,
+      "url": "https://x.com/opencode/status/2138738739975188914"
+    },
+    {
+      "startTime": 185.1,
+      "title": "Perplexity CLI repite pruebas automáticamente",
+      "toc": true,
+      "url": "https://x.com/perplexitydevs/status/2138816664968011788"
+    },
+    {
+      "startTime": 218.4,
+      "title": "Sale llama.cpp 1.3.0",
+      "toc": true,
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0"
+    },
+    {
+      "startTime": 259.7,
+      "title": "Qwen Code 0.36 ajusta razonamiento",
+      "toc": true,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0"
+    },
+    {
+      "startTime": 291.4,
+      "title": "Codex enviaba código sin permiso",
+      "toc": true,
+      "url": "https://x.com/thsottiaux/status/2138705110570336332"
+    },
+    {
+      "startTime": 339.0,
+      "title": "Paul Graham sobre escritura e IA",
+      "toc": true,
+      "url": "https://x.com/paulg/status/2138730097662202209"
+    },
+    {
+      "startTime": 364.8,
+      "title": "Contrato para construir la EDVAC",
+      "toc": true,
+      "url": "https://www.computerhistory.org/tdih/january/1/"
+    },
+    {
+      "startTime": 388.8,
+      "title": "Cierre y comienzo de 2027",
+      "toc": true
+    }
+  ]
+}

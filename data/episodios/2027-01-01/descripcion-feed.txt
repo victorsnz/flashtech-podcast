@@ -1,0 +1,1 @@
+Ada arranca 2027 con el modelo abierto River-1-Base de River AI, MAI Cyber 2 Flash de Microsoft, las disculpas de Anthropic por privacidad y novedades de OpenCode, Perplexity, llama.cpp y Qwen Code. También cuenta el error de Codex que enviaba cambios locales del código aunque la recopilación de datos de análisis estuviera desactivada.
